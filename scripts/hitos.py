@@ -109,12 +109,11 @@ def cima(x, y, rad):
     I = json.load(open('data/indice.json')); b = (-1, x, y)
     for tx in range(int((x-rad)//1000), int((x+rad)//1000)+1):
         for ty in range(int((y-rad)//1000), int((y+rad)//1000)+1):
-            o, n = I['t'][f'{tx},{ty}']; f = open(f"data/c_{tx//I['PK']}_{ty//I['PK']}.bin", 'rb'); f.seek(o); h = json.loads(gzip.decompress(f.read(n)))['h']; a = [0]*33
+            o, n = I['t'][f'{tx},{ty}']; f = open(f"data/c_{tx//I['PK']}_{ty//I['PK']}.bin", 'rb'); f.seek(o); h = json.loads(gzip.decompress(f.read(n)))['h']; a = 0
             for j in range(33):
-                a = [p+q for p, q in zip(a, h[j])] if j else h[0]
                 for i in range(33):
-                    u, v = tx*1000+i*31.25, ty*1000+j*31.25
-                    if math.hypot(u-x, v-y) < rad: b = max(b, (a[i], u, v))
+                    a += h[j*33+i]; u, v = tx*1000+i*31.25, ty*1000+j*31.25
+                    if math.hypot(u-x, v-y) < rad: b = max(b, (a, u, v))
     return round(b[1]), round(b[2])
 out, falta = [], []
 for i, n, k, pat, lo, la, rad, w, ex in H:
