@@ -1,10 +1,10 @@
 /* Santiago a Bordo · GeoIAN · maquetas procedurales. Son interpretaciones simplificadas, no levantamientos. */
-import { THREE, une } from './mundo.js';
+import { THREE, une, tinta } from './mundo.js';
 const L = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
 const HOR = 0xc9c3b6, PIE = 0xd9ccb2, BLA = 0xf0ede4, GRI = 0x9aa0a4, TEJ = 0x9a5640, COB = 0x5f9a86;
 const cj = (w, h, d, x = 0, y = 0, z = 0) => new THREE.BoxGeometry(w, h, d).translate(x, y + h / 2, z);
 const cl = (a, b, h, x = 0, y = 0, z = 0, s = 16) => new THREE.CylinderGeometry(a, b, h, s).translate(x, y + h / 2, z);
-const V = (...L) => { const m = new THREE.Mesh(une(L), new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide })); m.castShadow = m.receiveShadow = true; return m; };
+const V = (...L) => { const k = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }); k.onBeforeCompile = s => tinta.piedra(s); const m = new THREE.Mesh(une(L), k); m.castShadow = m.receiveShadow = true; return m; };
 const G = (...a) => { const g = new THREE.Group(); a.forEach(x => g.add(x)); return g; };
 // torre con ventanas: usa el mismo material de los edificios de la ciudad
 function torre(mundo, niveles, col, tipo = 4, giro = 0) {               // niveles: [altura, medio ancho, medio fondo]
@@ -46,8 +46,8 @@ export const MAQ = {
 
 // ------------------------------------------------------------ vehículos
 const perfil = (pts, w, x0 = 0) => { const s = new THREE.Shape(); pts.forEach((p, i) => i ? s.lineTo(...p) : s.moveTo(...p)); return new THREE.ExtrudeGeometry(s, { depth: w - .16, bevelEnabled: true, bevelSize: .07, bevelThickness: .08, bevelSegments: 2 }).translate(0, 0, -w / 2 + .08).rotateY(Math.PI / 2).translate(x0, 0, 0); };   // x del perfil = largo (+ adelante)
-function ruedas(g, xs, zs, r, w = .22) { const L0 = []; const geo = une([[new THREE.CylinderGeometry(r, r, w, 18).rotateZ(Math.PI / 2), 0x1a1a1c], [new THREE.CylinderGeometry(r * .58, r * .58, w + .02, 12).rotateZ(Math.PI / 2), 0xb9bdc2], [new THREE.BoxGeometry(w + .04, r * 1.05, .07), 0x70757a]]), m = new THREE.MeshLambertMaterial({ vertexColors: true }); for (const z of zs) for (const x of xs) { const e = new THREE.Group(), q = new THREE.Mesh(geo, m); q.castShadow = true; e.add(q); e.position.set(x, r, z); e.userData.dir = z < 0; g.add(e); L0.push(e); } g.userData.ruedas = L0; g.userData.r = r; }
-const luces = (g, w, zf, zt, y) => { const f = new THREE.MeshBasicMaterial({ color: 0xfff4d0 }), t = new THREE.MeshBasicMaterial({ color: 0x8a1512 }); for (const s of [-1, 1]) { const a = new THREE.Mesh(new THREE.BoxGeometry(.32, .16, .06), f); a.position.set(s * w, y, -zf); const b = new THREE.Mesh(new THREE.BoxGeometry(.26, .18, .06), t); b.position.set(s * w, y + .04, zt); g.add(a, b); } g.userData.freno = t; };
+function ruedas(g, xs, zs, r, w = .22) { const L0 = []; const geo = une([[new THREE.CylinderGeometry(r, r, w, 18).rotateZ(Math.PI / 2), 0x1a1a1c], [new THREE.CylinderGeometry(r * .58, r * .58, w + .02, 12).rotateZ(Math.PI / 2), 0xb9bdc2], [new THREE.BoxGeometry(w + .04, r * 1.05, .07), 0x70757a]]), m = new THREE.MeshLambertMaterial({ vertexColors: true }); m.userData.rueda = 1; for (const z of zs) for (const x of xs) { const e = new THREE.Group(), q = new THREE.Mesh(geo, m); q.castShadow = true; e.add(q); e.position.set(x, r, z); e.userData.dir = z < 0; g.add(e); L0.push(e); } g.userData.ruedas = L0; g.userData.r = r; }
+const luces = (g, w, zf, zt, y) => { const f = new THREE.MeshBasicMaterial({ color: 0xfff4d0 }), t = new THREE.MeshBasicMaterial({ color: 0x8a1512 }); for (const s of [-1, 1]) { const a = new THREE.Mesh(new THREE.BoxGeometry(.32, .16, .06), f); a.position.set(s * w, y, -zf); const b = new THREE.Mesh(new THREE.BoxGeometry(.26, .18, .06), t); b.position.set(s * w, y + .04, zt); g.add(a, b); } g.userData.freno = t; g.userData.faro = f; };
 // adelante = -z
 export function auto(col = 0xE8772A, techo = 0xF4F1E8, taxi = false) {
   const g = new THREE.Group(), l = 3.9;

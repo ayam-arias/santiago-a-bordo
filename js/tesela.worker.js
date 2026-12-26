@@ -62,10 +62,15 @@ function construye(q, tx, ty, op) {
   for (const v of vias) if (v.c === 15) { g.strokeStyle = '#7a6f58'; g.lineWidth = 26 * S; g.beginPath(); traza(v.p); g.stroke(); g.strokeStyle = '#7d8a80'; g.lineWidth = 12 * S; g.stroke(); }
   const PINTA = c => c < 7 || c === 12 || c === 13 ? '#6b6b6d' : c === 7 ? '#77757a' : c === 8 ? '#c2b8a6' : c === 10 ? '#8c4a40' : c === 11 ? '#a39470' : c === 14 ? '#6e655a' : '#b9af9c';
   for (const paso of [0, 1]) for (const v of vias) { if (v.c === 15) continue; const w = ancho(v), calle = v.c < 7 || v.c === 12 || v.c === 13; if (paso === 0 && !calle) continue; g.strokeStyle = paso ? PINTA(v.c) : '#b4ac9e'; g.lineWidth = Math.max(1, (w + (paso ? 0 : 5)) * S); g.beginPath(); traza(v.p); g.stroke(); }
+  // máscara para el sombreador: R agua, G oscurecimiento junto a los edificios
+  const Q = R / 2, sq = Q / T, k2 = new OffscreenCanvas(Q, Q), gm = k2.getContext('2d', { alpha: false }); gm.fillStyle = '#000'; gm.fillRect(0, 0, Q, Q); const tm = c => { gm.moveTo(c[0] * sq, Q - c[1] * sq); for (let i = 2; i < c.length; i += 2) gm.lineTo(c[i] * sq, Q - c[i + 1] * sq); };
+  gm.globalCompositeOperation = 'lighter'; gm.fillStyle = gm.strokeStyle = '#0f0'; gm.shadowColor = '#0f0'; gm.shadowBlur = 7 * sq; gm.beginPath(); for (const e of eds) { tm(e.a[0]); gm.closePath(); } gm.fill(); gm.shadowBlur = 0; gm.shadowColor = 'transparent';
+  gm.fillStyle = gm.strokeStyle = '#f00'; gm.lineCap = gm.lineJoin = 'round'; const agua = []; for (const a of areas) if (a.c === 1) { gm.beginPath(); a.a.forEach(c => { tm(c); gm.closePath(); }); gm.fill('evenodd'); const c = a.a[0]; let x = 0, y = 0; for (let i = 0; i < c.length; i += 2) { x += c[i]; y += c[i + 1]; } x /= c.length / 2; y /= c.length / 2; if (x > 0 && y > 0 && x < T && y < T) agua.push(x, y, alt(x, y)); }
+  for (const v of vias) if (v.c === 15) { gm.lineWidth = Math.max(2, 13 * sq); gm.beginPath(); tm(v.p); gm.stroke(); for (let i = 0; i < v.p.length; i += 2) agua.push(v.p[i], v.p[i + 1], alt(v.p[i], v.p[i + 1])); }
   // máscara para no plantar árboles sobre calles ni edificios
   const M = 250, mk = new OffscreenCanvas(M, M).getContext('2d', { willReadFrequently: true }), s2 = M / T; mk.fillStyle = '#000'; mk.fillRect(0, 0, M, M); mk.fillStyle = mk.strokeStyle = '#fff'; mk.lineCap = 'round';
   const tz = c => { mk.moveTo(c[0] * s2, c[1] * s2); for (let i = 2; i < c.length; i += 2) mk.lineTo(c[i] * s2, c[i + 1] * s2); };
-  mk.beginPath(); for (const e of eds) { tz(e.a[0]); mk.closePath(); } mk.fill(); for (const v of vias) { if (v.c === 9) continue; mk.lineWidth = Math.max(1, (ancho(v) + 1) * s2); mk.beginPath(); tz(v.p); mk.stroke(); }
+  mk.beginPath(); for (const e of eds) { tz(e.a[0]); mk.closePath(); } mk.fill(); for (const a of areas) if (a.c === 1) { mk.beginPath(); a.a.forEach(c => { tz(c); mk.closePath(); }); mk.fill('evenodd'); } for (const v of vias) { if (v.c === 9) continue; mk.lineWidth = Math.max(1, (ancho(v) + 1) * s2); mk.beginPath(); tz(v.p); mk.stroke(); }
   const ms = mk.getImageData(0, 0, M, M).data, libre = (x, y) => x > 1 && y > 1 && x < T - 1 && y < T - 1 && ms[((y * s2 | 0) * M + (x * s2 | 0)) * 4] < 90;
 
   // ---- malla del suelo
@@ -135,13 +140,13 @@ function construye(q, tx, ty, op) {
   }
   const nv = vias.filter(v => v.n >= 0 && (v.c < 9 || v.c === 12)).map(v => ({ n: q.n[v.n], c: v.c, v: v.v, w: ancho(v), p: v.p }));
   const ar2 = areas.filter(a => a.n >= 0).map(a => ({ n: q.n[a.n], c: a.c, p: a.a[0] }));
-  return { suelo: { p: sp, u: su, n: sn, i: new Uint32Array(si) }, b: B.fin(), c: C && C.fin(), arb: new Float32Array(arb), sem: new Float32Array(pal), h, img: cv.transferToImageBitmap(), info: pk, vias: nv, areas: ar2 };
+  return { suelo: { p: sp, u: su, n: sn, i: new Uint32Array(si) }, b: B.fin(), c: C && C.fin(), arb: new Float32Array(arb), sem: new Float32Array(pal), h, img: cv.transferToImageBitmap(), mk: k2.transferToImageBitmap(), agua: new Float32Array(agua), info: pk, vias: nv, areas: ar2 };
 }
 onmessage = async ev => {
   const m = ev.data; if (m.ini) { base = m.base; excl = m.excl; return; }
   try {
     const q = await abre(await bytes(`${base}c_${Math.floor(m.x / m.PK)}_${Math.floor(m.y / m.PK)}.bin`, m.o, m.n)), r = construye(q, m.x, m.y, m.op);
-    const tr = [r.img, r.h.buffer, r.arb.buffer, r.sem.buffer]; for (const g of [r.suelo, r.b, r.c]) if (g) for (const k in g) tr.push(g[k].buffer);
+    const tr = [r.img, r.mk, r.agua.buffer, r.h.buffer, r.arb.buffer, r.sem.buffer]; for (const g of [r.suelo, r.b, r.c]) if (g) for (const k in g) tr.push(g[k].buffer);
     postMessage({ k: m.k, r }, tr);
   } catch (e) { postMessage({ k: m.k, e: String(e && e.stack || e) }); }
 };
