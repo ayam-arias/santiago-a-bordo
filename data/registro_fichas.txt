@@ -28,7 +28,7 @@ chascona | título | La Chascona | -33.43111111 -70.63444444 | La Chascona es un
 funicular | título | Funicular de Santiago | -33.42822222 -70.63475 | El funicular de Santiago está ubicado en el cerro San Cristóbal, en la ciudad de Santiago 
 virgen | título | Santuario del Cerro San Cristóbal | -33.42526944 -70.63323611 | El Santuario de la Inmaculada Concepción del Cerro San Cristóbal es uno de los principales
 teleferico | búsqueda | Teleférico de Santiago | None None | El teleférico de Santiago, también conocido como Línea Pedro de Valdivia, es un medio de t
-italia | búsqueda | Barrio Italia | -33.44700833 -70.62491944 | El Barrio Italia, también llamado Barrio Santa Isabel, abarca el sector surponiente de la 
+italia | búsqueda | Santiago de Chile | -33.4375 -70.65 | Santiago, también conocido como Santiago de Chile, es la capital y ciudad más poblada del 
 costanera | título | Gran Torre Costanera | -33.41694444 -70.60666667 | La Gran Torre Costanera, hasta 2022 llamada Gran Torre Santiago, es un rascacielos inaugur
 titanium | título | Titanium La Portada | -33.4131 -70.6038 | Titanium La Portada es un rascacielos ubicado en la ciudad de Santiago de Chile. Está empl
 esculturas | título | Parque de las Esculturas | 19.65690014 -99.20615046 | El Parque de las Esculturas es un parque ecoturístico y museo al aire libre, ubicado en la
