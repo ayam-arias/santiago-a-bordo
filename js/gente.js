@@ -29,7 +29,7 @@ export class Gente {
   paso(dt, x, y, on, alt) {
     this.I.visible = this.V.visible = on; if (this.pal) this.pal.visible = on; for (const g of this.pu.values()) g.g.visible = on || alt < 900; if (!on) return; this.cu++;
     if (!this.L || Math.hypot(x - this.lx, y - this.ly) > 55 || this.cu % 200 === 0) this.rutas(x, y);
-    const M = this.I, A = M.geometry.attributes.paso, J = this.app.J, auto = this.app.modo === 'conducir', noche = this.W.U.uNoche.value, n = Math.round(Math.min(this.n, this.T / 9) * (1 - noche * .45) * (this.app.noche ? 1.4 : 1)); while (this.p.length < Math.min(this.n, n)) { const o = { i: this.p.length }; this.viste(M, o.i, o.i + 1); this.p.push(o); this.nace(o, x, y); }
+    const nMax = this.W.nivel === 'alto' ? this.n : Math.min(this.n, 150); const M = this.I, A = M.geometry.attributes.paso, J = this.app.J, auto = this.app.modo === 'conducir', noche = this.W.U.uNoche.value, n = Math.round(Math.min(nMax, this.T / 9) * (1 - noche * .45) * (this.app.noche ? 1.4 : 1)); while (this.p.length < Math.min(this.n, n)) { const o = { i: this.p.length }; this.viste(M, o.i, o.i + 1); this.p.push(o); this.nace(o, x, y); }
     let k = 0; for (const o of this.p) {
       if (o.i >= n) continue; if (!o.l) { this.nace(o, x, y); if (!o.l) continue; } const l = o.l; let v = o.v; o.d += v * o.s * dt; if (o.d < 0 || o.d > l[4]) { o.s *= -1; o.d = Math.max(0, Math.min(l[4], o.d)); if (Math.random() < .55) { this.nace(o, x, y); if (!o.l) continue; } }
       let px = l[0] + l[2] * o.d - l[3] * o.o, py = l[1] + l[3] * o.d + l[2] * o.o; const q = Math.hypot(px - x, py - y); if (q > 205) { this.nace(o, x, y); continue; }

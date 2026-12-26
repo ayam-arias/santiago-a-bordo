@@ -65,7 +65,7 @@ export function matMuro(s, U) {                              // edificios
   comun(s, U);
   s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 muro;varying vec2 vM;varying float vK;').replace('#include <color_vertex>', 'vColor=pow(color.rgb,vec3(2.2));vK=color.a*255.;vM=muro;').replace('#include <color_pars_vertex>', 'varying vec3 vColor;');
   pon(s, '#include <common>', `#include <common>
-varying vec2 vM;varying float vK;float hh(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+varying vec2 vM;varying float vK;uniform float uCal;float hh(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float caja(vec2 f,vec2 a,vec2 b,vec2 w){vec2 q=smoothstep(a-w,a+w,f)*(1.-smoothstep(b-w,b+w,f));return q.x*q.y;}`);
   pon(s, '#include <color_pars_fragment>', 'varying vec3 vColor;');
   pon(s, '#include <color_fragment>', `vec3 mc=vColor,luz=vec3(0.),shopL=vec3(0.);float n=0.,lejos=1.,r=0.,k=floor(vK+.5),loc=0.;if(k>4.5){loc=1.;k=3.;}float dCam=distance(cameraPosition,vP);vec3 tgw=normalize(vec3(1e-5)+cross(vec3(0.,1.,0.),normalize(cross(dFdx(vP),dFdy(vP)))));vec2 rel=vec2(0.);bool muro=vK>.5&&vM.y>-1.;
@@ -74,7 +74,7 @@ if(muro){vec2 paso,A,B;if(k<1.5){paso=vec2(6.,4.5);A=vec2(.2,.62);B=vec2(.8,.8);
 vec2 g=vM/paso,f=fract(g),id=floor(g),w=fwidth(g)*.7;n=caja(f,A,B,w);lejos=clamp(max(w.x,w.y)*1.6,0.,1.);float med=k<1.5?.11:k<2.5?.18:k<3.5?.32:.7;r=hh(id+floor(vColor.rg*91.));
 if(uE[1]>.5&&k<3.5){float ce=1.-smoothstep(25.,75.,distance(cameraPosition,vP));if(vColor.r>vColor.b*2.1){vec2 q=vM/vec2(.42,.16);q.x+=step(1.,mod(q.y,2.))*.5;vec2 z=fract(q);float ju=1.-smoothstep(.0,.12,min(min(z.x,1.-z.x)*2.6,min(z.y,1.-z.y)));mc*=1.+((hh(floor(q))-.5)*.3-ju*.28)*ce;rel+=vec2(0.,(step(.86,z.y)-step(z.y,.14))*.35)*ce;}vec2 d=(f-A)*paso,e=(B-f)*paso;float in1=step(0.,d.x)*step(0.,d.y)*step(0.,e.x)*step(0.,e.y);rel=rel*(1.-in1)+(ru(vM/1.3).ba-.502)*.55*ce*(1.-in1);rel+=vec2(1.-smoothstep(.0,.13,d.x)-(1.-smoothstep(.0,.13,e.x)),1.-smoothstep(.0,.13,d.y)-(1.-smoothstep(.0,.13,e.y)))*in1*1.1*(1.-lejos);}
 n=mix(n,med,lejos);vec3 v=mix(vec3(.05,.075,.1),vec3(.2,.29,.37),r*.6);if(k>3.5)v=vColor*.55+vec3(.02,.05,.08)*r;
-float det=(1.-smoothstep(45.,120.,dCam))*(1.-lejos),hz2=hh(id*1.31+7.);
+float det=(1.-smoothstep(45.*uCal,120.*uCal,dCam))*(1.-lejos),hz2=hh(id*1.31+7.);
 if(det>.01&&k>1.5){vec3 dw=normalize(vP-cameraPosition),nn=cross(tgw,vec3(0.,1.,0.));float dz=abs(dot(dw,nn));vec3 rd=vec3(dot(dw,tgw)*sign(dot(dFdx(vP),tgw)*dFdx(vM.x)+dot(dFdy(vP),tgw)*dFdy(vM.x)),dw.y,max(dz,.05)),ro=vec3(f*paso,0.),bx=vec3(paso,k>3.5?6.:3.6);vec3 tt=(step(0.,rd)*bx-ro)/(rd+vec3(1e-4));float tm=min(tt.x,min(tt.y,tt.z));vec3 hp=ro+rd*tm;
 vec3 pa=mix(vec3(.62,.55,.44),mix(vec3(.45,.5,.55),vec3(.6,.42,.33),hz2),step(.5,r)),c3=tm==tt.z?pa*(.8+.2*step(.5,fract(hp.x*.7+r))):tm==tt.x?pa*.72:rd.y>0.?vec3(.7):vec3(.26,.18,.12);if(tm==tt.z){vec2 mu=abs(hp.xy-vec2(paso.x*(.3+.4*r),paso.y*.28))-vec2(.55,.42);if(max(mu.x,mu.y)<0.)c3=mix(vec3(.3,.18,.12),vec3(.2,.3,.36),hz2);}
 c3*=.20*exp(-hp.z*.2)*(1.-uNoche*.75);float cu=step(.45,hz2)*max(step(B.y-(B.y-A.y)*(.15+.7*fract(r*5.3))*step(.6,r),f.y),step(.5,abs(f.x-(A.x+B.x)*.5)/(B.x-A.x)*(1.4+r)));vec3 co=mix(vec3(.62,.6,.55),vec3(.5,.42,.36),step(.75,r))*(.42+.12*sin(vM.x*34.))*(1.-uNoche*.7);c3=mix(c3,co,cu*step(k,3.5));v=mix(v,c3+vec3(.012,.018,.024),det);

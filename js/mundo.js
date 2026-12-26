@@ -18,7 +18,7 @@ export class Mundo {
     this.s = new THREE.Scene(); this.cam = new THREE.PerspectiveCamera(58, 1, .3, 160000); this.s.fog = new THREE.FogExp2(0xbfd3e2, .00006);
     this.sol = new THREE.DirectionalLight(0xffffff, 3); this.sol.castShadow = true; const m = movil ? 1024 : 2048; this.sol.shadow.mapSize.set(m, m); this.sol.shadow.bias = -.0004; this.sol.shadow.normalBias = .4; const c = this.sol.shadow.camera; c.left = c.bottom = -130; c.right = c.top = 130; c.near = 10; c.far = 900; this.s.add(this.sol, this.sol.target);
     this.cielo = new THREE.HemisphereLight(0xcfe4ff, 0x8a7a60, 1.4); this.s.add(this.cielo);
-    this.t = new Map(); this.cola = []; this.ocupado = 0; this.U = { uNoche: { value: 0 }, uT: { value: 0 }, uMando: { value: null }, uMandoA: { value: 0 }, uExt: { value: new THREE.Vector4() }, uRu: { value: texRuido() }, uSol: { value: new THREE.Vector3(0, 1, 0) }, uSolC: { value: new THREE.Color() }, uCa: { value: new THREE.Color() }, uCb: { value: new THREE.Color() }, uE: { value: new Array(12).fill(1) }, uFaro: { value: new THREE.Vector4() }, uFaroD: { value: new THREE.Vector3(0, 0, 1) }, uRef: { value: null }, uRefM: { value: new THREE.Matrix4() }, uRefA: { value: 0 }, uDet: { value: null }, uDetE: { value: new THREE.Vector4(0, 0, 0, 0) } };
+    this.t = new Map(); this.cola = []; this.ocupado = 0; this.U = { uCal: { value: 1 }, uNoche: { value: 0 }, uT: { value: 0 }, uMando: { value: null }, uMandoA: { value: 0 }, uExt: { value: new THREE.Vector4() }, uRu: { value: texRuido() }, uSol: { value: new THREE.Vector3(0, 1, 0) }, uSolC: { value: new THREE.Color() }, uCa: { value: new THREE.Color() }, uCb: { value: new THREE.Color() }, uE: { value: new Array(12).fill(1) }, uFaro: { value: new THREE.Vector4() }, uFaroD: { value: new THREE.Vector3(0, 0, 1) }, uRef: { value: null }, uRefM: { value: new THREE.Matrix4() }, uRefA: { value: 0 }, uDet: { value: null }, uDetE: { value: new THREE.Vector4(0, 0, 0, 0) } };
     tinta.piedra = s => matPiedra(s, this.U); this.nivel = 'medio'; this.post = new Post(r, this.U);
     this.domo(); this.materiales(); addEventListener('resize', () => this.talla()); this.talla();
   }
@@ -139,7 +139,7 @@ export class Mundo {
   sombra(p, r = 130) { const c = this.sol.shadow.camera; if (c.right !== r) { c.left = c.bottom = -r; c.right = c.top = r; c.far = 700 + r * 5; c.updateProjectionMatrix(); this.sol.shadow.normalBias = r / 300; } const paso = r / 64; this.sol.target.position.set(Math.round(p.x / paso) * paso, p.y, Math.round(p.z / paso) * paso); this.sol.position.copy(this.sol.target.position).addScaledVector(this.dir, 350 + r * 2); }
   dibuja(dt) {
     if (!this.listo) return;
-    this.cu = (this.cu || 0) + 1; const cx = this.cam.position.x, cy = -this.cam.position.z; if (this.cu % 10 === 1) for (const t of this.t.values()) for (const a of t.arb || []) { const d = Math.hypot(a.userData.c[0] - cx, a.userData.c[1] - cy); const ce = d < 215 && !movil; a.geometry = ce ? this.gArb : this.gArb2; a.material = ce ? this.mArbC : this.mArb; a.castShadow = d < 330 && !movil; }
+    this.cu = (this.cu || 0) + 1; const cx = this.cam.position.x, cy = -this.cam.position.z; if (this.cu % 10 === 1) for (const t of this.t.values()) for (const a of t.arb || []) { const d = Math.hypot(a.userData.c[0] - cx, a.userData.c[1] - cy); const ce = d < (this.dArb || 135) && !movil; a.geometry = ce ? this.gArb : this.gArb2; a.material = ce ? this.mArbC : this.mArb; a.castShadow = d < 330 && !movil; }
     if (this.cu % 15 === 1) { this.mueveFino(cx, cy); this.mueveSat(cx, cy); if (this.cam.position.y - this.altR(cx, cy) < 6000) this.bosque(cx, cy); } if (this.bos) this.bos.visible = this.U.uMandoA.value < .5;
     this.r.shadowMap.autoUpdate = false; if (this.cu % 2 === 0 || this.cu < 5) this.r.shadowMap.needsUpdate = true;                 // sombras cada dos cuadros
     this.U.uT.value += dt; const T = this.U.uT.value % 24, f = T < 10 ? 2 : T < 12 ? 1 : 0; if (f !== this.fase) { this.fase = f; } for (const t of this.t.values()) if (t.luz) t.luz.forEach((l, i) => l.visible = i === f);
@@ -147,7 +147,7 @@ export class Mundo {
     this.pinta(c, al);
   }
   // nivel: 'alto', 'medio' o 'celular'
-  ponNivel(n) { this.nivel = n; this.N = { ...NIVEL[n] }; this.r.setPixelRatio(Math.min(devicePixelRatio, this.N.pr)); this.talla(); this.aplicaEf(); }
+  ponNivel(n) { this.nivel = n; this.U.uCal.value = n === 'alto' ? 1 : .36; this.dArb = n === 'alto' ? 215 : 135; this.N = { ...NIVEL[n] }; this.r.setPixelRatio(Math.min(devicePixelRatio, this.N.pr)); this.talla(); this.aplicaEf(); }
   aplicaEf() { const E = this.U.uE.value; this.sol.castShadow = !!E[4] && !this.sinSombra; this.r.shadowMap.needsUpdate = true; this.r.toneMapping = E[11] ? THREE.ACESFilmicToneMapping : THREE.LinearToneMapping; if (this.h != null) this.hora(this.h); }
   // material de carrocería, vidrio y ruedas para el vehículo propio y el tránsito
   matAuto(o, ru, borde) { const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: ru, metalness: 0, envMapIntensity: .55, ...o }); m.onBeforeCompile = s => { matAuto(s, this.U); s.uniforms.uBorde = { value: borde ? 1 : 0 }; }; m.customProgramCacheKey = () => 'auto'; return m; }
