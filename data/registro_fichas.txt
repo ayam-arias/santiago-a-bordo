@@ -33,7 +33,6 @@ costanera | título | Gran Torre Costanera | -33.41694444 -70.60666667 | La Gran
 titanium | título | Titanium La Portada | -33.4131 -70.6038 | Titanium La Portada es un rascacielos ubicado en la ciudad de Santiago de Chile. Está empl
 esculturas | búsqueda | Museo Parque de las Esculturas de Providencia | -33.42018056 -70.61290556 | El museo Parque de las Esculturas de Providencia es un museo al aire libre, ubicado en la 
 bicentenario | título | Parque Bicentenario (Vitacura) | -33.39988611 -70.60213611 | El Parque Bicentenario es un parque público situado en la comuna de Vitacura en la ciudad 
-arauco | título | Parque Arauco | None None | Parque Arauco S.A. es una empresa inmobiliaria chilena, centrada principalmente en la expl
 dominicos | búsqueda | Iglesia de Los Dominicos (Santiago de Chile) | -33.40758333 -70.54175278 | La iglesia de Los Dominicos, llamada oficialmente iglesia de San Vicente Ferrer, es un tem
 bahai | búsqueda | Templo Bahaí de Chile | -33.4722 -70.5092 | El Templo Bahaí de Chile es un templo de adoración del bahaísmo. Está ubicado en la comuna
 estadio | título | Estadio Nacional Julio Martínez Prádanos | -33.46444444 -70.61055556 | El Estadio Nacional Julio Martínez Prádanos, más conocido como Estadio Nacional, es el pri
