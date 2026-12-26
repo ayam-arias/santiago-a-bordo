@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo con estos datos."
+type: software
+title: "Santiago a Bordo: gemelo digital jugable de la Región Metropolitana"
+version: "0.1.0"
+date-released: "2026-12-26"
+abstract: "Juego y visor 3D de la Región Metropolitana de Santiago con datos abiertos: conducción, bus turístico, vuelo, caminata y puesto de mando para analizar las 52 comunas."
+authors:
+  - given-names: "Ian"
+    family-names: "Arias-Carrasco"
+    orcid: "https://orcid.org/0009-0000-6518-7572"
+    affiliation: "Instituto Profesional Santo Tomás; Instituto Profesional AIEP"
+repository-code: "https://github.com/ayam-arias/santiago-a-bordo"
+url: "https://ayam-arias.github.io/santiago-a-bordo/"
+keywords:
+  - "gemelo digital"
+  - "Santiago de Chile"
+  - "OpenStreetMap"
+  - "patrimonio"
+  - "movilidad urbana"

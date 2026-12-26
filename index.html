@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es-CL" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Santiago a Bordo · by GeoIAN</title>
+<meta name="description" content="Gemelo digital jugable de la Región Metropolitana: conduce, toma el bus turístico, sobrevuela los hitos y analiza las 52 comunas con datos abiertos.">
+<meta name="theme-color" content="#0F1726">
+<link rel="icon" href="assets/geoian-favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Santiago a Bordo · by GeoIAN"><meta property="og:description" content="Conduce, recorre y analiza la Región Metropolitana en 3D con datos abiertos."><meta property="og:type" content="website"><meta property="og:url" content="https://ayam-arias.github.io/santiago-a-bordo/"><meta property="og:image" content="https://ayam-arias.github.io/santiago-a-bordo/assets/captura.jpg">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="m-portada">
+<canvas id="c" aria-label="Vista 3D de Santiago"></canvas>
+<div id="rotulos" aria-hidden="true"></div>
+
+<section id="portada">
+  <div class="pt">
+    <img src="assets/geoian-logo-dark.svg" alt="GeoIAN" width="118" height="33">
+    <h1>Santiago<br>a Bordo</h1>
+    <p class="baj">La Región Metropolitana completa, en 3D y con datos abiertos. Elige cómo subirte.</p>
+    <div class="recorridos" id="menu">
+      <button data-modo="conducir"><b>Conducir</b><span>Al volante por calles reales, con GPS y pasajeros</span></button>
+      <button data-modo="tour"><b>Bus turístico</b><span>Dos pisos, audioguía y diez paradas</span></button>
+      <button data-modo="volar"><b>Sobrevolar</b><span>Hitos, barrios históricos y cerros desde el aire</span></button>
+      <button data-modo="caminar"><b>Caminar</b><span>El casco histórico a paso de peatón</span></button>
+      <button data-modo="mando"><b>Puesto de mando</b><span>52 comunas: transporte, servicios y cobertura</span></button>
+    </div>
+    <div id="carga"><i></i><span>Cargando relieve y comunas…</span></div>
+  </div>
+</section>
+
+<header id="hud">
+  <button class="ib" id="bMenu" aria-label="Volver al menú"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div id="placa"><strong id="calle">Santiago</strong><span id="comuna"></span></div>
+  <div class="der">
+    <button class="ib" id="bIr" aria-label="Ir a una comuna, un hito o un lugar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Ir a…</span></button>
+    <button class="ib" id="bPas" aria-label="Pasaporte patrimonial"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 8h6M9 16h6"/><circle cx="12" cy="12" r="1.6"/></svg><span id="nSel">0</span></button>
+    <button class="ib" id="bAj" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg></button>
+  </div>
+</header>
+
+<div id="gps" hidden><svg viewBox="0 0 24 24"><path d="M12 2l7 19-7-4-7 4z"/></svg><div><b id="gN"></b><span id="gD"></span></div><button id="gX" aria-label="Cancelar ruta">×</button></div>
+<div id="aviso" role="status" aria-live="polite"></div>
+<div id="tarjeta" hidden></div>
+<div id="tablero"><canvas id="mini" width="220" height="220" aria-hidden="true"></canvas><div id="vel"><b>0</b><span>km/h</span></div></div>
+<div id="acciones"></div>
+<div id="tactil" aria-hidden="true"><div id="joy"><i></i></div><button id="tH">Bocina</button><button id="tM">Freno de mano</button><button id="tF">Freno</button><button id="tA">Acelerar</button></div>
+<div id="tourbar" hidden></div>
+<aside id="mando" hidden></aside>
+<dialog id="dlg"></dialog>
+<noscript>Este juego necesita JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

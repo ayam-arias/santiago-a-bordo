@@ -47,7 +47,7 @@ H = [
 ('titanium','Titanium La Portada',S,r'edificio titanium',-70.6045,-33.4166,700,'Titanium La Portada',dict(m='titanium',r=26,h=205,g=74)),
 ('esculturas','Parque de las Esculturas',B,r'parque de las esculturas',-70.6130,-33.4180,900,'Parque de las Esculturas',{}),
 ('bicentenario','Parque Bicentenario',G,r'parque bicentenario$',-70.6020,-33.4010,1500,'Parque Bicentenario (Vitacura)',{}),
-('arauco','Parque Arauco',S,r'parque arauco',-70.5775,-33.4020,900,'Parque Arauco',{}),
+('arauco','Parque Arauco',S,r'parque arauco',-70.5775,-33.4020,900,None,dict(t='Centro comercial en la avenida Presidente Kennedy, Las Condes, junto al parque Araucano. Aquí comienza el recorrido en bus de dos pisos.')),
 ('mui','Museo Interactivo Las Condes',B,r'museo interactivo las condes',-70.5955,-33.4180,1800,None,dict(t='Museo interactivo de la comuna de Las Condes, cerca del eje Apoquindo y del barrio El Golf.')),
 ('dominicos','Iglesia y Pueblito de Los Dominicos',B,r'pueblito.*dominicos|los dominicos',-70.5395,-33.4080,1200,'Pueblito Los Dominicos',dict(h=26)),
 ('bahai',"Templo Bahá'í de Sudamérica",T,r'baha',-70.5086,-33.4722,1500,'Templo bahaí de Sudamérica',dict(m='bahai',r=24,h=40)),

@@ -31,7 +31,7 @@ jobs:
           set -o pipefail
           python scripts/pipeline.py 2>&1 | tee registro.txt
       - name: Guardar el registro aunque falle
-        if: always()
+        if: success() || failure()
         run: |
           mkdir -p data && tail -c 20000 registro.txt > data/registro.txt
           git config user.name "geoian-bot"
