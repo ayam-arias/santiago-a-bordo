@@ -1,0 +1,14 @@
+05:29:44 descargado trabajo/chile.tmp 345978 KB
+05:30:25 {'vias': 382383, 'areas': 134222, 'puntos': 286114, 'comunas': 243, 'rel': 0}
+05:30:25 comunas 52 faltan set()
+05:30:36 relieve (5376, 6144) -1396.489 6564.295
+05:30:36 Overture 2026-12-16.0
+05:30:53 edificios 3059443
+Traceback (most recent call last):
+  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/pipeline.py", line 568, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/pipeline.py", line 232, in main
+    h, n = d['h'][i], d['n'][i]; h = float(h) if h is not None else np.nan; n = float(n) if n is not None else np.nan
+                                                                                ^^^^^^^^
+ValueError: could not convert string to float: '?'
