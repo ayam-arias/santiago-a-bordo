@@ -1,14 +1,25 @@
-05:29:44 descargado trabajo/chile.tmp 345978 KB
-05:30:25 {'vias': 382383, 'areas': 134222, 'puntos': 286114, 'comunas': 243, 'rel': 0}
-05:30:25 comunas 52 faltan set()
-05:30:36 relieve (5376, 6144) -1396.489 6564.295
-05:30:36 Overture 2026-12-16.0
-05:30:53 edificios 3059443
-Traceback (most recent call last):
-  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/pipeline.py", line 568, in <module>
-    if __name__ == '__main__': main()
-                               ^^^^^^
-  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/pipeline.py", line 232, in main
-    h, n = d['h'][i], d['n'][i]; h = float(h) if h is not None else np.nan; n = float(n) if n is not None else np.nan
-                                                                                ^^^^^^^^
-ValueError: could not convert string to float: '?'
+05:33:18 descargado trabajo/chile.tmp 345978 KB
+05:34:14 {'vias': 382383, 'areas': 134222, 'puntos': 286114, 'comunas': 243, 'rel': 0}
+05:34:14 comunas 52 faltan set()
+05:34:21 relieve (5376, 6144) 0.0 6564.295
+05:34:22 Overture 2026-12-16.0
+05:34:44 edificios 3059443
+05:36:23 edificios escritos 1653656
+05:36:26 bloques.json 1553 KB
+05:36:48 tramos de vía 238762
+05:36:59 árboles 101449
+05:37:00 nombres.json 561 KB
+05:37:11 descargado trabajo/gtfs.zip 12528 KB
+05:37:11 ['trips.txt', 'agency.txt', 'calendar.txt', 'calendar_dates.txt', 'feed_info.txt', 'frequencies.txt', 'levels.txt', 'pathways.txt', 'routes.txt', 'shapes.txt', 'stop_times.txt', 'stops.txt']
+05:37:16 GTFS 14 metro 0 tren 717 bus 12134 paraderos 230 estaciones
+05:37:16 transporte.json 521 KB
+05:37:16 servicios.json 1416 KB
+05:37:16 {'biblioteca': 124, 'patrimonio': 471, 'farmacia': 1234, 'mirador': 393, 'supermercado': 597, 'bencina': 519, 'museo': 169, 'deporte': 569, 'policia': 168, 'bomberos': 177, 'cultura': 250, 'salud': 529, 'hospital': 73, 'universidad': 286, 'municipio': 64, 'colegio': 3454, 'jardin': 1383, 'feria': 95, 'cargador': 117, 'paradero': 12131, 'metro': 230}
+05:38:47 comunas.json 142 KB
+05:38:47 lineas.json 243 KB
+05:38:58 red vial 201340 nodos 270298 aristas 4323 KB
+05:39:03 relieve.json 0 KB
+05:39:03 base.jpg 2295 KB (4096, 3511)
+05:39:21 indice.json 224 KB
+05:39:21 teselas 10064 paquetes 87 48 MB
+05:39:21 fuentes.json 0 KB
