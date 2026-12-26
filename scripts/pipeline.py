@@ -406,7 +406,7 @@ def main():
         g = CG[i]; m = cc[ih] == i; gg = shapely.simplify(g, 25)
         rp = max(gg.geoms, key=lambda q: q.area) if gg.geom_type == 'MultiPolygon' else gg
         ce = cen[ih][m]; centro = np.median(ce, axis=0) if len(ce) else np.array(g.representative_point().coords[0])
-        mu = [p for p in sal.get('municipio', []) if p[3] == i and 'municip' in norm(p[2] or 'municip')]
+        mu = [p for p in sal.get('municipio', []) if p[3] == i and re.search(r'^(ilustre |i\. )?municipalidad', norm(p[2]))]; mu.sort(key=lambda p: math.hypot(p[0]-centro[0], p[1]-centro[1]))
         fichas.append(dict(n=n, prov=pob[n][0], pob=pob[n][1], km2=round(g.area/1e6 * float(1), 1), c=[round(float(v)) for v in centro], mun=mu[0][:3] if mu else None,
             edif=int((ok & (cc == i)).sum()), alt=[int(v) for v in altsrc[i]], verde=round(uv.intersection(g).area/1e4, 1), ciclo=round(uc.intersection(g).length/1000, 1),
             cob={k: round(float(v[0][m].mean()*100), 1) for k, v in cob.items()} if m.any() else {}, med={k: round(float(np.median(v[1][m]))) for k, v in cob.items()} if m.any() else {},
@@ -425,6 +425,8 @@ def main():
     empaqueta(tes, rel, preg)
     FUENTES['generado'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
     escribe('fuentes.json', dict(FUENTES, proy=dict(lat0=LAT0, lon0=LON0, R=R), edificios=nb, tramos=nv, arboles=arb))
+
+def limpia(n): return re.sub(r'\s+(Direcci[oó]n|Dir\.)\s.*$', '', n).strip()
 
 def gtfs(comuna_de):
     out = dict(lineas=[], buses=[], tren=[]); sv = dict(paradero=[], metro=[], tren=[])
@@ -449,7 +451,15 @@ def gtfs(comuna_de):
         c = cal.get(t['service_id'], {}); lab = c.get('monday', '1') == '1' or c.get('wednesday', '1') == '1'
         k = (t['route_id'], t.get('direction_id', '0'))
         if k not in prim or (lab and not prim[k][1]): prim[k] = (t['trip_id'], lab)
-    shp = defaultdict(list); usa = {trips[v[0]].get('shape_id') for v in prim.values()}
+    # Metro: se elige el viaje con más estaciones (evita recorridos parciales y rutas expresas)
+    met = {r for r, v in routes.items() if v['route_type'] in ('1', '2')}; nst = defaultdict(int)
+    for s in rd('stop_times.txt'):
+        t = trips.get(s['trip_id'])
+        if t and t['route_id'] in met: nst[s['trip_id']] += 1
+    for tid, n in nst.items():
+        t = trips[tid]; k = (t['route_id'], t.get('direction_id', '0'))
+        if n > nst.get(prim[k][0], 0): prim[k] = (tid, True)
+    usa = {trips[v[0]].get('shape_id') for v in prim.values()}; shp = defaultdict(list)
     for s in rd('shapes.txt'):
         if s['shape_id'] in usa: shp[s['shape_id']].append((int(s['shape_pt_sequence']), float(s['shape_pt_lon']), float(s['shape_pt_lat'])))
     tset = {v[0] for v in prim.values()}; seq = defaultdict(list)
@@ -476,7 +486,7 @@ def gtfs(comuna_de):
         co = [round(v) for v in np.asarray(ls.coords).ravel()]; f = round(sum(fr[rid, di])/2, 1)
         e = dict(id=r.get('route_short_name') or rid, n=r.get('route_long_name', ''), col=r.get('route_color') or '', d=di, h=t.get('trip_headsign', ''), f=f, p=co)
         if tipo in ('1', '2'):
-            e['e'] = [[round(stops[s][0]), round(stops[s][1]), stops[s][2]] for s in st]; out['lineas' if tipo == '1' else 'tren'].append(e)
+            e['e'] = [[round(stops[s][0]), round(stops[s][1]), limpia(stops[s][2])] for s in st]; out['lineas' if tipo == '1' else 'tren'].append(e)
         else:
             out['buses'].append(e)
             for s in set(st): ps[s].add(e['id']); pf[s] += f

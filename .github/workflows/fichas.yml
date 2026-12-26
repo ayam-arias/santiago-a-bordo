@@ -1,0 +1,27 @@
+name: Ubicar hitos y traer sus fichas
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/hitos.py", "scripts/fichas.py", ".github/workflows/fichas.yml"]
+  workflow_run:
+    workflows: ["Generar datos de la ciudad"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+jobs:
+  fichas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q requests
+      - run: |
+          python scripts/hitos.py
+          python scripts/fichas.py | tee data/registro_fichas.txt
+          git config user.name "geoian-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data && git diff --cached --quiet || git commit -q -m "datos: hitos y fichas ($(TZ=America/Santiago date +'%d-%m-%Y %H:%M'))"
+          git pull --rebase -q && git push -q
