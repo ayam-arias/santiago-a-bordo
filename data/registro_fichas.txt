@@ -31,7 +31,7 @@ teleferico | búsqueda | Teleférico de Santiago | None None | El teleférico de
 italia | búsqueda | Santiago de Chile | -33.4375 -70.65 | Santiago, también conocido como Santiago de Chile, es la capital y ciudad más poblada del 
 costanera | título | Gran Torre Costanera | -33.41694444 -70.60666667 | La Gran Torre Costanera, hasta 2022 llamada Gran Torre Santiago, es un rascacielos inaugur
 titanium | título | Titanium La Portada | -33.4131 -70.6038 | Titanium La Portada es un rascacielos ubicado en la ciudad de Santiago de Chile. Está empl
-esculturas | título | Parque de las Esculturas | 19.65690014 -99.20615046 | El Parque de las Esculturas es un parque ecoturístico y museo al aire libre, ubicado en la
+esculturas | búsqueda | Museo Parque de las Esculturas de Providencia | -33.42018056 -70.61290556 | El museo Parque de las Esculturas de Providencia es un museo al aire libre, ubicado en la 
 bicentenario | título | Parque Bicentenario (Vitacura) | -33.39988611 -70.60213611 | El Parque Bicentenario es un parque público situado en la comuna de Vitacura en la ciudad 
 arauco | título | Parque Arauco | None None | Parque Arauco S.A. es una empresa inmobiliaria chilena, centrada principalmente en la expl
 dominicos | búsqueda | Iglesia de Los Dominicos (Santiago de Chile) | -33.40758333 -70.54175278 | La iglesia de Los Dominicos, llamada oficialmente iglesia de San Vicente Ferrer, es un tem
@@ -69,7 +69,7 @@ yeso | título | Embalse El Yeso | -33.65 -70.06666667 | El embalse El Yeso es u
 farellones | búsqueda | Farellones | -33.35083333 -70.31388889 | Farellones es un poblado y centro de esquí ubicado a 36 km de Santiago de Chile, enclavado
 yerbaloca | título | Santuario de la naturaleza Yerba Loca | -33.3333 -70.3 | El Santuario Natural de Yerba Loca es un área protegida de Chile que se extiende desde la 
 plomo | título | Cerro El Plomo | -33.23277778 -70.21222222 | El cerro El Plomo es una montaña ubicada en la Región Metropolitana de Santiago. Con una a
-buin | búsqueda | Buin (Chile) | -33.73333333 -70.75 | Buin es una comuna y ciudad chilena [citación requerida para la afirmación de Ciudad y Com
+buin | búsqueda | Buin (Chile) | -33.73333333 -70.75 | Buin es una comuna y ciudad chilena ubicada en la Región Metropolitana, en el sector sur d
 santarita | título | Viña Santa Rita | None None | Sociedad Anónima Viña Santa Rita es una empresa chilena dedicada al cultivo de viñas y a l
 paine | título | Paine | -33.81666667 -70.75 | Paine es una comuna y ciudad chilena, ubicada en la provincia de Maipo, en la Región Metro
 talagante | título | Talagante | -33.66666667 -70.93333333 | Talagante es una ciudad y comuna chilena, capital de la provincia homónima de la Región Me
