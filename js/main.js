@@ -30,7 +30,7 @@ async function inicia() {
   document.querySelectorAll('#menu button').forEach(b => { b.disabled = false; b.onclick = () => entra(b.dataset.modo); });
   $('#nSel').textContent = app.sellos.size; mando = app.mando = new Mando(app, { W, comunas, umbral, serv, trans, lineas, tarjeta, aviso, vuela, comunaEn, V });
   lineasAereas(); const g = hitos.find(h => h.id === 'costanera') || hitos[0]; Object.assign(app.O, { x: g.x - 900, y: g.y - 700, d: 2100, az: .9, pi: .38 });
-  red = app.red = new Red(); red.carga().then(() => { app.traf = new Trafico(); }).catch(e => console.error('red vial', e));
+  red = app.red = new Red(); red.carga().then(() => { app.traf = new Trafico(); if (app.modo === 'conducir' && !app.J.v) aparece(app.J.x, app.J.y); }).catch(e => console.error('red vial', e));
   const q = new URLSearchParams(location.search); if (q.get('modo')) entra(q.get('modo'));
 }
 export function comunaEn(x, y) { for (const c of comunas) for (let i = 0; i < c.p.length; i++) { const b = c.bb[i]; if (x >= b[0] && y >= b[1] && x <= b[2] && y <= b[3] && dentro(c.p[i], x, y)) return c; } return null; }
@@ -224,8 +224,8 @@ function paso(dt) {
   if (++n % 4 === 0) rotulos(); if (n % 12 === 0) { ponHitos(); if (md !== 'mando' && md !== 'portada') mini(); $('#vel b').textContent = Math.round(Math.abs(J.v) * 3.6); } if (n % 20 === 0 && md !== 'portada') { const q = comunaEn(c.x, c.y), v = al < 1600 ? W.calle(c.x, c.y) : null; $('#calle').textContent = v?.n || (aire ? q?.n || 'Región Metropolitana' : 'Calle sin nombre'); $('#comuna').textContent = v || !aire ? q?.n || '' : 'Región Metropolitana'; if (!aire) sella(); } mando?.paso(dt, n);
 }
 // calidad automática: si el equipo no llega a 30 cuadros por segundo, baja resolución, sombras y distancia; nunca al revés durante la partida
-let cT0 = 0, cN = 0, nivel = 0; const NIV = [() => W.r.setPixelRatio(1), () => { W.sol.shadow.mapSize.set(1024, 1024); W.sol.shadow.map?.dispose(); W.sol.shadow.map = null; app.arbSombra = 1; }, () => { app.rad = Math.min(app.rad, 1); W.ult = ''; }, () => { W.r.setPixelRatio(.75); }, () => { W.r.shadowMap.enabled = false; W.sol.castShadow = false; }];
-function mide(t) { if (document.hidden || W.ocupado || !W.listo || app.modo === 'portada') { cT0 = 0; return; } if (!cT0) { cT0 = t; cN = 0; return; } cN++; if (t - cT0 > 2500) { const f = cN / (t - cT0) * 1000; app.fps = Math.round(f); if (f < 30 && nivel < NIV.length) { NIV[nivel++](); W.talla(); } cT0 = 0; } }
+let cT0 = 0, cN = 0, cU = 0, nivel = 0; const NIV = [() => W.r.setPixelRatio(1), () => { W.sol.shadow.mapSize.set(1024, 1024); W.sol.shadow.map?.dispose(); W.sol.shadow.map = null; app.arbSombra = 1; }, () => { app.rad = Math.min(app.rad, 1); W.ult = ''; }, () => { W.r.setPixelRatio(.75); }, () => { W.r.shadowMap.enabled = false; W.sol.castShadow = false; }];
+function mide(t) { if (document.hidden || W.ocupado || !W.listo || app.modo === 'portada') { cT0 = 0; return; } if (!cT0) { cT0 = cU = t; cN = 0; return; } cN++; if (t - cU > 400) { cU = t; cT0 = 0; return; } cU = t; if (t - cT0 > 2500) { const f = cN / (t - cT0) * 1000; app.fps = Math.round(f); if (f < 30 && nivel < NIV.length) { NIV[nivel++](); W.talla(); } cT0 = 0; } }
 function ciclo(t) { if (!app.alto) requestAnimationFrame(ciclo); const dt = Math.min(.05, Math.max(0, (t - t0) / 1000)); t0 = t; if (!document.hidden) { paso(dt); W.dibuja(dt); mide(t); } }
 app.paso = (dt = .033, k = 1) => { for (let i = 0; i < k; i++) paso(dt); W.dibuja(dt); }; app.entra = entra; app.vuela = vuela; app.aparece = aparece; app.destino = destino; app.parteTour = parteTour; app.K = K; app.T = T;
 inicia().catch(e => { console.error(e); $('#carga span').textContent = 'No se pudo cargar la ciudad. Revisa tu conexión y recarga la página.'; });
