@@ -23,5 +23,9 @@ Autor: Ian Arias Carrasco, ingeniero en geomensura y cartografía, docente y div
 - No incluir recintos militares ni datos institucionales. La capa "Carabineros y PDI" solo usa lo publicado en OpenStreetMap.
 - No usar marcas ni logos de empresas de buses, tiendas o recintos: solo nombres para ubicar.
 - Los hitos son maquetas interpretativas y así debe decirlo la interfaz.
+- El modo de análisis se llama "Santiago desde arriba"; no usar "puesto de mando" ni otro lenguaje militar en la interfaz.
+- Cuenta en `js/cuenta.js`: usa las funciones `tb_*` de Topoblox. No cambiar la base sin permiso ni subir la clave "service_role". La partida solo toca claves `geoian.santiago.*` y conserva las demás.
+- Vendedores, toldos y organilleros se muestran con respeto y como representación. Los peatones siempre se apartan: no se puede golpear a nadie.
+- Los sellos y la Noche de los museos son inspirados, no oficiales. El estado de un museo solo se indica con fuente y fecha (`scripts/museos.py`).
 - Prueba local: `python -m http.server` en esta carpeta y abrir http://localhost:8000.
 - Efectos visuales en `js/efectos.js`: cada técnica tiene un interruptor en `uE` y debe poder apagarse. Física en `js/fisica.js`: si Jolt no carga, el juego debe seguir. No cambiar controles ni velocidad al tocar gráficos.

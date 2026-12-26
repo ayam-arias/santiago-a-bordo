@@ -1,4 +1,4 @@
-/* Santiago a Bordo · GeoIAN · puesto de mando: capas, fichas comunales, cobertura, planificador y transporte */
+/* Santiago a Bordo · GeoIAN · Santiago desde arriba: capas, fichas comunales, cobertura, planificador y transporte */
 import { THREE, movil } from './mundo.js';
 import { Senda } from './ruta.js';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), num = (v, d = 0) => Number(v).toLocaleString('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d });

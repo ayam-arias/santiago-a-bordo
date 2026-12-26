@@ -3,7 +3,7 @@ name: Ubicar hitos y traer sus fichas
 on:
   workflow_dispatch:
   push:
-    paths: ["scripts/hitos.py", "scripts/fichas.py", ".github/workflows/fichas.yml"]
+    paths: ["scripts/hitos.py", "scripts/museos.py", "scripts/fichas.py", ".github/workflows/fichas.yml"]
   workflow_run:
     workflows: ["Generar datos de la ciudad"]
     types: [completed]
@@ -20,6 +20,7 @@ jobs:
       - run: pip install -q requests
       - run: |
           python scripts/hitos.py
+          python scripts/museos.py
           python scripts/fichas.py | tee data/registro_fichas.txt
           git config user.name "geoian-bot"
           git config user.email "actions@users.noreply.github.com"

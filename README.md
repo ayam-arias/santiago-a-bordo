@@ -13,8 +13,14 @@ Gemelo digital jugable de la Región Metropolitana de Santiago. Sirve para recor
 | Conducir | Calles reales con sentido de tránsito, GPS, tránsito simulado, pasajeros y cuatro vehículos |
 | Bus turístico | Tres recorridos en un bus de dos pisos, con audioguía y paradas |
 | Sobrevolar | Hitos, barrios históricos, cerros y cordillera |
-| Caminar | Recorrido a pie; los hitos visitados entregan un sello del pasaporte patrimonial |
-| Puesto de mando | Capas de servicios, fichas y comparación de comunas, cobertura, planificador, metro y recorridos RED, descarga en CSV |
+| Caminar | Recorrido a pie entre peatones, organilleros, vendedores y palomas |
+| Santiago desde arriba | Capas de servicios, fichas y comparación de comunas, cobertura, planificador, metro y recorridos RED, descarga en CSV |
+| Noche de los museos | Cuatro circuitos nocturnos por museos marcados con haces de luz; cada visita entrega un sello dorado |
+| Modo cine | Nueve tomas de cámara, sin interfaz, de la cordillera al centro |
+
+**Pasaporte patrimonial.** Reúne 187 lugares, 110 de ellos museos o casas museo publicados en OpenStreetMap. Los sellos son dibujos propios, inspirados en los pasaportes patrimoniales; no son timbres oficiales. Antes de una visita real, confirme horarios y estado de cada museo.
+
+**Cuenta opcional.** Se puede jugar sin cuenta. Con apodo y PIN de 4 a 6 números, la misma cuenta de Topoblox guarda sellos y puntos en la nube. No pide nombre, correo ni ubicación. El avance se puede borrar desde el pasaporte.
 
 ## Uso
 
@@ -45,15 +51,20 @@ Los choques con conos, basureros, vallas, cajas y autos del tránsito usan Jolt 
 | Metro, recorridos y paraderos | GTFS del Directorio de Transporte Público Metropolitano | versión en `data/fuentes.json` |
 | Población | INE, Censo 2024 | 2024 |
 | Relieve | Terrain Tiles en AWS (SRTM y otros) | sin fecha única |
+| Imagen de cerros y cordillera | Contiene datos modificados de Copernicus Sentinel (2026), Sentinel-2 a 10 m en la ciudad | octubre y noviembre de 2026; escenas en `data/imagen.json` |
+| Vegetación por zona | ESA WorldCover 2021 (CC BY 4.0) | 2021 |
+| Museos | OpenStreetMap | ver `data/fuentes.json` |
 | Textos de hitos | Wikipedia en español (CC BY-SA 4.0) | fecha en cada ficha |
 
-Los datos se regeneran con GitHub Actions cada tres meses (`scripts/pipeline.py`, `scripts/hitos.py`, `scripts/fichas.py`).
+Los datos se regeneran con GitHub Actions cada tres meses (`scripts/pipeline.py`, `scripts/hitos.py`, `scripts/museos.py`, `scripts/fichas.py`). La imagen satelital se rehace a pedido (`scripts/imagen.py`).
 
 ## Qué es dato y qué es modelo
 
 - **Dato abierto:** planta de los edificios, trazado de calles, servicios, estaciones, paraderos y población.
 - **Modelado:** altura de la mayoría de los edificios (estimada por tipo y tamaño; al tocar uno se indica), relieve suavizado en el plano y porcentajes de cobertura en línea recta.
-- **Representativo:** colores, ventanas, techos, árboles de vereda, tránsito, trenes y maquetas de hitos.
+- **Representativo:** colores, ventanas, techos, árboles de vereda, tránsito, trenes, peatones, vendedores, organilleros, palomas y maquetas de hitos. La cantidad y ubicación de cada árbol y cada persona no son un registro.
+- **Toldos de Estación Central:** escena representativa del comercio callejero, no un conteo ni su ubicación actual. Los municipios de Santiago y Estación Central informaron retiros masivos entre 2025 y 2026.
+- **Museos sin maqueta:** un pendón señala la entrada aproximada y el edificio es el de los datos abiertos.
 - **Limitaciones:** puentes, túneles y pasos bajo nivel están a ras de suelo. OpenStreetMap es colaborativo y puede tener omisiones. La población de cada comuna se tomó de una tabla que cita al INE; la suma coincide con el total regional (7.400.741). No usar para navegación real, ingeniería ni emergencias.
 
 ## Uso de IA
@@ -62,11 +73,15 @@ Parte del código y de los textos se desarrolló con asistencia de Claude (Anthr
 
 ## Cómo citar
 
-Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.2.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
+Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.3.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
 
 ## Referencias
 
 Directorio de Transporte Público Metropolitano. (2026). *GTFS vigente*. https://www.dtpm.cl/index.php/gtfs-vigente
+
+European Space Agency. (2022). *ESA WorldCover 10 m 2021 v200* [Conjunto de datos]. https://doi.org/10.5281/zenodo.7254221
+
+European Space Agency. (2026). *Copernicus Sentinel-2, imágenes de octubre y noviembre de 2026* [Conjunto de datos]. https://dataspace.copernicus.eu/
 
 Instituto Nacional de Estadísticas. (2025). *Censo de Población y Vivienda 2024*. https://censo2024.ine.gob.cl/
 
