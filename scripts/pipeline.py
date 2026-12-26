@@ -125,7 +125,9 @@ def lee_edificios():
           FROM read_parquet('s3://overturemaps-us-west-2/release/{rel}/theme=buildings/type=building/*',hive_partitioning=1)
           WHERE bbox.xmin>{BB[0]} AND bbox.xmax<{BB[2]} AND bbox.ymin>{BB[1]} AND bbox.ymax<{BB[3]}) TO '{f}' (FORMAT PARQUET)""")
     c = duckdb.connect(); d = c.execute(f"SELECT * FROM '{f}'").fetchnumpy()
-    d = {k: (v.filled(np.nan) if np.ma.isMaskedArray(v) and v.dtype.kind == 'f' else np.ma.filled(v.astype(object), None) if np.ma.isMaskedArray(v) else v) for k, v in d.items()}
+    def col(v):
+        m = np.ma.getmaskarray(v); a = np.ma.getdata(v).astype(object).copy(); a[m] = None; return a
+    d = {k: col(v) for k, v in d.items()}
     g = pgeom(shapely.from_wkb([bytes(b) for b in d['g']]))
     log('edificios', len(g)); return g, d
 
@@ -156,6 +158,7 @@ class Relieve:
                 except Exception as e: err = e
             raise err
         with ThreadPoolExecutor(16) as ex: list(ex.map(una, [(x, y) for x in range(s.x0, s.x1+1) for y in range(s.y0, s.y1+1)]))
+        malo = h < 0; h[malo] = np.median(h[~malo]) if malo.any() else 0      # celdas sin dato
         # Suaviza el ruido de los edificios en el plano y conserva los cerros
         a, b = gaussian_filter(h, 1.0), gaussian_filter(h, 4.0)
         rel = np.abs(gaussian_filter(h, 1.5) - gaussian_filter(h, 14)); w = np.clip((rel - 9)/14, 0, 1)
@@ -223,7 +226,7 @@ def main():
     # --- edificios
     G, d = lee_edificios()
     cen = shapely.get_coordinates(shapely.centroid(G)); area = shapely.area(G)
-    cc = comuna_de(cen); ok = (cc >= 0) & (area > 18)
+    cc = comuna_de(cen); ok = (cc >= 0) & (area > 22)
     G2 = shapely.simplify(G, .35); nb = 0; altsrc = np.zeros((len(nom), 3), int)
     H = np.zeros(len(G)); 
     for i in np.flatnonzero(ok):
