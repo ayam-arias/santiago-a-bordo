@@ -544,10 +544,10 @@ def relieve_base(rel, reg, pol, D, grafo, lineas, cen, area):
     gx = x0 + (np.arange(w)+.5)/s; gy = y1 - (np.arange(hh)+.5)/s; hz = np.vstack([rel.en(gx, np.full(w, v)) for v in gy])
     alt = np.array([0, 350, 600, 900, 1500, 2300, 3200, 3900, 6500]); col = np.array([[150,152,112],[158,154,116],[160,150,112],[146,136,102],[138,122,98],[142,126,110],[160,150,142],[214,214,218],[246,248,252]], float)
     im = np.stack([np.interp(hz, alt, col[:, i]) for i in range(3)], -1); img = Image.fromarray(im.astype(np.uint8)); dr = ImageDraw.Draw(img)
-    C = {0:(96,136,78),1:(74,122,150),2:(124,148,90),3:(74,108,66),4:(98,146,88),5:(190,182,168),6:(150,150,150),7:(116,140,96),8:(142,156,92),9:(126,128,88),10:(176,170,160)}
+    C = {0:(124,138,92),1:(74,122,150),2:(140,146,100),3:(104,118,80),4:(108,146,92),5:(190,182,168),6:(150,150,150),7:(116,140,96),8:(142,152,96),9:(132,130,96),10:(176,170,160)}
     for g, c in sorted(pol, key=lambda q: -q[0].area):
         for q in (g.geoms if hasattr(g, 'geoms') else [g]):
-            if q.geom_type == 'Polygon' and q.area*s*s > 1.5: dr.polygon(PX(q.exterior.coords), fill=C[c])
+            if q.geom_type == 'Polygon' and q.area*s*s > 1.5 and not (q.area > 4e6 and c in (0, 3, 9)): dr.polygon(PX(q.exterior.coords), fill=C[c])
     a = np.asarray(img).astype(np.float32); den = np.zeros((hh, w), np.float32); ix = ((cen[:, 0]-x0)*s).astype(int).clip(0, w-1); iy = ((y1-cen[:, 1])*s).astype(int).clip(0, hh-1)
     np.add.at(den, (iy, ix), area*s*s); den = np.clip(gaussian_filter(den, .7)*1.5, 0, .85)[..., None]; a = a*(1-den) + np.array([186, 176, 164])*den
     gy_, gx_ = np.gradient(gaussian_filter(hz, .8), 1/s); som = np.clip((1 + gx_*.75 + gy_*.75)/np.sqrt(1 + gx_**2 + gy_**2), .45, 1.45)[..., None]
