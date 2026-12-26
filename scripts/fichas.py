@@ -8,11 +8,12 @@ for h in H:
     if not h.get('w'): continue
     try:
         r = pide(action='query', prop='extracts|pageprops|info|coordinates', exintro=1, explaintext=1, redirects=1, inprop='url', titles=h['w'])['query']['pages'][0]; como = 'título'
-        if r.get('missing') or 'disambiguation' in r.get('pageprops', {}) or len(r.get('extract', '')) < 60:
+        co = (r.get('coordinates') or [{}])[0]; lejos = co.get('lat') is not None and not (-34.4 < co['lat'] < -32.8 and -71.9 < co['lon'] < -69.7)      # homónimo de otro lugar
+        if lejos or r.get('missing') or 'disambiguation' in r.get('pageprops', {}) or len(r.get('extract', '')) < 60:
             s = pide(action='query', list='search', srlimit=1, srsearch=h['w'] + ' Santiago de Chile')['query']['search']
             if not s: print('sin artículo', h['id']); continue
             r = pide(action='query', prop='extracts|info|coordinates', exintro=1, explaintext=1, redirects=1, inprop='url', titles=s[0]['title'])['query']['pages'][0]; como = 'búsqueda'
-        t = re.sub(r'\s*\([^()]*\)', '', re.sub(r'\[\d+\]|\u200b', '', r.get('extract', ''))).strip(); t = re.sub(r'\s+', ' ', t); fr = re.split(r'(?<=[.])\s+(?=[A-ZÁÉÍÓÚÑ¿])', t); s = ''
+        t = re.sub(r'\s*\([^()]*\)', '', re.sub(r'\[(\d+|cita[^\]]*)\]|\u200b', '', r.get('extract', ''))).strip(); t = re.sub(r'\s+', ' ', t); fr = re.split(r'(?<=[.])\s+(?=[A-ZÁÉÍÓÚÑ¿])', t); s = ''
         for f in fr:
             if s and len(s) + len(f) > 380: break
             s += (' ' if s else '') + f
