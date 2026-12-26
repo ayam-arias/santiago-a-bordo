@@ -35,6 +35,18 @@
 "a": "Museo Histórico Nacional (Chile)",
 "f": "26-12-2026"
 },
+"portal": {
+"t": "El Portal Fernández Concha es un edificio ubicado en Santiago de Chile, frente a la Plaza de Armas de esa ciudad, específicamente en su borde sur, entre el Paseo Ahumada y calle Estado. Junto con el Portal Bulnes son los edificios contiguos a la plaza que se dedican al comercio.",
+"u": "https://es.wikipedia.org/wiki/Portal_Fern%C3%A1ndez_Concha",
+"a": "Portal Fernández Concha",
+"f": "26-12-2026"
+},
+"municipalidad": {
+"t": "Los palacios en Santiago de Chile surgieron en primera instancia para albergar dependencias gubernamentales durante el siglo XVIII y parte del siglo XIX. Posteriormente a esto, la edificación de palacios fue producto de la bonanza económica que tuvo Chile desde la década de 1870.",
+"u": "https://es.wikipedia.org/wiki/Palacios_en_Santiago_de_Chile",
+"a": "Palacios en Santiago de Chile",
+"f": "26-12-2026"
+},
 "casacolorada": {
 "t": "La Casa Colorada es un inmueble ubicado en la calle Merced 890, a pasos de la Plaza de Armas y frente al paseo Phillips, en el centro de la ciudad de Santiago, Chile. Construida entre 1769 y 1779 como residencia de Mateo de Toro Zambrano, es uno de los principales ejemplos que se conservan de la casa urbana colonial chilena.",
 "u": "https://es.wikipedia.org/wiki/Casa_Colorada",

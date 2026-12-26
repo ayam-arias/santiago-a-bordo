@@ -4,6 +4,8 @@ armas | título | Plaza de Armas de Santiago | -33.43796667 -70.6504 | La Plaza 
 catedral | búsqueda | Catedral Metropolitana de Santiago | -33.43765833 -70.65180556 | La Catedral Metropolitana de Santiago es la sede de la arquidiócesis de Santiago de Chile 
 correo | búsqueda | Correo Central de Santiago | -33.43706944 -70.65108889 | El Correo Central de Santiago es uno de los edificios que alberga las oficinas centrales d
 mhn | título | Museo Histórico Nacional (Chile) | -33.437 -70.65061 | El Museo Histórico Nacional es un museo estatal chileno, dependiente del Servicio Nacional
+portal | título | Portal Fernández Concha | -33.43853056 -70.65034444 | El Portal Fernández Concha es un edificio ubicado en Santiago de Chile, frente a la Plaza 
+municipalidad | búsqueda | Palacios en Santiago de Chile | None None | Los palacios en Santiago de Chile surgieron en primera instancia para albergar dependencia
 casacolorada | título | Casa Colorada | -33.438455 -70.649252 | La Casa Colorada es un inmueble ubicado en la calle Merced 890, a pasos de la Plaza de Arm
 congreso | búsqueda | Palacio del ex Congreso Nacional de Chile | -33.43832 -70.653429 | El palacio del Congreso Nacional de Chile Sede Santiago fue la sede que albergó las dos cá
 precolombino | título | Museo Chileno de Arte Precolombino | -33.43889 -70.65222 | El Museo Chileno de Arte Precolombino, conocido también como Museo Precolombino, es una in
