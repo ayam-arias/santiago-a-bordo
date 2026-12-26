@@ -1,0 +1,82 @@
+moneda | título | Palacio de La Moneda | -33.443018 -70.65387 | El Palacio de La Moneda, comúnmente conocido como La Moneda, es la sede del Gobierno de Ch
+constitucion | título | Plaza de la Constitución (Santiago de Chile) | -33.44166667 -70.65416667 | La plaza de la Constitución es una explanada que ocupa la manzana formada por las calles A
+armas | título | Plaza de Armas de Santiago | -33.43796667 -70.6504 | La Plaza de Armas de Santiago se ubica en la comuna de Santiago y es el núcleo del centro 
+catedral | búsqueda | Catedral Metropolitana de Santiago | -33.43765833 -70.65180556 | La Catedral Metropolitana de Santiago es la sede de la arquidiócesis de Santiago de Chile 
+correo | búsqueda | Correo Central de Santiago | -33.43706944 -70.65108889 | El Correo Central de Santiago es uno de los edificios que alberga las oficinas centrales d
+mhn | título | Museo Histórico Nacional (Chile) | -33.437 -70.65061 | El Museo Histórico Nacional es un museo estatal chileno, dependiente del Servicio Nacional
+casacolorada | título | Casa Colorada | -33.438455 -70.649252 | La Casa Colorada es un inmueble ubicado en la calle Merced 890, a pasos de la Plaza de Arm
+congreso | búsqueda | Palacio del ex Congreso Nacional de Chile | -33.43832 -70.653429 | El palacio del Congreso Nacional de Chile Sede Santiago fue la sede que albergó las dos cá
+precolombino | título | Museo Chileno de Arte Precolombino | -33.43889 -70.65222 | El Museo Chileno de Arte Precolombino, conocido también como Museo Precolombino, es una in
+municipal | título | Teatro Municipal de Santiago | -33.44083333 -70.6475 | El Teatro Municipal de Santiago está ubicado en el centro de la capital de Chile; su const
+sanfrancisco | título | Iglesia de San Francisco (Santiago de Chile) | -33.443456 -70.64759 | La iglesia de San Francisco es un templo religioso de culto católico ubicado en el costado
+parislondres | título | Barrio París-Londres | -33.44468333 -70.64840833 | El Barrio París-Londres es un barrio ubicado en Santiago de Chile, dentro de la comuna hom
+bnacional | título | Biblioteca Nacional de Chile | -33.44227222 -70.645675 | La Biblioteca Nacional de Chile es el principal centro bibliográfico de Chile. Fundada el 
+santalucia | título | Cerro Santa Lucía | -33.44027778 -70.64416667 | El cerro Santa Lucía, antiguamente llamado cerro Huelén en picunche, es un parque urbano u
+mercado | título | Mercado Central de Santiago | -33.43368333 -70.65102778 | El Mercado Central de Santiago o simplemente Mercado Central es un mercado destinado a la 
+mapocho | título | Centro Cultural Estación Mapocho | -33.432167 -70.6546 | El Centro Cultural Estación Mapocho está ubicado en el Parque de Los Reyes, en el centro h
+vega | título | Vega Central | -33.43023611 -70.64965556 | La Vega Central, también llamada La Vega, es un mercado ubicado en el extremo sur de la co
+bellasartes | título | Museo Nacional de Bellas Artes (Chile) | -33.435322 -70.643569 | El Museo Nacional de Bellas Artes es uno de los principales centros de difusión de las art
+forestal | título | Parque Forestal | -33.4358 -70.6411 | El Parque Forestal es un parque urbano tradicional de la comuna y ciudad de Santiago, la c
+gam | título | Centro Cultural Gabriela Mistral | -33.43908333 -70.63972778 | El Centro Cultural Gabriela Mistral, Centro GAM o simplemente GAM, es un complejo ubicado 
+uchile | título | Casa Central de la Universidad de Chile | -33.44456111 -70.65095278 | La Casa Central de la Universidad de Chile, también llamada Palacio de la Universidad de C
+puc | título | Casa Central de la Pontificia Universidad Católica de Chile | -33.44083333 -70.641 | La Casa Central de la Pontificia Universidad Católica de Chile es el principal edificio de
+entel | título | Torre Entel | -33.44466667 -70.656 | Torre Entel es una torre de telecomunicaciones ubicada en calle Amunátegui 20, en el centr
+telefonica | búsqueda | Torre Telefónica (Chile) | -33.437 -70.6324 | La Torre Telefónica —también denominada como Distrito Movistar Chile y anteriormente conoc
+baquedano | título | Plaza Baquedano | -33.437 -70.63441111 | La Plaza Baquedano, conocida popularmente como Plaza Italia, está ubicada en la comuna de 
+bellavista | título | Barrio Bellavista | -33.43277778 -70.63583333 | El barrio Bellavista es un sector de la ciudad de Santiago, la capital de Chile, ubicado e
+chascona | título | La Chascona | -33.43111111 -70.63444444 | La Chascona es una de las tres viviendas que fueron propiedad del poeta chileno Pablo Neru
+funicular | título | Funicular de Santiago | -33.42822222 -70.63475 | El funicular de Santiago está ubicado en el cerro San Cristóbal, en la ciudad de Santiago 
+virgen | título | Santuario del Cerro San Cristóbal | -33.42526944 -70.63323611 | El Santuario de la Inmaculada Concepción del Cerro San Cristóbal es uno de los principales
+teleferico | búsqueda | Teleférico de Santiago | None None | El teleférico de Santiago, también conocido como Línea Pedro de Valdivia, es un medio de t
+italia | búsqueda | Barrio Italia | -33.44700833 -70.62491944 | El Barrio Italia, también llamado Barrio Santa Isabel, abarca el sector surponiente de la 
+costanera | título | Gran Torre Costanera | -33.41694444 -70.60666667 | La Gran Torre Costanera, hasta 2022 llamada Gran Torre Santiago, es un rascacielos inaugur
+titanium | título | Titanium La Portada | -33.4131 -70.6038 | Titanium La Portada es un rascacielos ubicado en la ciudad de Santiago de Chile. Está empl
+esculturas | título | Parque de las Esculturas | 19.65690014 -99.20615046 | El Parque de las Esculturas es un parque ecoturístico y museo al aire libre, ubicado en la
+bicentenario | título | Parque Bicentenario (Vitacura) | -33.39988611 -70.60213611 | El Parque Bicentenario es un parque público situado en la comuna de Vitacura en la ciudad 
+arauco | título | Parque Arauco | None None | Parque Arauco S.A. es una empresa inmobiliaria chilena, centrada principalmente en la expl
+dominicos | búsqueda | Iglesia de Los Dominicos (Santiago de Chile) | -33.40758333 -70.54175278 | La iglesia de Los Dominicos, llamada oficialmente iglesia de San Vicente Ferrer, es un tem
+bahai | búsqueda | Templo Bahaí de Chile | -33.4722 -70.5092 | El Templo Bahaí de Chile es un templo de adoración del bahaísmo. Está ubicado en la comuna
+estadio | título | Estadio Nacional Julio Martínez Prádanos | -33.46444444 -70.61055556 | El Estadio Nacional Julio Martínez Prádanos, más conocido como Estadio Nacional, es el pri
+monumental | título | Estadio Monumental (Chile) | -33.506611 -70.605944 | El Estadio Monumental es un recinto deportivo propiedad del Club Social y Deportivo Colo-C
+sancarlos | título | Claro Arena | -33.395944 -70.500656 | El Estadio San Carlos de Apoquindo, denominado Claro Arena por razones de patrocinio, es u
+ohiggins | título | Parque O'Higgins | -33.46416667 -70.66 | El parque O'Higgins —antiguamente parque Cousiño— es un parque urbano tradicional situado 
+arena | título | Santander Arena | -33.462778 -70.661944 | El Santander Arena es un estadio cubierto situado en Santiago, en el interior del parque O
+hipico | título | Club Hípico de Santiago | -33.459692 -70.670991 | El Club Hípico de Santiago es un hipódromo que está ubicado en el Barrio República de Sant
+cousino | título | Palacio Cousiño | -33.45219167 -70.65661111 | El Palacio Cousiño es un inmueble residencial, ubicado en la ciudad de Santiago de Chile. 
+conchaytoro | título | Barrio Concha y Toro | -33.44557778 -70.66591667 | El Barrio Concha y Toro se encuentra entre las calles Alameda, Erasmo Escala, Ricardo Cumm
+brasil | título | Barrio Brasil | -33.44 -70.665 | El Barrio Brasil está ubicado en el sector poniente de la comuna de Santiago, en la ciudad
+yungay | título | Barrio Yungay | -33.44178484 -70.67359028 | El barrio Yungay es un barrio ubicado en el sector norponiente de la comuna de Santiago, e
+central | búsqueda | Estación Central de Santiago | -33.45194444 -70.67888889 | La Estación Central de Santiago es el principal terminal ferroviario de Chile ubicada en l
+planetario | título | Planetario Chile | -33.45034167 -70.68144444 | El Planetario Chile, también conocido como Planetario de la Universidad de Santiago de Chi
+usach | título | Universidad de Santiago de Chile | -33.448942 -70.682766 | La Universidad de Santiago de Chile es una universidad pública de Chile, integrante del Co
+memoria | título | Museo de la Memoria y los Derechos Humanos | -33.43983889 -70.679375 | El Museo de la Memoria y los Derechos Humanos es un museo público chileno, ubicado en la c
+quintanormal | título | Parque Quinta Normal | -33.44071389 -70.68259722 | El Parque Quinta Normal está ubicado en la ciudad de Santiago en Chile. Ocupa aproximadame
+mnhn | título | Museo Nacional de Historia Natural de Chile | -33.44216944 -70.68183889 | El Museo Nacional de Historia Natural de Chile es uno de los tres museos estatales chileno
+lourdes | título | Basílica de Nuestra Señora de Lourdes (Santiago de Chile) | -33.43841667 -70.68608333 | La basílica de Nuestra Señora de Lourdes, también llamada basílica de Lourdes, es un templ
+cementerio | título | Cementerio General de Santiago | -33.41492778 -70.64922222 | El Cementerio General de Santiago, se ubica en la comuna de Recoleta. Cuenta con 86 hectár
+zoo | título | Zoológico Nacional de Chile | -33.42972222 -70.63416667 | El Zoológico Nacional de Chile es un zoológico ubicado en la ciudad de Santiago. Se ubica 
+mim | título | Museo Interactivo Mirador | -33.51886944 -70.61345 | El Museo Interactivo Mirador es un museo de artes, ciencias y naturaleza dedicado a las in
+grimaldi | título | Villa Grimaldi | -33.4637 -70.5426 | Villa Grimaldi es una extensa propiedad en las laderas precordilleranas de la comuna de Pe
+nunoa | título | Plaza Ñuñoa | -33.45555556 -70.59361111 | Plaza Ñuñoa es una plaza y barrio conformado en el entorno de la misma, ubicado en avenida
+votivo | título | Templo Votivo de Maipú | -33.510783 -70.766066 | El Templo Votivo de Maipú, Santuario Nacional de Maipú o Basílica de Nuestra Señora del Ca
+renca | título | Cerro Renca | -33.39073889 -70.71121111 | El cerro Renca está ubicado en Santiago, la capital de Chile, entre las comunas de Quilicu
+chena | título | Fortaleza incaica de Chena | -33.61495833 -70.74709722 | La Fortaleza incaica de Chena, también conocida como Huaca de Chena o Pucará de Chena, es 
+sanbernardo | título | San Bernardo (Chile) | -33.6 -70.71666667 | San Bernardo es una comuna y ciudad chilena, ubicada en la zona sur de la conurbación de S
+puentealto | título | Puente Alto | -33.61666667 -70.58333333 | Puente Alto es una ciudad y comuna chilena, capital de la Provincia de Cordillera en la Re
+conchatoro | título | Viña Concha y Toro | None None | Viña Concha y Toro S. A. es la compañía controladora de la viña homónima, fundada en Chile
+sanjose | título | San José de Maipo | -33.63333333 -70.36666667 | San José de Maipo es una comuna de la Provincia de Cordillera, Región Metropolitana de San
+yeso | título | Embalse El Yeso | -33.65 -70.06666667 | El embalse El Yeso es una reserva artificial de agua acumulada mediante una represa ubicad
+farellones | búsqueda | Farellones | -33.35083333 -70.31388889 | Farellones es un poblado y centro de esquí ubicado a 36 km de Santiago de Chile, enclavado
+yerbaloca | título | Santuario de la naturaleza Yerba Loca | -33.3333 -70.3 | El Santuario Natural de Yerba Loca es un área protegida de Chile que se extiende desde la 
+plomo | título | Cerro El Plomo | -33.23277778 -70.21222222 | El cerro El Plomo es una montaña ubicada en la Región Metropolitana de Santiago. Con una a
+buin | búsqueda | Buin (Chile) | -33.73333333 -70.75 | Buin es una comuna y ciudad chilena [citación requerida para la afirmación de Ciudad y Com
+santarita | título | Viña Santa Rita | None None | Sociedad Anónima Viña Santa Rita es una empresa chilena dedicada al cultivo de viñas y a l
+paine | título | Paine | -33.81666667 -70.75 | Paine es una comuna y ciudad chilena, ubicada en la provincia de Maipo, en la Región Metro
+talagante | título | Talagante | -33.66666667 -70.93333333 | Talagante es una ciudad y comuna chilena, capital de la provincia homónima de la Región Me
+islamaipo | título | Isla de Maipo | -33.75 -70.9 | Isla de Maipo es una comuna de la zona central de Chile, ubicada en la Región Metropolitan
+pomaire | título | Pomaire | -33.65 -71.166667 | Pomaire es un pequeño pueblo chileno de artesanos alfareros, perteneciente a la comuna de 
+melipilla | título | Melipilla | -33.68552778 -71.21461111 | Melipilla es una de las 52 comunas de la Región Metropolitana de Santiago, siendo la ciuda
+curacavi | título | Curacaví | -33.4 -71.15 | Curacaví es una comuna y ciudad perteneciente a la Región Metropolitana de Santiago, ubica
+colina | título | Colina (Chile) | -33.20227778 -70.67488889 | Colina es una comuna y ciudad chilena ubicada al norte de la Región Metropolitana de Santi
+tiltil | título | Til Til | -33.08333333 -70.93333333 | Tiltil o Til Til (mapudungun: til-til: 'Piedra, Piedra’, también 'desnudo', de triltran. ‘
+caren | título | Laguna Carén | -33.43055556 -70.84138889 | La Laguna Carén es un cuerpo superficial de agua dulce ubicado en la comuna de Pudahuel de

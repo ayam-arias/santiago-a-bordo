@@ -1,0 +1,494 @@
+{
+"moneda": {
+"t": "El Palacio de La Moneda, comúnmente conocido como La Moneda, es la sede del Gobierno de Chile y residencia del presidente de la República de Chile, ubicado en la ciudad capital de Santiago. También alberga la Secretaría General de la Presidencia y a la Secretaría General de Gobierno.",
+"u": "https://es.wikipedia.org/wiki/Palacio_de_La_Moneda",
+"a": "Palacio de La Moneda",
+"f": "26-12-2026"
+},
+"constitucion": {
+"t": "La plaza de la Constitución es una explanada que ocupa la manzana formada por las calles Agustinas al norte, Morandé al este, Moneda al sur y Teatinos al oeste en la comuna de Santiago Centro; a sus costados, se ubican varios de los ministerios de Chile y el Palacio de La Moneda, la sede del gobierno de turno, a la que realza proporcionándole una vista de su frontis.",
+"u": "https://es.wikipedia.org/wiki/Plaza_de_la_Constituci%C3%B3n_(Santiago_de_Chile)",
+"a": "Plaza de la Constitución (Santiago de Chile)",
+"f": "26-12-2026"
+},
+"armas": {
+"t": "La Plaza de Armas de Santiago se ubica en la comuna de Santiago y es el núcleo del centro histórico de la capital de Chile. Se ubica en el cuadrante delimitado por las calles Catedral y Monjitas por el norte, 21 de Mayo y Estado por el este, Compañía y Merced por el sur, el Paseo Ahumada y el Paseo Puente por el oeste.",
+"u": "https://es.wikipedia.org/wiki/Plaza_de_Armas_de_Santiago",
+"a": "Plaza de Armas de Santiago",
+"f": "26-12-2026"
+},
+"catedral": {
+"t": "La Catedral Metropolitana de Santiago es la sede de la arquidiócesis de Santiago de Chile y el principal templo de la Iglesia católica en Chile. Como Iglesia Catedral es la sede permanente del arzobispo de Santiago y está dedicada a la Asunción de la Virgen María. Se ubica en la comuna de Santiago, frente a la Plaza de Armas.",
+"u": "https://es.wikipedia.org/wiki/Catedral_Metropolitana_de_Santiago",
+"a": "Catedral Metropolitana de Santiago",
+"f": "26-12-2026"
+},
+"correo": {
+"t": "El Correo Central de Santiago es uno de los edificios que alberga las oficinas centrales de Correos de Chile. Se encuentra en el costado norte de la Plaza de Armas de Santiago, en la esquina de las calles Catedral y Puente, a un costado del Palacio de la Real Audiencia de Santiago, sede del Museo Histórico Nacional.",
+"u": "https://es.wikipedia.org/wiki/Correo_Central_de_Santiago",
+"a": "Correo Central de Santiago",
+"f": "26-12-2026"
+},
+"mhn": {
+"t": "El Museo Histórico Nacional es un museo estatal chileno, dependiente del Servicio Nacional del Patrimonio Cultural, ubicado en la ciudad de Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/Museo_Hist%C3%B3rico_Nacional_(Chile)",
+"a": "Museo Histórico Nacional (Chile)",
+"f": "26-12-2026"
+},
+"casacolorada": {
+"t": "La Casa Colorada es un inmueble ubicado en la calle Merced 890, a pasos de la Plaza de Armas y frente al paseo Phillips, en el centro de la ciudad de Santiago, Chile. Construida entre 1769 y 1779 como residencia de Mateo de Toro Zambrano, es uno de los principales ejemplos que se conservan de la casa urbana colonial chilena.",
+"u": "https://es.wikipedia.org/wiki/Casa_Colorada",
+"a": "Casa Colorada",
+"f": "26-12-2026"
+},
+"congreso": {
+"t": "El palacio del Congreso Nacional de Chile Sede Santiago fue la sede que albergó las dos cámaras del Congreso Nacional desde 1876 hasta 1973. Ubicado en Santiago de Chile, fue declarado Monumento Histórico en 1976.",
+"u": "https://es.wikipedia.org/wiki/Palacio_del_ex_Congreso_Nacional_de_Chile",
+"a": "Palacio del ex Congreso Nacional de Chile",
+"f": "26-12-2026"
+},
+"precolombino": {
+"t": "El Museo Chileno de Arte Precolombino, conocido también como Museo Precolombino, es una institución cultural creada por la Municipalidad de Santiago y la Fundación Familia Larraín Echeñique. El Museo fue fundado el 10 de diciembre de 1981 y, siendo una institución público-privada, es financiado en partes iguales por la I.",
+"u": "https://es.wikipedia.org/wiki/Museo_Chileno_de_Arte_Precolombino",
+"a": "Museo Chileno de Arte Precolombino",
+"f": "26-12-2026"
+},
+"municipal": {
+"t": "El Teatro Municipal de Santiago está ubicado en el centro de la capital de Chile; su construcción comenzó en 1853 y fue inaugurado el jueves 17 de septiembre de 1857 con la ópera Ernani, de Giuseppe Verdi.",
+"u": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_Santiago",
+"a": "Teatro Municipal de Santiago",
+"f": "26-12-2026"
+},
+"sanfrancisco": {
+"t": "La iglesia de San Francisco es un templo religioso de culto católico ubicado en el costado sur de la Alameda del Libertador General Bernardo O'Higgins, en la ciudad de Santiago, Chile.",
+"u": "https://es.wikipedia.org/wiki/Iglesia_de_San_Francisco_(Santiago_de_Chile)",
+"a": "Iglesia de San Francisco (Santiago de Chile)",
+"f": "26-12-2026"
+},
+"parislondres": {
+"t": "El Barrio París-Londres es un barrio ubicado en Santiago de Chile, dentro de la comuna homónima en su sector céntrico. Una de sus características es su marcado estilo arquitectónico europeo y sus sinuosas calles estrechas de adoquines. Fue diseñado por Ernesto Holzmann hijo y padre.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Par%C3%ADs-Londres",
+"a": "Barrio París-Londres",
+"f": "26-12-2026"
+},
+"bnacional": {
+"t": "La Biblioteca Nacional de Chile es el principal centro bibliográfico de Chile. Fundada el 19 de agosto de 1813, tiene su sede en la ciudad de Santiago. Se encuentra ubicada en la Avenida Libertador Bernardo O'Higgins n.º 651, y es colindante con la salida «A» de la estación Santa Lucía del Metro de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Chile",
+"a": "Biblioteca Nacional de Chile",
+"f": "26-12-2026"
+},
+"santalucia": {
+"t": "El cerro Santa Lucía, antiguamente llamado cerro Huelén en picunche, es un parque urbano ubicado en el corazón de la ciudad de Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/Cerro_Santa_Luc%C3%ADa",
+"a": "Cerro Santa Lucía",
+"f": "26-12-2026"
+},
+"mercado": {
+"t": "El Mercado Central de Santiago o simplemente Mercado Central es un mercado destinado a la venta de alimentos, principalmente pescados y mariscos, ubicado en la capital chilena. Se encuentra en la comuna de Santiago, considerada el centro histórico de la ciudad, entre las calles Ismael Valdés Vergara, 21 de Mayo, San Pablo y Puente.",
+"u": "https://es.wikipedia.org/wiki/Mercado_Central_de_Santiago",
+"a": "Mercado Central de Santiago",
+"f": "26-12-2026"
+},
+"mapocho": {
+"t": "El Centro Cultural Estación Mapocho está ubicado en el Parque de Los Reyes, en el centro histórico de la ciudad de Santiago, la capital de Chile. Ocupa el edificio de la antigua Estación Mapocho de la Empresa de los Ferrocarriles del Estado, que fue reconvertida e inaugurada en su nueva calidad en 1994.",
+"u": "https://es.wikipedia.org/wiki/Centro_Cultural_Estaci%C3%B3n_Mapocho",
+"a": "Centro Cultural Estación Mapocho",
+"f": "26-12-2026"
+},
+"vega": {
+"t": "La Vega Central, también llamada La Vega, es un mercado ubicado en el extremo sur de la comuna de Recoleta, Santiago, casi llegando a la ribera norte del río Mapocho. En sus recintos se comercializan principalmente frutas y verduras, provenientes de los sectores agrícolas de la Zona Central de Chile.",
+"u": "https://es.wikipedia.org/wiki/Vega_Central",
+"a": "Vega Central",
+"f": "26-12-2026"
+},
+"bellasartes": {
+"t": "El Museo Nacional de Bellas Artes es uno de los principales centros de difusión de las artes visuales en Chile. Fundado el 18 de septiembre de 1880 bajo el nombre de Museo Nacional de Pinturas, es el primer museo de arte en Latinoamérica.",
+"u": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Bellas_Artes_(Chile)",
+"a": "Museo Nacional de Bellas Artes (Chile)",
+"f": "26-12-2026"
+},
+"forestal": {
+"t": "El Parque Forestal es un parque urbano tradicional de la comuna y ciudad de Santiago, la capital de Chile. Está ubicado en el sector norte del Barrio Lastarria. Aquí se realizan actividades culturales y recreativas, siendo uno de los principales puntos referenciales de la ciudad. En su punto medio está el Museo Nacional de Bellas Artes y una sede del Museo de Arte Contemporáneo.",
+"u": "https://es.wikipedia.org/wiki/Parque_Forestal",
+"a": "Parque Forestal",
+"f": "26-12-2026"
+},
+"gam": {
+"t": "El Centro Cultural Gabriela Mistral, Centro GAM o simplemente GAM, es un complejo ubicado en Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/Centro_Cultural_Gabriela_Mistral",
+"a": "Centro Cultural Gabriela Mistral",
+"f": "26-12-2026"
+},
+"uchile": {
+"t": "La Casa Central de la Universidad de Chile, también llamada Palacio de la Universidad de Chile, es el edificio principal de la Universidad de Chile, ubicado en la Alameda Libertador Bernardo O'Higgins, en la comuna de Santiago, Chile.",
+"u": "https://es.wikipedia.org/wiki/Casa_Central_de_la_Universidad_de_Chile",
+"a": "Casa Central de la Universidad de Chile",
+"f": "26-12-2026"
+},
+"puc": {
+"t": "La Casa Central de la Pontificia Universidad Católica de Chile es el principal edificio de la universidad. Por su estilo y magnitud desde su origen fue conocido como \"Palacio Universitario\".",
+"u": "https://es.wikipedia.org/wiki/Casa_Central_de_la_Pontificia_Universidad_Cat%C3%B3lica_de_Chile",
+"a": "Casa Central de la Pontificia Universidad Católica de Chile",
+"f": "26-12-2026"
+},
+"entel": {
+"t": "Torre Entel es una torre de telecomunicaciones ubicada en calle Amunátegui 20, en el centro cívico de la ciudad de Santiago. Es propiedad de Entel Chile S.A. y es el centro de operaciones de esta compañía. Con 128 m de altura y 18 pisos, fue desde su inauguración en 1974, la estructura arquitectónica más alta de Chile hasta la apertura de la Torre Telefónica en 1996 con 143 m.",
+"u": "https://es.wikipedia.org/wiki/Torre_Entel",
+"a": "Torre Entel",
+"f": "26-12-2026"
+},
+"telefonica": {
+"t": "La Torre Telefónica —también denominada como Distrito Movistar Chile y anteriormente conocida como Edificio CTC— es un rascacielos emplazado en la comuna de Providencia de la ciudad de Santiago, capital de Chile. Es propiedad de la multinacional de telecomunicaciones Movistar y es su centro de operaciones en el país.",
+"u": "https://es.wikipedia.org/wiki/Torre_Telef%C3%B3nica_(Chile)",
+"a": "Torre Telefónica (Chile)",
+"f": "26-12-2026"
+},
+"baquedano": {
+"t": "La Plaza Baquedano, conocida popularmente como Plaza Italia, está ubicada en la comuna de Providencia, en la unión con la de Santiago por el poniente y Recoleta por el norponiente en la ciudad chilena de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Plaza_Baquedano",
+"a": "Plaza Baquedano",
+"f": "26-12-2026"
+},
+"bellavista": {
+"t": "El barrio Bellavista es un sector de la ciudad de Santiago, la capital de Chile, ubicado en la ribera norte del río Mapocho y a los pies del cerro San Cristóbal. Está dividido entre las comunas de Providencia al oriente y Recoleta al poniente, separadas por la calle Pío Nono que sirve como columna vertebral al barrio.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Bellavista",
+"a": "Barrio Bellavista",
+"f": "26-12-2026"
+},
+"chascona": {
+"t": "La Chascona es una de las tres viviendas que fueron propiedad del poeta chileno Pablo Neruda. Se encuentra ubicada en el Barrio Bellavista de la comuna de Providencia en Santiago de Chile. Actualmente, es un museo que alberga las colecciones del autor y es la sede de la Fundación Pablo Neruda. Fue declarada Monumento Nacional en 1990.",
+"u": "https://es.wikipedia.org/wiki/La_Chascona",
+"a": "La Chascona",
+"f": "26-12-2026"
+},
+"funicular": {
+"t": "El funicular de Santiago está ubicado en el cerro San Cristóbal, en la ciudad de Santiago de Chile. Forma parte de las atracciones del Parque Metropolitano de Santiago. El funicular recorre 485 metros, uniendo tres estaciones: \"Pío Nono\", \"Zoológico\" y \"Cumbre\", donde está el Santuario a la Virgen y existe una conexión con el teleférico de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Funicular_de_Santiago",
+"a": "Funicular de Santiago",
+"f": "26-12-2026"
+},
+"virgen": {
+"t": "El Santuario de la Inmaculada Concepción del Cerro San Cristóbal es uno de los principales lugares de culto de la Iglesia católica en Chile, además de ser un ícono de la ciudad de Santiago. Se caracteriza por la gran imagen a la Inmaculada Concepción, que se ubica en la cumbre del Cerro San Cristóbal, a unos 863 metros sobre el nivel del mar.",
+"u": "https://es.wikipedia.org/wiki/Santuario_del_Cerro_San_Crist%C3%B3bal",
+"a": "Santuario del Cerro San Cristóbal",
+"f": "26-12-2026"
+},
+"teleferico": {
+"t": "El teleférico de Santiago, también conocido como Línea Pedro de Valdivia, es un medio de transporte aéreo de carácter turístico, ubicado en el Cerro San Cristóbal del Parque Metropolitano, en la ciudad de Santiago, Chile.",
+"u": "https://es.wikipedia.org/wiki/Telef%C3%A9rico_de_Santiago",
+"a": "Teleférico de Santiago",
+"f": "26-12-2026"
+},
+"italia": {
+"t": "El Barrio Italia, también llamado Barrio Santa Isabel, abarca el sector surponiente de la comuna de Providencia y el sector norponiente de la comuna de Ñuñoa, en la ciudad de Santiago, la capital de Chile.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Italia",
+"a": "Barrio Italia",
+"f": "26-12-2026"
+},
+"costanera": {
+"t": "La Gran Torre Costanera, hasta 2022 llamada Gran Torre Santiago, es un rascacielos inaugurado en 2014 ubicado en la ciudad de Santiago, la capital de Chile. Forma parte del complejo Costanera Center, que comprende un centro comercial, dos hoteles y dos torres de oficinas, y del centro neurálgico de oficinas Office HUB Costanera.",
+"u": "https://es.wikipedia.org/wiki/Gran_Torre_Costanera",
+"a": "Gran Torre Costanera",
+"f": "26-12-2026"
+},
+"titanium": {
+"t": "Titanium La Portada es un rascacielos ubicado en la ciudad de Santiago de Chile. Está emplazado en el límite entre las comunas de Vitacura, Providencia y Las Condes, en pleno sector financiero de la ciudad, popularmente conocido como Sanhattan, más precisamente en la intersección entre las avenidas Andrés Bello e Isidora Goyenechea.",
+"u": "https://es.wikipedia.org/wiki/Titanium_La_Portada",
+"a": "Titanium La Portada",
+"f": "26-12-2026"
+},
+"esculturas": {
+"t": "El Parque de las Esculturas es un parque ecoturístico y museo al aire libre, ubicado en la ciudad de Cuautitlán Izcalli, Estado de México. Es uno de los tres parques esenciales que integran a Izcalli, siendo los otros dos el Parque Central de Cuautitlán Izcalli y el Parque de la Familia, que está localizado en ese mismo espacio.",
+"u": "https://es.wikipedia.org/wiki/Parque_de_las_Esculturas",
+"a": "Parque de las Esculturas",
+"f": "26-12-2026"
+},
+"bicentenario": {
+"t": "El Parque Bicentenario es un parque público situado en la comuna de Vitacura en la ciudad de Santiago, Chile, contenida por la avenida Bicentenario y el río Mapocho y conformado por 30 hectáreas.",
+"u": "https://es.wikipedia.org/wiki/Parque_Bicentenario_(Vitacura)",
+"a": "Parque Bicentenario (Vitacura)",
+"f": "26-12-2026"
+},
+"arauco": {
+"t": "Parque Arauco S.A. es una empresa inmobiliaria chilena, centrada principalmente en la explotación de centros comerciales. Originaria de Santiago, también tiene presencia en Colombia y Perú.",
+"u": "https://es.wikipedia.org/wiki/Parque_Arauco",
+"a": "Parque Arauco",
+"f": "26-12-2026"
+},
+"dominicos": {
+"t": "La iglesia de Los Dominicos, llamada oficialmente iglesia de San Vicente Ferrer, es un templo católico ubicado al final de la avenida Apoquindo, en el Parque Los Dominicos, comuna de Las Condes, Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/Iglesia_de_Los_Dominicos_(Santiago_de_Chile)",
+"a": "Iglesia de Los Dominicos (Santiago de Chile)",
+"f": "26-12-2026"
+},
+"bahai": {
+"t": "El Templo Bahaí de Chile es un templo de adoración del bahaísmo. Está ubicado en la comuna de Peñalolén, en Santiago de Chile. La Casa de Adoración Bahaí de Sudamérica se suma a los otros 8 templos del bahaísmo que existen alrededor del mundo, uno en cada continente, ubicados en Israel, Samoa, Uganda, Panamá, Alemania, India, Australia y Estados Unidos.",
+"u": "https://es.wikipedia.org/wiki/Templo_Baha%C3%AD_de_Chile",
+"a": "Templo Bahaí de Chile",
+"f": "26-12-2026"
+},
+"estadio": {
+"t": "El Estadio Nacional Julio Martínez Prádanos, más conocido como Estadio Nacional, es el principal recinto deportivo de Chile, ubicado en el Parque Deportivo Estadio Nacional, un complejo deportivo multidisciplinario con una extensión de cerca de 64 hectáreas, en la comuna de Ñuñoa en la ciudad de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos",
+"a": "Estadio Nacional Julio Martínez Prádanos",
+"f": "26-12-2026"
+},
+"monumental": {
+"t": "El Estadio Monumental es un recinto deportivo propiedad del Club Social y Deportivo Colo-Colo, situado en la comuna de Macul, en el sector suroriente de la ciudad de Santiago, Chile, cercano a la intersección de las avenidas Vicuña Mackenna y Departamental.",
+"u": "https://es.wikipedia.org/wiki/Estadio_Monumental_(Chile)",
+"a": "Estadio Monumental (Chile)",
+"f": "26-12-2026"
+},
+"sancarlos": {
+"t": "El Estadio San Carlos de Apoquindo, denominado Claro Arena por razones de patrocinio, es un recinto deportivo cuya propiedad corresponde al Club Deportivo Universidad Católica. Está situado en el Complejo Deportivo San Carlos de Apoquindo en Las Condes, en Santiago, la capital de Chile, a casi 1000 metros sobre el nivel del mar.",
+"u": "https://es.wikipedia.org/wiki/Claro_Arena",
+"a": "Claro Arena",
+"f": "26-12-2026"
+},
+"ohiggins": {
+"t": "El parque O'Higgins —antiguamente parque Cousiño— es un parque urbano tradicional situado en la comuna y ciudad de Santiago, capital de Chile. Debe su nombre a Bernardo O'Higgins, uno de los «padres de la Patria de Chile». Tiene cierre perimetral y está junto a la estación homónima del Metro de Santiago y a la Autopista Central.",
+"u": "https://es.wikipedia.org/wiki/Parque_O%27Higgins",
+"a": "Parque O'Higgins",
+"f": "26-12-2026"
+},
+"arena": {
+"t": "El Santander Arena es un estadio cubierto situado en Santiago, en el interior del parque O'Higgins.",
+"u": "https://es.wikipedia.org/wiki/Santander_Arena",
+"a": "Santander Arena",
+"f": "26-12-2026"
+},
+"hipico": {
+"t": "El Club Hípico de Santiago es un hipódromo que está ubicado en el Barrio República de Santiago de Chile. Fundado en 1869, es uno de los más antiguos de Sudamérica y el más antiguo funcionando de manera ininterrumpida.",
+"u": "https://es.wikipedia.org/wiki/Club_H%C3%ADpico_de_Santiago",
+"a": "Club Hípico de Santiago",
+"f": "26-12-2026"
+},
+"cousino": {
+"t": "El Palacio Cousiño es un inmueble residencial, ubicado en la ciudad de Santiago de Chile. Se encuentra en la calle Dieciocho 438, en la comuna de Santiago, y cuenta con 3.500 metros cuadrados construidos, dos pisos y 12 salones.",
+"u": "https://es.wikipedia.org/wiki/Palacio_Cousi%C3%B1o",
+"a": "Palacio Cousiño",
+"f": "26-12-2026"
+},
+"conchaytoro": {
+"t": "El Barrio Concha y Toro se encuentra entre las calles Alameda, Erasmo Escala, Ricardo Cumming y Brasil en el sector poniente de la ciudad de Santiago de Chile. Se caracteriza por sus calles empedradas y antiguas mansiones que reflejan la elegancia y riqueza de principios del siglo XX.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Concha_y_Toro",
+"a": "Barrio Concha y Toro",
+"f": "26-12-2026"
+},
+"brasil": {
+"t": "El Barrio Brasil está ubicado en el sector poniente de la comuna de Santiago, en la ciudad homónima. Chile.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Brasil",
+"a": "Barrio Brasil",
+"f": "26-12-2026"
+},
+"yungay": {
+"t": "El barrio Yungay es un barrio ubicado en el sector norponiente de la comuna de Santiago, en la capital chilena. Es un tradicional barrio residencial, nacido en el siglo XIX como un barrio aristocrático que hoy es parte del mundo histórico-tradicional chileno, donde convergen centros culturales, universidades, teatros, organizaciones, centros políticos y museos.",
+"u": "https://es.wikipedia.org/wiki/Barrio_Yungay",
+"a": "Barrio Yungay",
+"f": "26-12-2026"
+},
+"central": {
+"t": "La Estación Central de Santiago es el principal terminal ferroviario de Chile ubicada en la comuna de Estación Central de Santiago de Chile, cabecera de la Red Sur de la Empresa de los Ferrocarriles del Estado.",
+"u": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Central_de_Santiago",
+"a": "Estación Central de Santiago",
+"f": "26-12-2026"
+},
+"planetario": {
+"t": "El Planetario Chile, también conocido como Planetario de la Universidad de Santiago de Chile o Planetario Usach, está ubicado en las dependencias de dicha universidad en la comuna de Estación Central, Santiago de Chile. Desde su inauguración en la década de 1980 se ha convertido en uno de los principales escenarios turísticos de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Planetario_Chile",
+"a": "Planetario Chile",
+"f": "26-12-2026"
+},
+"usach": {
+"t": "La Universidad de Santiago de Chile es una universidad pública de Chile, integrante del Consorcio de Universidades del Estado de Chile y del Consejo de Rectores de las Universidades Chilenas. Tiene sus raíces en la Escuela de Artes y Oficios, fundada en 1849 bajo el gobierno del presidente de Chile Manuel Bulnes.",
+"u": "https://es.wikipedia.org/wiki/Universidad_de_Santiago_de_Chile",
+"a": "Universidad de Santiago de Chile",
+"f": "26-12-2026"
+},
+"memoria": {
+"t": "El Museo de la Memoria y los Derechos Humanos es un museo público chileno, ubicado en la comuna de Santiago, Santiago de Chile, dedicado a conmemorar a las víctimas de violaciones a los Derechos Humanos durante la dictadura militar de Augusto Pinochet. Está ubicado en Avenida Matucana 501, frente a la estación de Metro Quinta Normal.",
+"u": "https://es.wikipedia.org/wiki/Museo_de_la_Memoria_y_los_Derechos_Humanos",
+"a": "Museo de la Memoria y los Derechos Humanos",
+"f": "26-12-2026"
+},
+"quintanormal": {
+"t": "El Parque Quinta Normal está ubicado en la ciudad de Santiago en Chile. Ocupa aproximadamente 35 hectáreas con cierre perimetral, siendo el más extenso del sector norponiente de la capital. Fundado en 1841, el parque fue inspirando en el Bois de Boulogne de París- Fue el primero de la ciudad y es considerado el mejor y más bello parque urbano del país.",
+"u": "https://es.wikipedia.org/wiki/Parque_Quinta_Normal",
+"a": "Parque Quinta Normal",
+"f": "26-12-2026"
+},
+"mnhn": {
+"t": "El Museo Nacional de Historia Natural de Chile es uno de los tres museos estatales chilenos de rango nacional, junto al de Bellas Artes e Histórico Nacional, y está ubicado en el Parque Quinta Normal, en el sector poniente de la ciudad de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Historia_Natural_de_Chile",
+"a": "Museo Nacional de Historia Natural de Chile",
+"f": "26-12-2026"
+},
+"lourdes": {
+"t": "La basílica de Nuestra Señora de Lourdes, también llamada basílica de Lourdes, es un templo católico dedicado a la Virgen María, ubicado en la comuna de Quinta Normal en la ciudad de Santiago, Chile. Forma parte del santuario homónimo junto con la Gruta de Lourdes.",
+"u": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Lourdes_(Santiago_de_Chile)",
+"a": "Basílica de Nuestra Señora de Lourdes (Santiago de Chile)",
+"f": "26-12-2026"
+},
+"cementerio": {
+"t": "El Cementerio General de Santiago, se ubica en la comuna de Recoleta. Cuenta con 86 hectáreas, donde se encuentran cerca de dos millones de personas sepultadas. Está ubicado en el polígono conformado por las calles México al norte, Av. Recoleta al oriente, La Unión al suroriente, Av. Profesor Zañartu al sur y San José al poniente.",
+"u": "https://es.wikipedia.org/wiki/Cementerio_General_de_Santiago",
+"a": "Cementerio General de Santiago",
+"f": "26-12-2026"
+},
+"zoo": {
+"t": "El Zoológico Nacional de Chile es un zoológico ubicado en la ciudad de Santiago. Se ubica en las faldas del cerro San Cristóbal, perteneciente al Parque Metropolitano de Santiago.",
+"u": "https://es.wikipedia.org/wiki/Zool%C3%B3gico_Nacional_de_Chile",
+"a": "Zoológico Nacional de Chile",
+"f": "26-12-2026"
+},
+"mim": {
+"t": "El Museo Interactivo Mirador es un museo de artes, ciencias y naturaleza dedicado a las infancias e inaugurado el año 2000 en la ciudad de Santiago, Chile.",
+"u": "https://es.wikipedia.org/wiki/Museo_Interactivo_Mirador",
+"a": "Museo Interactivo Mirador",
+"f": "26-12-2026"
+},
+"grimaldi": {
+"t": "Villa Grimaldi es una extensa propiedad en las laderas precordilleranas de la comuna de Peñalolén, en Santiago de Chile. Este lugar fue uno de los mayores centros de detención y tortura durante la dictadura militar liderada por Augusto Pinochet.",
+"u": "https://es.wikipedia.org/wiki/Villa_Grimaldi",
+"a": "Villa Grimaldi",
+"f": "26-12-2026"
+},
+"nunoa": {
+"t": "Plaza Ñuñoa es una plaza y barrio conformado en el entorno de la misma, ubicado en avenida Irarrázaval en la comuna de Ñuñoa, en el oriente de la ciudad de Santiago de Chile. Se caracteriza por ser un importante polo cultural, gastronómico y bohemio, como también centro cívico y barrio residencial para sus habitantes.",
+"u": "https://es.wikipedia.org/wiki/Plaza_%C3%91u%C3%B1oa",
+"a": "Plaza Ñuñoa",
+"f": "26-12-2026"
+},
+"votivo": {
+"t": "El Templo Votivo de Maipú, Santuario Nacional de Maipú o Basílica de Nuestra Señora del Carmen es un templo católico ubicado en la comuna chilena de Maipú.",
+"u": "https://es.wikipedia.org/wiki/Templo_Votivo_de_Maip%C3%BA",
+"a": "Templo Votivo de Maipú",
+"f": "26-12-2026"
+},
+"renca": {
+"t": "El cerro Renca está ubicado en Santiago, la capital de Chile, entre las comunas de Quilicura y Renca. Con 905 m s. n. m. y una prominencia de 300 m, es el tercer punto más alto de la metrópoli, superado por los cerros Manquehue y Lo Aguirre, aunque hay fuentes que lo consideran el punto más alto de la metrópoli. Está clasificado como cerro orográfico por el Gobierno de Chile.",
+"u": "https://es.wikipedia.org/wiki/Cerro_Renca",
+"a": "Cerro Renca",
+"f": "26-12-2026"
+},
+"chena": {
+"t": "La Fortaleza incaica de Chena, también conocida como Huaca de Chena o Pucará de Chena, es una construcción de origen incaico localizada en el cerro Chena, en la confluencia de las comunas de Calera de Tango y San Bernardo, en la Región Metropolitana de Chile. Los primeros estudios sobre la Fortaleza Incaica de Chena lo identificaron como un sitio defensivo o pucará.",
+"u": "https://es.wikipedia.org/wiki/Fortaleza_incaica_de_Chena",
+"a": "Fortaleza incaica de Chena",
+"f": "26-12-2026"
+},
+"sanbernardo": {
+"t": "San Bernardo es una comuna y ciudad chilena, ubicada en la zona sur de la conurbación de Santiago. Administrativamente, es capital de la Provincia de Maipo, en la Región Metropolitana de Santiago. Su Plaza de Armas se encuentra a 18 kilómetros en línea recta hacia el sur de la de Santiago. Forma parte del Gran Santiago, estando a una de altitud de 599 m s. n. m.",
+"u": "https://es.wikipedia.org/wiki/San_Bernardo_(Chile)",
+"a": "San Bernardo (Chile)",
+"f": "26-12-2026"
+},
+"puentealto": {
+"t": "Puente Alto es una ciudad y comuna chilena, capital de la Provincia de Cordillera en la Región Metropolitana de Santiago. Situada en el valle del Maipo Alto de Cordillera. Conforma parte de la conurbación del sector suroriente urbano del Gran Santiago.",
+"u": "https://es.wikipedia.org/wiki/Puente_Alto",
+"a": "Puente Alto",
+"f": "26-12-2026"
+},
+"conchatoro": {
+"t": "Viña Concha y Toro S. A. es la compañía controladora de la viña homónima, fundada en Chile en 1883, en la Provincia de Cordillera, Valle del Maipo Alto y que cuenta también con viñas subsidiarias en Argentina, Estados Unidos y desde 2026 en Francia, en la Provence.",
+"u": "https://es.wikipedia.org/wiki/Vi%C3%B1a_Concha_y_Toro",
+"a": "Viña Concha y Toro",
+"f": "26-12-2026"
+},
+"sanjose": {
+"t": "San José de Maipo es una comuna de la Provincia de Cordillera, Región Metropolitana de Santiago, Chile. Situada en el Valle del Maipo Alto; su capital provincial es la ciudad de Puente Alto. Se encuentra a 48 kilómetros de la ciudad de Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/San_Jos%C3%A9_de_Maipo",
+"a": "San José de Maipo",
+"f": "26-12-2026"
+},
+"yeso": {
+"t": "El embalse El Yeso es una reserva artificial de agua acumulada mediante una represa ubicado en la cordillera de los Andes.",
+"u": "https://es.wikipedia.org/wiki/Embalse_El_Yeso",
+"a": "Embalse El Yeso",
+"f": "26-12-2026"
+},
+"farellones": {
+"t": "Farellones es un poblado y centro de esquí ubicado a 36 km de Santiago de Chile, enclavado en la cordillera de los Andes y cercano a otros centros de esquí como Valle Nevado, La Parva y El Colorado, siendo uno de los destinos turísticos de invierno más concurridos en la Región Metropolitana.",
+"u": "https://es.wikipedia.org/wiki/Farellones",
+"a": "Farellones",
+"f": "26-12-2026"
+},
+"yerbaloca": {
+"t": "El Santuario Natural de Yerba Loca es un área protegida de Chile que se extiende desde la cumbre Poniente del cerro La Paloma por el Cordón de la Sierra Bella por el cerro Littoria hasta la cumbre del cerro El Plomo que divide la cuenca del río Blanco y del río Olivares.",
+"u": "https://es.wikipedia.org/wiki/Santuario_de_la_naturaleza_Yerba_Loca",
+"a": "Santuario de la naturaleza Yerba Loca",
+"f": "26-12-2026"
+},
+"plomo": {
+"t": "El cerro El Plomo es una montaña ubicada en la Región Metropolitana de Santiago. Con una altitud de 5424 m s. n. m., es el punto más alto visible desde la ciudad de Santiago de Chile.",
+"u": "https://es.wikipedia.org/wiki/Cerro_El_Plomo",
+"a": "Cerro El Plomo",
+"f": "26-12-2026"
+},
+"buin": {
+"t": "Buin es una comuna y ciudad chilena [citación requerida para la afirmación de Ciudad y Comuna] ubicada en la Región Metropolitana, en el sector sur de la conurbación de Santiago. Y perteneciente a la provincia de Maipo.",
+"u": "https://es.wikipedia.org/wiki/Buin_(Chile)",
+"a": "Buin (Chile)",
+"f": "26-12-2026"
+},
+"santarita": {
+"t": "Sociedad Anónima Viña Santa Rita es una empresa chilena dedicada al cultivo de viñas y a la producción comercialización y exportación de vino, controlada por la sucesión del empresario Ricardo Claro.",
+"u": "https://es.wikipedia.org/wiki/Vi%C3%B1a_Santa_Rita",
+"a": "Viña Santa Rita",
+"f": "26-12-2026"
+},
+"paine": {
+"t": "Paine es una comuna y ciudad chilena, ubicada en la provincia de Maipo, en la Región Metropolitana de Santiago, en la zona central de Chile. Limita al noreste con la comuna de Pirque, al norte con las comunas de Buin e Isla de Maipo, al oeste con la comuna de Melipilla, al suroeste con la comuna de Alhué y al sur con la comuna de Mostazal, Región de O'Higgins.",
+"u": "https://es.wikipedia.org/wiki/Paine",
+"a": "Paine",
+"f": "26-12-2026"
+},
+"talagante": {
+"t": "Talagante es una ciudad y comuna chilena, capital de la provincia homónima de la Región Metropolitana de Santiago, en la zona central de Chile.",
+"u": "https://es.wikipedia.org/wiki/Talagante",
+"a": "Talagante",
+"f": "26-12-2026"
+},
+"islamaipo": {
+"t": "Isla de Maipo es una comuna de la zona central de Chile, ubicada en la Región Metropolitana de Santiago, perteneciente al sector surponiente de la conurbación de Santiago y a la provincia de Talagante. Limita al norte con Talagante, al noroeste con El Monte, al este con Buin, y al sur con Paine, estas dos últimas comunas de la provincia de Maipo.",
+"u": "https://es.wikipedia.org/wiki/Isla_de_Maipo",
+"a": "Isla de Maipo",
+"f": "26-12-2026"
+},
+"pomaire": {
+"t": "Pomaire es un pequeño pueblo chileno de artesanos alfareros, perteneciente a la comuna de Melipilla, a 50 kilómetros al oeste de Santiago. Su población es de 3921 habitantes según el Censo de 2017. Es muy famosa por el gran talento de sus pobladores en el trabajo con greda.",
+"u": "https://es.wikipedia.org/wiki/Pomaire",
+"a": "Pomaire",
+"f": "26-12-2026"
+},
+"melipilla": {
+"t": "Melipilla es una de las 52 comunas de la Región Metropolitana de Santiago, siendo la ciudad capital de la provincia de Melipilla. Situada al suroeste de Santiago de Chile, entre la Cordillera de la Costa, es una de las ciudades satélite más importantes para el Gran Santiago.",
+"u": "https://es.wikipedia.org/wiki/Melipilla",
+"a": "Melipilla",
+"f": "26-12-2026"
+},
+"curacavi": {
+"t": "Curacaví es una comuna y ciudad perteneciente a la Región Metropolitana de Santiago, ubicada específicamente en la provincia de Melipilla, en la zona central de Chile.",
+"u": "https://es.wikipedia.org/wiki/Curacav%C3%AD",
+"a": "Curacaví",
+"f": "26-12-2026"
+},
+"colina": {
+"t": "Colina es una comuna y ciudad chilena ubicada al norte de la Región Metropolitana de Santiago, en la zona central de Chile. Es la capital de la provincia de Chacabuco. Dentro de la comuna se encuentran localidades como la ciudad de Colina, Chicureo, Chamisero, Peldehue, Las Canteras, Casas de Chacabuco y Esmeralda.",
+"u": "https://es.wikipedia.org/wiki/Colina_(Chile)",
+"a": "Colina (Chile)",
+"f": "26-12-2026"
+},
+"tiltil": {
+"t": "Tiltil o Til Til (mapudungun: til-til: 'Piedra, Piedra’, también 'desnudo', de triltran. ‘desnudo' o de trililamun, 'andar sonámbulo tintineando con algo que se lleva puesto') es una comuna y pueblo chileno ubicado en la zona norte de la Región Metropolitana, y cuya población es de 19312 personas, según el censo de 2017.",
+"u": "https://es.wikipedia.org/wiki/Til_Til",
+"a": "Til Til",
+"f": "26-12-2026"
+},
+"caren": {
+"t": "La Laguna Carén es un cuerpo superficial de agua dulce ubicado en la comuna de Pudahuel de la Región Metropolitana de Santiago y es parte del 'Parque Científico Tecnológico Laguna Carén' de la Universidad de Chile. Es una laguna artificial creada para el depósito de relaves mineros a partir de 1982.",
+"u": "https://es.wikipedia.org/wiki/Laguna_Car%C3%A9n",
+"a": "Laguna Carén",
+"f": "26-12-2026"
+}
+}
