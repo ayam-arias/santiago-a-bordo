@@ -1,3 +1,25 @@
-05:42:32 descargado trabajo/chile.tmp 345978 KB
-05:43:27 {'vias': 382383, 'areas': 134222, 'puntos': 286114, 'comunas': 243, 'rel': 0}
-05:43:27 comunas 52 faltan set()
+05:53:42 descargado trabajo/chile.tmp 345978 KB
+05:54:52 {'vias': 382383, 'areas': 134222, 'puntos': 286114, 'comunas': 243, 'rel': 0}
+05:54:52 comunas 52 faltan set()
+05:55:08 relieve (5376, 6144) 0.0 6564.295
+05:55:08 Overture 2026-12-16.0
+05:55:26 edificios 3059443
+05:57:57 edificios escritos 1653656
+05:58:01 bloques.json 1553 KB
+05:58:38 tramos de vía 238762
+05:58:55 árboles 101449
+05:58:56 nombres.json 561 KB
+05:59:12 descargado trabajo/gtfs.zip 12528 KB
+05:59:12 ['trips.txt', 'agency.txt', 'calendar.txt', 'calendar_dates.txt', 'feed_info.txt', 'frequencies.txt', 'levels.txt', 'pathways.txt', 'routes.txt', 'shapes.txt', 'stop_times.txt', 'stops.txt']
+05:59:21 GTFS 14 metro 0 tren 717 bus 12134 paraderos 126 estaciones
+05:59:21 transporte.json 516 KB
+05:59:21 servicios.json 1407 KB
+05:59:21 {'biblioteca': 124, 'patrimonio': 471, 'farmacia': 1234, 'mirador': 393, 'supermercado': 597, 'bencina': 519, 'museo': 169, 'deporte': 569, 'policia': 168, 'bomberos': 177, 'cultura': 250, 'salud': 529, 'hospital': 73, 'universidad': 286, 'municipio': 64, 'colegio': 3454, 'jardin': 1383, 'feria': 95, 'cargador': 117, 'paradero': 12131, 'metro': 126}
+06:01:20 comunas.json 142 KB
+06:01:21 lineas.json 243 KB
+06:01:36 red vial 201340 nodos 270298 aristas 4323 KB
+06:01:42 relieve.json 0 KB
+06:01:42 base.jpg 2240 KB (4096, 3511)
+06:02:03 indice.json 224 KB
+06:02:03 teselas 10064 paquetes 87 48 MB
+06:02:03 fuentes.json 0 KB
