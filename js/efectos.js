@@ -22,7 +22,7 @@ export function texRuido() {
   const ru = (x, y, c, s) => { const u = x / N * c, v = y / N * c, i = u | 0, j = v | 0; let a = u - i, b = v - j; a = a * a * (3 - 2 * a); b = b * b * (3 - 2 * b); const q = (m, n) => h(m % c, n % c, s); return (q(i, j) * (1 - a) + q(i + 1, j) * a) * (1 - b) + (q(i, j + 1) * (1 - a) + q(i + 1, j + 1) * a) * b; };
   const A = new Float32Array(N * N), B = new Float32Array(N * N), d = new Uint8Array(N * N * 4); for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const k = y * N + x; A[k] = ru(x, y, 6, 1) * .5 + ru(x, y, 13, 2) * .27 + ru(x, y, 29, 3) * .15 + ru(x, y, 61, 4) * .08; B[k] = ru(x, y, 64, 5) * .45 + ru(x, y, 128, 6) * .3 + h(x, y, 7) * .25; }
   const H = (x, y) => { const k = (y & 255) * N + (x & 255); return A[k] * 1.6 + B[k] * .35; }; for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const k = y * N + x; d[4 * k] = Math.max(0, Math.min(255, (A[k] - .5) * 420 + 128)); d[4 * k + 1] = Math.max(0, Math.min(255, (B[k] - .5) * 330 + 128)); d[4 * k + 2] = Math.max(0, Math.min(255, 128 + (H(x - 1, y) - H(x + 1, y)) * 420)); d[4 * k + 3] = Math.max(0, Math.min(255, 128 + (H(x, y - 1) - H(x, y + 1)) * 420)); }
-  const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return t;
+  const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; return t;
 }
 // ---- trozos de sombreador compartidos
 const PV = 'varying vec3 vP;', PV2 = `{vec4 wq=vec4(transformed,1.);
