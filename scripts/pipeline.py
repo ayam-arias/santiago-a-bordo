@@ -12,7 +12,7 @@ Fuentes
 Proyección local: Mercator esférica escalada por cos(lat0); x = este, y = norte, en metros.
 El error de escala crece hasta cerca de 1 % en los bordes norte y sur de la región.
 """
-import csv, gzip, io, json, math, os, re, subprocess, sys, unicodedata, zipfile, datetime
+import csv, gzip, io, json, math, os, re, subprocess, sys, time, unicodedata, zipfile, datetime
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
@@ -33,6 +33,7 @@ T = 1000                                   # lado de la tesela (m)
 PK = 16                                    # teselas por lado de cada paquete
 W, OUT = 'trabajo', 'data'
 os.makedirs(W, exist_ok=True); os.makedirs(OUT, exist_ok=True)
+import urllib3.util.connection as _c; _c.HAS_IPV6 = False       # los servidores de GitHub no tienen IPv6
 UA = {'User-Agent': 'santiago-a-bordo (github.com/ayam-arias)'}
 log = lambda *a: print(datetime.datetime.now().strftime('%H:%M:%S'), *a, flush=True)
 
@@ -61,7 +62,19 @@ FUENTES = {}
 # ------------------------------------------------------------------ OSM
 def lee_osm():
     import osmium
-    baja('https://download.geofabrik.de/south-america/chile-latest.osm.pbf', f'{W}/chile.pbf')
+    # Geofabrik es la fuente principal; los demás son espejos del mismo dato de OpenStreetMap
+    urls = ['https://download.geofabrik.de/south-america/chile-latest.osm.pbf',
+            'https://download.openstreetmap.fr/extracts/south-america/chile-latest.osm.pbf',
+            'https://download.openstreetmap.fr/extracts/south-america/chile.osm.pbf']
+    for vuelta in range(4):
+        for u in urls:
+            if os.path.exists(f'{W}/chile.pbf'): break
+            try: baja(u, f'{W}/chile.tmp'); os.rename(f'{W}/chile.tmp', f'{W}/chile.pbf'); FUENTES['osm_url'] = u
+            except Exception as e:
+                log('sin respuesta', u, str(e)[-160:])
+                if os.path.exists(f'{W}/chile.tmp'): os.remove(f'{W}/chile.tmp')
+        if os.path.exists(f'{W}/chile.pbf'): break
+        time.sleep(45)
     if not os.path.exists(f'{W}/rm.pbf'):
         subprocess.check_call(['osmium', 'extract', '-s', 'smart', '-b', ','.join(map(str, BB)), f'{W}/chile.pbf', '-o', f'{W}/rm.pbf'])
     FUENTES['osm'] = osmium.io.Reader(f'{W}/chile.pbf').header().get('osmosis_replication_timestamp')
@@ -226,7 +239,8 @@ def main():
         tx, ty = int(cen[i, 0]//T), int(cen[i, 1]//T); q = tes[tx, ty]
         for p in anillos(G2[i], .35):
             if p.is_empty or p.area < 12: continue
-            e = [round(h*10), src, cl, nombre(q, d['nom'][i]), delta(shapely.orient_polygons(p).exterior.coords if hasattr(shapely, 'orient_polygons') else shapely.geometry.polygon.orient(p).exterior.coords, tx*T, ty*T)]
+            p = shapely.geometry.polygon.orient(p)
+            e = [round(h*10), src, cl, nombre(q, d['nom'][i]), delta(p.exterior.coords, tx*T, ty*T)]
             for hu in p.interiors:
                 if Polygon(hu).area > 60: e.append(delta(hu.coords, tx*T, ty*T))
             if len(e[4]) >= 6: q['b'].append(e); nb += 1
@@ -273,7 +287,7 @@ def main():
         try: vm = int(re.match(r'\d+', t.get('maxspeed', '')).group())
         except Exception: vm = {0:100,1:80,2:50,3:50,4:50,5:50,6:30,12:50}.get(cv, 30)
         ly = int(t['layer']) if re.fullmatch(r'-?\d', t.get('layer', '')) else 0
-        if cv in (0,1,2,3,4,5,12,13) or (cv == 6): grafo.append((g, cv, ow, vm, t.get('name', '') or t.get('ref', '')))
+        if cv in (0,1,2,3,4,5,6,12,13) and not (tun and g.length > 60): grafo.append((g, cv, ow, vm, t.get('name', '') or t.get('ref', '')))
         gs = shapely.simplify(g, .4); x0, y0, x1, y1 = gs.bounds
         for tx, ty in trozos(gs):
             if x0//T == x1//T and y0//T == y1//T: ps = [gs]
