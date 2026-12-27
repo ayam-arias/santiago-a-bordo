@@ -65,7 +65,7 @@ Los choques con conos, basureros, vallas, cajas y autos del tránsito usan Jolt 
 | Imagen de cerros y cordillera | Contiene datos modificados de Copernicus Sentinel (2026), Sentinel-2 a 10 m en la ciudad | octubre y noviembre de 2026; escenas en `data/imagen.json` |
 | Vegetación por zona | ESA WorldCover 2021 (CC BY 4.0) | 2021 |
 | Museos | OpenStreetMap | ver `data/fuentes.json` |
-| Textos de hitos | Wikipedia en español (CC BY-SA 4.0) | fecha en cada ficha |
+| Textos de hitos | Wikipedia en español, inglés y portugués (CC BY-SA 4.0) | fecha en cada ficha |
 
 Los datos se regeneran con GitHub Actions cada tres meses (`scripts/pipeline.py`, `scripts/hitos.py`, `scripts/museos.py`, `scripts/fichas.py`). La imagen satelital se rehace a pedido (`scripts/imagen.py`).
 
