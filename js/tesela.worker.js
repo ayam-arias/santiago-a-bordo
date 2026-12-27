@@ -134,6 +134,14 @@ function construye(q, tx, ty, op, cob) {
       if ((v.f >> 4) & 1) cinta(v.d, .2, ow ? -w / 2 + lw : -w / 2 + lw, L3, [236, 180, 30]);
       if (v.c < 5 && urb) { cinta(v.d, .35, w / 2 + .18, .16, [214, 180, 60]); cinta(v.d, .35, -w / 2 - .18, .16, [214, 180, 60]); }
     }
+    // pasos de cebra representativos en los cruces: no son un levantamiento de los pasos reales
+    if (urb) {
+      const nodo = (x, y) => Math.round(x * 2) + ',' + Math.round(y * 2), N = new Map(), paso = v => calle(v) && v.c >= 1 && v.c <= 6 && v.c !== 0, puestos = [];
+      for (const v of vias) if (paso(v)) for (let i = 0; i < v.p.length; i += 2) { const k = nodo(v.p[i], v.p[i + 1]), q = N.get(k) || { g: 0, w: 0 }; q.g += (i ? 1 : 0) + (i + 2 < v.p.length ? 1 : 0); q.w = Math.max(q.w, ancho(v)); N.set(k, q); }
+      for (const v of vias) { if (!paso(v)) continue; const d = v.d, w = ancho(v), n = d.length / 2, L = [0]; for (let i = 1; i < n; i++) L[i] = L[i - 1] + Math.hypot(d[2 * i] - d[2 * i - 2], d[2 * i + 1] - d[2 * i - 1]);
+        const en = s => { let i = 1; while (i < n - 1 && L[i] < s) i++; const t = (s - L[i - 1]) / (L[i] - L[i - 1] || 1); return [d[2 * i - 2] + (d[2 * i] - d[2 * i - 2]) * t, d[2 * i - 1] + (d[2 * i + 1] - d[2 * i - 1]) * t]; };
+        for (let i = 0; i < n; i++) { const q = N.get(nodo(d[2 * i], d[2 * i + 1])); if (!q || q.g < 3) continue; for (const sg of [-1, 1]) { const s0 = L[i] + sg * (q.w / 2 + 2.6), s1 = s0 + sg * 3; if (Math.min(s0, s1) < 0 || Math.max(s0, s1) > L[n - 1]) continue; const a = en(Math.min(s0, s1)), b = en(Math.max(s0, s1)), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2; if (mx < 0 || my < 0 || mx >= T || my >= T || puestos.some(p => Math.hypot(p[0] - mx, p[1] - my) < 5)) continue; puestos.push([mx, my]);
+          const eje = [a[0], a[1], mx, my, b[0], b[1]], m = Math.floor((w - .8) / 1.05); for (let k = 0; k < m; k++) cinta(eje, .55, (k - (m - 1) / 2) * 1.05, L3 + .012, [236, 236, 230]); } } } }
     // árboles: posición de OSM cuando existe; el resto es representativo
     const pon = (x, y, s, osm) => { arb.push(x, alt(x, y), -y, s, osm); };
     for (let i = 0; i < q.t.length; i += 2) { const x = q.t[i] / 10, y = q.t[i + 1] / 10; pon(x, y, .8 + rnd(i * 13 + tx) * .6, 1); }

@@ -2,7 +2,7 @@
    Usa las funciones tb_* ya existentes en Supabase. La partida guarda claves "geoian.*"; aquí solo se tocan las "geoian.santiago.*".
    La clave de abajo es pública por diseño: las tablas tienen seguridad por filas y el navegador solo puede llamar funciones. */
 const URLB = 'https://ailalgbdhenbyfppxzmu.supabase.co/rest/v1/rpc/', KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpbGFsZ2JkaGVuYnlmcHB4em11Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MDM3MjEsImV4cCI6MjExMjQ3OTcyMX0.MRcgENVI14es0ibaHZoawQgfbINm9FLNR4adNPNZF5I';
-const KS = 'topoblox.sesion', P = 'geoian.santiago.', NUBE = ['sellos', 'puntos', 'noche', 'fechas'];
+const KS = 'topoblox.sesion', P = 'geoian.santiago.', NUBE = ['sellos', 'puntos', 'noche', 'fechas', 'comunas', 'micomuna'];
 export const CURSOS = ['TPO101 · AIEP', 'TPO103 · AIEP', 'TPO303 · AIEP', 'CTI00335 · Santo Tomás', 'IPLACEX', 'Otro'];
 const lee = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, pon = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* sin almacenamiento */ } };
 export class Cuenta {
@@ -22,12 +22,16 @@ export class Cuenta {
     const r = lee('santiago.respaldo.' + yo); if (r) { for (const k of NUBE) if (r[k] != null) pon(P + k, Cuenta.une(k, r[k], lee(P + k))); try { localStorage.removeItem('santiago.respaldo.' + yo); } catch { /* */ } } pon(P + 'de', yo);
   }
   // une lo de la nube con lo de este equipo: nunca se pierde un sello
-  static une(k, a, b) { if (k === 'sellos') return [...new Set([...(a || []), ...(b || [])])]; if (k === 'puntos') return Math.max(+a || 0, +b || 0); return { ...(a || {}), ...(b || {}) }; }
+  static une(k, a, b) { if (k === 'micomuna') return b || a || '';
+    if (k === 'comunas') { const o = { ...(a || {}) }; for (const c in b || {}) o[c] = o[c] ? { d: o[c].d < b[c].d ? o[c].d : b[c].d, n: Math.max(o[c].n, b[c].n) } : b[c]; return o; }
+    if (k === 'sellos') return [...new Set([...(a || []), ...(b || [])])]; if (k === 'puntos') return Math.max(+a || 0, +b || 0); return { ...(a || {}), ...(b || {}) }; }
   async sincroniza(borra) {
     if (!this.s) return; if (this.curso) { this.otra = true; return this.curso; } this.dueno(); this.curso = (async () => {
       const r = await this.rpc('tb_cargar_partida', { p_token: this.s.token }), est = r?.estado && typeof r.estado === 'object' ? r.estado : {}, ls = est.ls && typeof est.ls === 'object' ? est.ls : {}; let igual = true;
       for (const k of NUBE) { const c = P + k, n = (() => { try { return JSON.parse(ls[c]); } catch { return null; } })(), l = lee(c); if (borra) { if (c in ls) { delete ls[c]; igual = false; } continue; } if (n == null && l == null) continue; const u = Cuenta.une(k, n, l), t = JSON.stringify(u); pon(c, u); if (ls[c] !== t) { ls[c] = t; igual = false; } }
       if (!igual) await this.rpc('tb_guardar_partida', { p_token: this.s.token, p_estado: { ...est, v: est.v || 1, ls, guardado: new Date().toISOString() } }); this.estado = 'nube'; this.cb?.();
+      // ranking de Santiago: si falla, la partida ya quedó guardada
+      try { if (borra) await this.rpc('tb_santiago_borrar', { p_token: this.s.token }); else if (this.resumen) { this.comunidad?.recarga(); await this.rpc('tb_santiago_publicar', { p_token: this.s.token, ...this.resumen() }); } } catch { /* se reintenta en el próximo guardado */ }
     })().finally(() => { this.curso = null; if (this.otra) { this.otra = false; this.pronto(); } }); return this.curso;
   }
   pronto() { if (!this.s) return; clearTimeout(this.t); this.t = setTimeout(() => this.sincroniza().catch(() => { this.estado = 'pendiente'; }), 2500); }

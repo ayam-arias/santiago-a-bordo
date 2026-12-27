@@ -12,11 +12,11 @@
 </head>
 <body class="m-portada">
 <canvas id="c" aria-label="Vista 3D de Santiago"></canvas>
-<div id="rotulos" aria-hidden="true"></div>
+<div id="rotulos" aria-hidden="true" data-no></div>
 
 <section id="portada">
   <div class="pt">
-    <img src="assets/geoian-logo-dark.svg" alt="GeoIAN" width="118" height="33">
+    <div class="cab"><img src="assets/geoian-logo-dark.svg" alt="GeoIAN" width="118" height="33"><div class="idiomas" data-lang></div></div>
     <h1>Santiago<br>a Bordo</h1>
     <p class="baj">La Región Metropolitana completa, en 3D y con datos abiertos. Elige cómo subirte.</p>
     <div class="recorridos" id="menu">
@@ -28,6 +28,7 @@
       <button data-modo="noche"><b>Noche de los museos</b><span>Cuatro circuitos y sellos dorados antes de medianoche</span></button>
       <button data-modo="cine"><b>Modo cine</b><span>Siéntate a mirar: nueve tomas de la región</span></button>
     </div>
+    <div class="fila com"><button class="bt s" id="bCom" disabled>Misiones y ranking</button><button class="bt s" id="bOpi" disabled>Opiniones</button></div>
     <details id="cuentaD"><summary>Guardar mi partida con apodo y PIN</summary><div id="cuenta"></div></details>
     <div id="carga"><i></i><span>Cargando relieve y comunas…</span></div>
   </div>
@@ -56,6 +57,8 @@
 <aside id="mando" hidden></aside>
 <dialog id="dlg"></dialog>
 <noscript>Este juego necesita JavaScript.</noscript>
+<script src="js/textos.js"></script>
+<script src="js/idioma.js"></script>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>

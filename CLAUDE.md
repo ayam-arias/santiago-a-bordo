@@ -29,3 +29,5 @@ Autor: Ian Arias Carrasco, ingeniero en geomensura y cartografía, docente y div
 - Los sellos y la Noche de los museos son inspirados, no oficiales. El estado de un museo solo se indica con fuente y fecha (`scripts/museos.py`).
 - Prueba local: `python -m http.server` en esta carpeta y abrir http://localhost:8000.
 - Efectos visuales en `js/efectos.js`: cada técnica tiene un interruptor en `uE` y debe poder apagarse. Física en `js/fisica.js`: si Jolt no carga, el juego debe seguir. No cambiar controles ni velocidad al tocar gráficos.
+- Idiomas en `js/idioma.js` y `js/textos.js`: toda frase nueva de la interfaz se agrega al diccionario en inglés y portugués.
+- Comunidad en `js/comunidad.js` y `sql/santiago.sql`: la comuna es opcional y las opiniones se publican solo si el autor las aprueba.
