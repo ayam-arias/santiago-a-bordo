@@ -38,25 +38,27 @@ bicentenario | título | Parque Bicentenario (Vitacura) | -33.39988611 -70.60213
 dominicos | búsqueda | Iglesia de Los Dominicos (Santiago de Chile) | -33.40758333 -70.54175278 | La iglesia de Los Dominicos, llamada oficialmente iglesia de San Vicente Ferrer, es un tem
 bahai | búsqueda | Templo Bahaí de Chile | -33.4722 -70.5092 | El Templo Bahaí de Chile es un templo de adoración del bahaísmo. Está ubicado en la comuna
 estadio | título | Estadio Nacional Julio Martínez Prádanos | -33.46444444 -70.61055556 | El Estadio Nacional Julio Martínez Prádanos, más conocido como Estadio Nacional, es el pri
+sin versión en monumental Expecting value: line 1 column 1 (char 0)
+sin versión pt monumental Expecting value: line 1 column 1 (char 0)
 monumental | título | Estadio Monumental (Chile) | -33.506611 -70.605944 | El Estadio Monumental es un recinto deportivo propiedad del Club Social y Deportivo Colo-C
-sancarlos | título | Claro Arena | -33.395944 -70.500656 | El Estadio San Carlos de Apoquindo, denominado Claro Arena por razones de patrocinio, es u
-ohiggins | título | Parque O'Higgins | -33.46416667 -70.66 | El parque O'Higgins —antiguamente parque Cousiño— es un parque urbano tradicional situado 
-arena | título | Santander Arena | -33.462778 -70.661944 | El Santander Arena es un estadio cubierto situado en Santiago, en el interior del parque O
-hipico | título | Club Hípico de Santiago | -33.459692 -70.670991 | El Club Hípico de Santiago es un hipódromo que está ubicado en el Barrio República de Sant
-cousino | título | Palacio Cousiño | -33.45219167 -70.65661111 | El Palacio Cousiño es un inmueble residencial, ubicado en la ciudad de Santiago de Chile. 
-conchaytoro | título | Barrio Concha y Toro | -33.44557778 -70.66591667 | El Barrio Concha y Toro se encuentra entre las calles Alameda, Erasmo Escala, Ricardo Cumm
-brasil | título | Barrio Brasil | -33.44 -70.665 | El Barrio Brasil está ubicado en el sector poniente de la comuna de Santiago, en la ciudad
-yungay | título | Barrio Yungay | -33.44178484 -70.67359028 | El barrio Yungay es un barrio ubicado en el sector norponiente de la comuna de Santiago, e
-central | búsqueda | Estación Central de Santiago | -33.45194444 -70.67888889 | La Estación Central de Santiago es el principal terminal ferroviario de Chile ubicada en l
-planetario | título | Planetario Chile | -33.45034167 -70.68144444 | El Planetario Chile, también conocido como Planetario de la Universidad de Santiago de Chi
-usach | título | Universidad de Santiago de Chile | -33.448942 -70.682766 | La Universidad de Santiago de Chile es una universidad pública de Chile, integrante del Co
-memoria | título | Museo de la Memoria y los Derechos Humanos | -33.43983889 -70.679375 | El Museo de la Memoria y los Derechos Humanos es un museo público chileno, ubicado en la c
-quintanormal | título | Parque Quinta Normal | -33.44071389 -70.68259722 | El Parque Quinta Normal está ubicado en la ciudad de Santiago en Chile. Ocupa aproximadame
-mnhn | título | Museo Nacional de Historia Natural de Chile | -33.44216944 -70.68183889 | El Museo Nacional de Historia Natural de Chile es uno de los tres museos estatales chileno
-lourdes | título | Basílica de Nuestra Señora de Lourdes (Santiago de Chile) | -33.43841667 -70.68608333 | La basílica de Nuestra Señora de Lourdes, también llamada basílica de Lourdes, es un templ
-cementerio | título | Cementerio General de Santiago | -33.41492778 -70.64922222 | El Cementerio General de Santiago, se ubica en la comuna de Recoleta. Cuenta con 86 hectár
-zoo | título | Zoológico Nacional de Chile | -33.42972222 -70.63416667 | El Zoológico Nacional de Chile es un zoológico ubicado en la ciudad de Santiago. Se ubica 
-mim | título | Museo Interactivo Mirador | -33.51886944 -70.61345 | El Museo Interactivo Mirador es un museo de artes, ciencias y naturaleza dedicado a las in
+error sancarlos Expecting value: line 1 column 1 (char 0)
+error ohiggins Expecting value: line 1 column 1 (char 0)
+error arena Expecting value: line 1 column 1 (char 0)
+error hipico Expecting value: line 1 column 1 (char 0)
+error cousino Expecting value: line 1 column 1 (char 0)
+error conchaytoro Expecting value: line 1 column 1 (char 0)
+error brasil Expecting value: line 1 column 1 (char 0)
+error yungay Expecting value: line 1 column 1 (char 0)
+error central Expecting value: line 1 column 1 (char 0)
+error planetario Expecting value: line 1 column 1 (char 0)
+error usach Expecting value: line 1 column 1 (char 0)
+error memoria Expecting value: line 1 column 1 (char 0)
+error quintanormal Expecting value: line 1 column 1 (char 0)
+error mnhn Expecting value: line 1 column 1 (char 0)
+error lourdes Expecting value: line 1 column 1 (char 0)
+error cementerio Expecting value: line 1 column 1 (char 0)
+error zoo Expecting value: line 1 column 1 (char 0)
+error mim Expecting value: line 1 column 1 (char 0)
 grimaldi | título | Villa Grimaldi | -33.4637 -70.5426 | Villa Grimaldi es una extensa propiedad en las laderas precordilleranas de la comuna de Pe
 nunoa | título | Plaza Ñuñoa | -33.45555556 -70.59361111 | Plaza Ñuñoa es una plaza y barrio conformado en el entorno de la misma, ubicado en avenida
 votivo | título | Templo Votivo de Maipú | -33.510783 -70.766066 | El Templo Votivo de Maipú, Santuario Nacional de Maipú o Basílica de Nuestra Señora del Ca
