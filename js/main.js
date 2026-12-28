@@ -3,6 +3,7 @@
 import { Mundo, THREE, json, movil, dentro, aLL } from './mundo.js';
 import { MAQ, auto, micro, busTuristico, persona, geoTrafico, geoTotem, geoParadero } from './modelos.js';
 import { Red, Senda } from './ruta.js';
+import { rutas, tramos, descarga } from './rutas.js';
 import { Mando } from './mando.js';
 import { EF, NIVEL } from './efectos.js';
 import { Fisica } from './fisica.js';
@@ -153,7 +154,7 @@ function compara() {
   $('#cT').onclick = () => toma(Math.max(0, k - 1)); $('#cX').onclick = () => { antes.forEach((v, i) => U.value[i] = v); app.hora = h0; W.hora(h0); W.aplicaEf(); b.hidden = true; document.body.classList.remove('cmp'); }; pon();
 }
 function toma(i) { const [id, d, az, pi, h] = TOMA[i], q = hitos.find(e => e.id === id) || hitos[0]; W.hora(h); if (!d) { aparece(q.x + 140, q.y - 170); entra('conducir'); return; } if (app.modo !== 'volar') entra('volar', 1); W.anim = null; W.ult = ''; const [x, y] = TOMA[i][5] || [q.x, q.y]; Object.assign(app.O, { x, y, d, az, pi, z: null }); }
-app.compara = compara; app.toma = toma; $('#bIr').onclick = irA; $('#bPas').onclick = () => PA.pasaporte(); $('#bAj').onclick = ajustes; $('#bMenu').onclick = () => entra('portada'); $('#gX').onclick = () => fijaRuta(null); $('#placa').onclick = () => { const c = foco(), q = comunaEn(c.x, c.y); if (q && app.modo === 'mando') mando.comuna(q.i); };
+app.compara = compara; app.toma = toma; $('#bIr').onclick = irA; $('#bRut').disabled = false; $('#bRut').onclick = llevaRutas; $('#bPas').onclick = () => PA.pasaporte(); $('#bAj').onclick = ajustes; $('#bMenu').onclick = () => entra('portada'); $('#gX').onclick = () => fijaRuta(null); $('#placa').onclick = () => { const c = foco(), q = comunaEn(c.x, c.y); if (q && app.modo === 'mando') mando.comuna(q.i); };
 
 // ================================================================ modos
 let veh = null, cual = lee('veh', 0), yo = null, camM = 0, tour = null; const GARAJE = [['Citadino', () => auto()], ['Taxi', () => auto(0x18181a, 0xffc21a, true)], ['Micro', () => micro()], ['Bus turístico', () => busTuristico()]];
@@ -189,6 +190,10 @@ function guia(dt) {
 function sella() { const J = app.J; for (const h of hitos) if (!app.sellos.has(h.id) && Math.hypot(h.x - J.x, h.y - J.y) < (h.m === 'pendon' ? 60 : Math.max(130, (h.r || 0) + 60))) { PA.sello(h); app.sellos.add(h.id); app.puntos += 50; graba('sellos', [...app.sellos]); graba('puntos', app.puntos); $('#nSel').textContent = app.sellos.size; aviso(`Sello nuevo: ${h.n} · +50 puntos`, 3600); son.tono([659, 988], .7, 'sine', .07); break; } }
 
 // ---------------- bus turístico
+function llevaRutas() {
+  const L = rutas(app.tours, hitos), d = dlg(`<h2>Llevar rutas al celular</h2><p class="nota">Abre cada tramo en Google Maps, o descarga el archivo KML para Google Earth o Google My Maps.</p>${L.map((r, i) => `<details class="rt"><summary><b>${esc(r.n)}</b><br><span class="nota">${r.modo === 'walking' ? 'A pie' : 'En auto'} · ${new Set(r.p).size} paradas</span></summary><div class="fila">${tramos(r).map(t => `<a class="bt" target="_blank" rel="noopener" href="${esc(t.url)}">Google Maps: paradas ${t.a} a ${t.b}</a>`).join('')}<button class="bt s" data-k="${i}">Descargar KML</button></div><ol data-no>${r.p.map(h => `<li>${esc(h.n)}</li>`).join('')}</ol></details>`).join('')}<div class="fila com"><button class="bt s" id="kT">Descargar todas (KML)</button></div><p class="fte">En Google Earth del celular: Proyectos, abrir o importar archivo KML. En My Maps: Crear un mapa, Importar (es más cómodo desde un computador). Datos: © colaboradores de OpenStreetMap. Recorridos no oficiales: confirma accesos y horarios.</p>`);
+  d.querySelectorAll('[data-k]').forEach(b => b.onclick = () => descarga(L[+b.dataset.k].n, [L[+b.dataset.k]])); d.querySelector('#kT').onclick = () => descarga('rutas-santiago-a-bordo', L);
+}
 function eligeTour() { monta(busTuristico()); const d = dlg(`<h2>Elige el recorrido</h2>${app.tours.map((t, i) => `<p style="margin-top:14px"><b>${esc(t.n)}</b><br><span class="nota">${esc(t.t)}</span></p><button class="bt" data-t="${i}">Subir: ${t.p.length} paradas</button>`).join('')}<p class="fte" style="margin-top:16px">Recorrido educativo calculado sobre calles de OpenStreetMap. No representa la ruta ni los horarios de ninguna empresa.</p>`); let ok = 0; d.onclose = () => { d.onclose = null; if (!ok) entra('portada'); }; d.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { if (!red?.n) return aviso('Las calles aún se están cargando. Intenta en unos segundos.'); ok = 1; d.close(); parteTour(+b.dataset.t); }); }
 function parteTour(i) {
   const D = app.tours[i], H = D.p.map(id => hitos.find(h => h.id === id)).filter(Boolean), p = [], pa = [0]; let L = 0, u = H[0], pos = [H[0].x, H[0].y]; for (let k = 1; k <= H.length; k++) { const h = H[k % H.length]; if (k === H.length && !D.cir) break; const r = red.ruta(pos[0], pos[1], h.x, h.y); if (!r) { console.warn('sin ruta a', h.n); H.splice(k, 1); k--; continue; } for (let j = p.length ? 2 : 0; j < r.p.length; j++) p.push(r.p[j]); L += r.l; if (k < H.length) pa.push(new Senda(p).l); pos = r.p.slice(-2); }

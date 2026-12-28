@@ -1,4 +1,5 @@
 /* Santiago a Bordo · GeoIAN · museos, pasaporte con sellos, Noche de los museos, cuenta y modo cine */
+import { CIRCUITOS } from './rutas.js';
 import { THREE, json, movil } from './mundo.js';
 import { Cuenta, CURSOS } from './cuenta.js';
 const COL = { 'Casco histórico': '#c8553d', 'Barrios y cultura': '#8a5fc0', 'Íconos de la ciudad': '#21A9D8', 'Templos': '#b98a2f', 'Cerros y naturaleza': '#4d9a5b', 'Universidades y ciencia': '#3f7fd0', 'Comunas y pueblos': '#d0762f', 'Museos y casas museo': '#c0508e' };
@@ -33,7 +34,7 @@ export class Patrimonio {
   async inicia() { this.pintaCuenta(); if (this.cu.s) try { await this.cu.sincroniza(); this.recarga(); } catch { /* sin conexión: se reintenta al guardar */ } }
   // ---------------- Noche de los museos
   eligeNoche() {
-    const C = [['Plaza de Armas y casco histórico', 'A pie por el centro fundacional', [-20, -120], 700], ['Quinta Normal y Matucana', 'Ciencia, arte y memoria en el barrio Yungay', [-2800, -500], 750], ['Parque Forestal, Lastarria y Bellavista', 'Arte y casas museo junto al cerro San Cristóbal', [1150, 150], 1000], ['Barrio Brasil, República y Parque O\'Higgins', 'Palacios, música y paleontología', [-1300, -1700], 1500]];
+    const C = CIRCUITOS;
     const d = this.dlg(`<h2>Noche de los museos</h2><p>Son las 19:00. Tienes hasta la medianoche del juego, unos diez minutos, para visitar los museos que puedas. Cada uno se marca con un haz de luz y entrega un sello dorado.</p>${C.map((c, i) => { const n = this.cerca(c[2], c[3]).length; return `<p style="margin-top:14px"><b>${this.esc(c[0])}</b><br><span class="nota">${this.esc(c[1])} · ${n} museos</span></p><div class="fila"><button class="bt" data-n="${i}" data-m="caminar">Ir a pie</button><button class="bt s" data-n="${i}" data-m="conducir">En auto</button></div>`; }).join('')}<p class="fte" style="margin-top:16px">Inspirado en la Noche de Museos que cada año organiza el Servicio Nacional del Patrimonio Cultural. Este juego no es oficial ni refleja su programa.</p>`);
     d.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { const c = C[+b.dataset.n]; d.close(); this.empieza(c, b.dataset.m); });
   }

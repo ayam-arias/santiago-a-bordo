@@ -1,5 +1,13 @@
 /* Santiago a Bordo · GeoIAN · frases: "español":["English","Português (Brasil)"]. # = número, * = texto variable. */
 window.SAB_TEXTOS = {
+"Llevar rutas al celular": ["Take the routes on your phone", "Leve as rotas no celular"],
+"Abre cada tramo en Google Maps, o descarga el archivo KML para Google Earth o Google My Maps.": ["Open each leg in Google Maps, or download the KML file for Google Earth or Google My Maps.", "Abra cada trecho no Google Maps ou baixe o arquivo KML para o Google Earth ou o Google My Maps."],
+"A pie · # paradas": ["On foot · # stops", "A pé · # paradas"],
+"En auto · # paradas": ["By car · # stops", "De carro · # paradas"],
+"Google Maps: paradas # a #": ["Google Maps: stops # to #", "Google Maps: paradas # a #"],
+"Descargar KML": ["Download KML", "Baixar KML"],
+"Descargar todas (KML)": ["Download all (KML)", "Baixar todas (KML)"],
+"En Google Earth del celular: Proyectos, abrir o importar archivo KML. En My Maps: Crear un mapa, Importar (es más cómodo desde un computador). Datos: © colaboradores de OpenStreetMap. Recorridos no oficiales: confirma accesos y horarios.": ["In Google Earth on your phone: Projects, open or import a KML file. In My Maps: Create a map, Import (easier on a computer). Data: © OpenStreetMap contributors. Unofficial routes: check access and opening hours.", "No Google Earth do celular: Projetos, abrir ou importar arquivo KML. No My Maps: Criar um mapa, Importar (é mais fácil no computador). Dados: © colaboradores do OpenStreetMap. Roteiros não oficiais: confirme acessos e horários."],
 "Santiago a Bordo · by GeoIAN": [
 "Santiago a Bordo · by GeoIAN",
 "Santiago a Bordo · by GeoIAN"
