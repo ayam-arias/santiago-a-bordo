@@ -1,24 +1,31 @@
-"""Sondea servicios geográficos oficiales y anota capas, licencias y cantidad de registros en la RM."""
-import json, requests
-BASES = ['https://arcgis.mma.gob.cl/server/rest/services/DPS-LBP/Patrimonio_Cultural/MapServer',
-         'https://ide.patrimoniocultural.gob.cl/server/rest/services', 'https://ide.patrimoniocultural.gob.cl/arcgis/rest/services',
-         'https://services1.arcgis.com/PRbPsCbRWXrN5OXD/ArcGIS/rest/services/Monumentos_Chile/FeatureServer',
-         'https://services3.arcgis.com/cTnMkBRk4HWkUCRo/ArcGIS/rest/services']
-HUBS = ['https://www.arcgis.com/sharing/rest/search?f=json&num=40&q=' + q for q in
-        ['IDE+Patrimonio+Chile', 'Gobierno+Regional+Metropolitano+Santiago+turismo', 'Gobierno+Regional+Metropolitano+patrimonio',
-         'SERNATUR+atractivos+turisticos', 'rutas+patrimoniales+Bienes+Nacionales', 'museos+Chile+Patrimonio+Cultural']]
+"""Sondea la IDE Patrimonio y datos.gob.cl: capas, créditos, licencias y registros dentro de la RM."""
+import requests
+H = {'User-Agent': 'santiago-a-bordo (GeoIAN)'}
 def pide(u, p=None):
-    r = requests.get(u, params=p, timeout=60, headers={'User-Agent': 'santiago-a-bordo (GeoIAN)'}); r.raise_for_status(); return r.json()
-for u in BASES:
+    r = requests.get(u, params=p, timeout=60, headers=H); r.raise_for_status(); return r.json()
+RM = dict(geometry='-71.75,-34.35,-69.75,-32.9', geometryType='esriGeometryEnvelope', inSR=4326, spatialRel='esriSpatialRelIntersects')
+B = 'https://idepat.patrimoniocultural.gob.cl/server/rest/services'
+try:
+    raiz = pide(B, {'f': 'json'}); servicios = raiz.get('services', [])
+    for c in raiz.get('folders', []):
+        try: servicios += pide(f'{B}/{c}', {'f': 'json'}).get('services', [])
+        except Exception as e: print('carpeta', c, str(e)[:80])
+    print('servicios:', len(servicios))
+    for s in servicios:
+        if s['type'] not in ('FeatureServer', 'MapServer'): continue
+        u = f"{B}/{s['name']}/{s['type']}"
+        try:
+            j = pide(u, {'f': 'json'}); print('\n##', s['name'], s['type'], '|', (j.get('copyrightText') or '')[:120])
+            for c in j.get('layers', [])[:12]:
+                try:
+                    n = pide(f"{u}/{c['id']}/query", {'where': '1=1', 'returnCountOnly': 'true', 'f': 'json', **RM}).get('count')
+                    print(f"  {c['id']} {c['name']} | RM: {n}")
+                except Exception as e: print('  ', c['id'], c['name'], str(e)[:80])
+        except Exception as e: print('\n##', s['name'], str(e)[:100])
+except Exception as e: print('IDE ERROR', str(e)[:200])
+for q in ['turismo metropolitana', 'patrimonio metropolitana', 'museos', 'atractivos turisticos', 'rutas patrimoniales', 'ferias libres', 'Gobierno Regional Metropolitano cultura']:
     try:
-        j = pide(u, {'f': 'json'})
-        print('\n##', u, '| crédito:', j.get('copyrightText', ''))
-        for s in j.get('services', []) + j.get('folders', []): print('  servicio', s if isinstance(s, str) else s['name'] + ' ' + s['type'])
-        for c in j.get('layers', []): print('  capa', c['id'], c['name'])
-    except Exception as e: print('\n##', u, 'ERROR', str(e)[:150])
-for u in HUBS:
-    try:
-        print('\n## búsqueda', u.split('q=')[1])
-        for i in pide(u)['results']:
-            if i.get('url'): print('  ', i['title'], '|', i['owner'], '|', i['type'], '|', (i.get('licenseInfo') or 'sin licencia declarada')[:90].replace('\n', ' '), '|', i['url'])
+        print('\n## datos.gob.cl:', q)
+        for d in pide('https://datos.gob.cl/api/3/action/package_search', {'q': q, 'rows': 12})['result']['results']:
+            print('  ', d['title'][:90], '|', (d.get('organization') or {}).get('title', ''), '|', d.get('license_title'), '|', ' '.join(sorted({r.get('format', '') for r in d['resources']})), '|', d['name'])
     except Exception as e: print('  ERROR', str(e)[:150])
