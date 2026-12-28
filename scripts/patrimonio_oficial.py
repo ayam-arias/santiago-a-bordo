@@ -4,7 +4,7 @@ import datetime, json, math, re, requests
 
 B = 'https://idepat.patrimoniocultural.gob.cl/server/rest/services/Geodatabase_corporativa'
 CAPAS = {'museos': 'Museos', 'inmaterial': 'Elementos_de_Patrimonio_Cultural_Inmaterial', 'bibliotecas': 'Bibliotecas', 'archivos': 'Archivos', 'mundial': 'Puntos_Sitios_de_Patrimonio_Mundial'}
-SI = re.compile(r'nombre|elemento|comuna|direcci|tipo|categor|[aá]mbito|web|url|p[aá]gina|enlace', re.I)
+SI = re.compile(r'nombre|nom_elemen|elemento|comuna|direcci|tipo|categor|[aá]mbito|web|url|p[aá]gina|enlace', re.I)
 NO = re.compile(r'correo|mail|fono|tel[eé]f|encargad|director|contacto|rut|responsable|cultor|persona|usuario|user|creator|editor', re.I)
 R, LAT0, LON0 = 6378137, -33.4372, -70.6506
 K = math.cos(math.radians(LAT0)); Y0 = math.log(math.tan(math.pi / 4 + math.radians(LAT0) / 2))
@@ -31,6 +31,9 @@ for clave, capa in CAPAS.items():
     L = []
     for f in F:
         if not f.get('geometry'): continue
+        if f['geometry']['type'] != 'Point':                                     # áreas (patrimonio inmaterial): se listan por comuna, sin punto
+            if 'Metropolitana' in str(f['properties'].get('region')): L.append({k: ' '.join(str(f['properties'][k]).split()) for k in campos if f['properties'][k]})
+            continue
         lon, lat = f['geometry']['coordinates'][:2]; c = comuna(lon, lat)
         if c: L.append(dict(lon=round(lon, 6), lat=round(lat, 6), c=c, p={k: ' '.join(str(f['properties'][k]).split()) for k in campos if f['properties'][k] not in (None, '', ' ')}))
     print('  en la RM:', len(L), L[:2]); salida[clave] = L
