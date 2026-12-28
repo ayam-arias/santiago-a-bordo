@@ -1,1437 +1,732 @@
+servicios: 551
+   Limites_imagen MapServer
+   Mapa_17_Categorías_de_protección_y_reconocimiento_más_frecuentes_por_comuna MapServer
+   Mapa MapServer
+   Atlas_2023/AX_Encuentro_de_las_culturas_indígenas_y_afrodescendiente MapServer
+   Atlas_2023/Geositios MapServer
+   Atlas_2023/Inversión_programa_puesta_en_valor MapServer
+   Atlas_2023/Ma_13_Espacios_culturales_por_comuna_ MapServer
+   Atlas_2023/Mapa_10_Memorias_del_siglo_XX_y_XXI MapServer
+   Atlas_2023/Mapa_11_Bibliotecas_por_comuna MapServer
+   Atlas_2023/Mapa_12_Bibliotecas_por_comuna_y_población MapServer
+   Atlas_2023/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble MapServer
+   Atlas_2023/Mapa_15_Patrimonio_cultural_protegido_por_comuna MapServer
+   Atlas_2023/Mapa_16_Diversidad_del_patrimonio_cultural_protegido_por_comuna MapServer
+   Atlas_2023/Mapa_17_Categorías_de_protección_y_reconocimiento_más_frecuentes_por_comuna MapServer
+   Atlas_2023/Mapa_19_Elementos_del_Patrimonio_cultural_inmaterial MapServer
+   Atlas_2023/Mapa_21_Programa_de_revitalización_cultural_indígena_y_afrodescendiente MapServer
+   Atlas_2023/Mapa_24_Obras_reconocidas_de_AX_y_Sello MapServer
+   Atlas_2023/Mapa_25_Áreas_Marinas_Protegidas MapServer
+   Atlas_2023/Mapa_26_Bienes_Nacionales_Protegidos MapServer
+   Atlas_2023/Mapa_27_Solicitudes_de_delimitación_de_espacios_costeros_marinos_de_los_PO MapServer
+   Atlas_2023/Mapa_29_Santuarios_de_la_naturaleza MapServer
+   Atlas_2023/Mapa_30_Áreas_Silvestres_Protegidas_del_Estado_por_comuna MapServer
+   Atlas_2023/Mapa_32_Patrimonio_natural_protegido MapServer
+   Atlas_2023/Mapa_33_Diversidad_del_patrimonio_natural_protegido MapServer
+   Atlas_2023/Mapa_34_Categorías_de_protección_de_patrimonio_natural_más_frecuentes MapServer
+   Atlas_2023/Mapa_35_Rutas_patrimoniales_por_comuna MapServer
+   Atlas_2023/Mapa_36_Zonas_de_interés_turístico_atractivos_y_destinos_por_comuna MapServer
+   Atlas_2023/Mapa_38_Inversión_y_componente_de_inversión_del_PPV MapServer
+   Atlas_2023/Mapa_39_Proyectos_y_montos_seleccionados_por_el_Fondo_del_Patrimonio_Cultural MapServer
+   Atlas_2023/Mapa_40_Montos_seleccionados_por_el_fondo_Mejoramiento_integral_de_museos MapServer
+   Atlas_2023/Mapa_41_Programa_Mejoramiento_integral_de_Bibliotecas_públicas MapServer
+   Atlas_2023/Mapa_42_Fondo_Sitios_de_Patrimonio_Mundial MapServer
+   Atlas_2023/Mapa_43_Registros_por_comuna MapServer
+   Atlas_2023/Mapa_44_Registros_protección_y_reconocimiento_oficial MapServer
+   Atlas_2023/Mapa_45_Diversidad_de_categorías_de_protección_o_reconocimiento_por_comuna_2022 MapServer
+   Atlas_2023/Mapa_46_Categorías_de_protección_y_reconocimiento_más_frecuente_por_comuna MapServer
+   Atlas_2023/Mapa_5_Inmuebles_de_conservación_histórica_por_comuna MapServer
+   Atlas_2023/Mapa_6_Zonas_de_conservación_histórica_por_comuna MapServer
+   Atlas_2023/Mapa_7_Espacios_museales_por_comuna MapServer
+   Atlas_2023/Mapa_8_Espacios_museales_por_comuna_y_población MapServer
+   Atlas_2023/Mapa_9_Archivos MapServer
+   Atlas_2023/Monumento_histórico_por_comuna MapServer
+   Atlas_2023/Sello_Artesanía_indígena MapServer
+   Atlas_2023/Sitios_de_memoria_por_comuna MapServer
+   Atlas_2023/Sitios_de_Patrimonio_Mundial_por_comuna MapServer
+   Atlas_2023/Superficie__ha__humedales_urbanos_por_región MapServer
+   Atlas_2023/THV_por_comuna MapServer
+   Atlas_2023/THV_y_elementos_de_PCI_por_comuna MapServer
+   Atlas_2023/Zonas_típicas_por_comuna MapServer
+   Geodatabase_corporativa/Archivos FeatureServer
+   Geodatabase_corporativa/Archivos MapServer
+   Geodatabase_corporativa/Ax FeatureServer
+   Geodatabase_corporativa/Ax MapServer
+   Geodatabase_corporativa/Bibliotecas FeatureServer
+   Geodatabase_corporativa/Bibliotecas MapServer
+   Geodatabase_corporativa/Elementos_de_Patrimonio_Cultural_Inmaterial FeatureServer
+   Geodatabase_corporativa/Elementos_de_Patrimonio_Cultural_Inmaterial MapServer
+   Geodatabase_corporativa/Iglesias_Escuela_Chilota FeatureServer
+   Geodatabase_corporativa/Iglesias_Escuela_Chilota MapServer
+   Geodatabase_corporativa/Líneas_Sitios_de_Patrimonio_Mundial FeatureServer
+   Geodatabase_corporativa/Líneas_Sitios_de_Patrimonio_Mundial MapServer
+   Geodatabase_corporativa/Museos FeatureServer
+   Geodatabase_corporativa/Museos MapServer
+   Geodatabase_corporativa/Poligonos_Monumentos_Nacionales FeatureServer
+   Geodatabase_corporativa/Poligonos_Monumentos_Nacionales MapServer
+   Geodatabase_corporativa/Polígonos_Sitios_de_Patrimonio_Mundial FeatureServer
+   Geodatabase_corporativa/Polígonos_Sitios_de_Patrimonio_Mundial MapServer
+   Geodatabase_corporativa/Puntos_Monumentos_Nacionales FeatureServer
+   Geodatabase_corporativa/Puntos_Monumentos_Nacionales MapServer
+   Geodatabase_corporativa/Puntos_Sitios_de_Patrimonio_Mundial FeatureServer
+   Geodatabase_corporativa/Puntos_Sitios_de_Patrimonio_Mundial MapServer
+   Geodatabase_corporativa/Sello_Artesania_Indigena FeatureServer
+   Geodatabase_corporativa/Sello_Artesania_Indigena MapServer
+   Geodatabase_corporativa/Tesoros_Humanos_Vivos FeatureServer
+   Geodatabase_corporativa/Tesoros_Humanos_Vivos MapServer
+   Hosted/Fondos FeatureServer
+   Hosted/Intersector FeatureServer
+   Hosted/Mapa_DPA_simp_vista FeatureServer
+   Hosted/Mapa_DPA_simplicada_vista FeatureServer
+   Hosted/Mapa_DPA_simplicada FeatureServer
+   Hosted/Mapa_DPA_simplicada MapServer
+   Hosted/Mapa_limites FeatureServer
+   Hosted/Mapa_limites MapServer
+   Hosted/Museos_enlaces_geo FeatureServer
+   Hosted/Museos_geo_dos FeatureServer
+   Hosted/Noche_museos FeatureServer
+   Hosted/Noche_museos MapServer
+   Hosted/Plan_de_infaestructura_Patrimonial_gdb FeatureServer
+   Hosted/Programas_Sociales_gdb FeatureServer
+   Hosted/Region FeatureServer
+   Hosted/Resumen_26x16 FeatureServer
+   Hosted/tablas_filtros FeatureServer
+   Limites/Límites_DPA_imagen MapServer
+   ProducciónAtlas/Antártica FeatureServer
+   ProducciónAtlas/Antártica MapServer
+   ProducciónAtlas/centroides_reg FeatureServer
+   ProducciónAtlas/centroides_reg MapServer
+   ProducciónAtlas/COMUNA FeatureServer
+   ProducciónAtlas/COMUNA MapServer
+   ProducciónAtlas/Mapa_10_Entrevistas_MSXX_comuna FeatureServer
+   ProducciónAtlas/Mapa_10_Entrevistas_MSXX_comuna MapServer
+   ProducciónAtlas/Mapa_10_objetos_digitales_MSXX_region FeatureServer
+   ProducciónAtlas/Mapa_10_objetos_digitales_MSXX_region MapServer
+   ProducciónAtlas/Mapa_11_bibliotecas_comuna FeatureServer
+   ProducciónAtlas/Mapa_11_bibliotecas_comuna MapServer
+   ProducciónAtlas/Mapa_11_bibliotecas_region FeatureServer
+   ProducciónAtlas/Mapa_11_bibliotecas_region MapServer
+   ProducciónAtlas/Mapa_12_bibliotecas_hab_comuna FeatureServer
+   ProducciónAtlas/Mapa_12_bibliotecas_hab_comuna MapServer
+   ProducciónAtlas/Mapa_12_Museos_region FeatureServer
+   ProducciónAtlas/Mapa_12_Museos_region MapServer
+   ProducciónAtlas/Mapa_13_Espacios_culturales_comuna FeatureServer
+   ProducciónAtlas/Mapa_13_Espacios_culturales_comuna MapServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_comuna MapServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región_def FeatureServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región_def MapServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región FeatureServer
+   ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región MapServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_comuna MapServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_2 FeatureServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_2 MapServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_3 FeatureServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_3 MapServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region FeatureServer
+   ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region MapServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_comuna FeatureServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_comuna MapServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_2 FeatureServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_2 MapServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_3 FeatureServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_3 MapServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_4 FeatureServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_4 MapServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región FeatureServer
+   ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región MapServer
+   ProducciónAtlas/Mapa_16 FeatureServer
+   ProducciónAtlas/Mapa_16 MapServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_comuna FeatureServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_comuna MapServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region_2 FeatureServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region_2 MapServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region FeatureServer
+   ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region MapServer
+   ProducciónAtlas/Mapa_18_Tesoros_Humanos_Vivos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_18_Tesoros_Humanos_Vivos_por_comuna MapServer
+   ProducciónAtlas/Mapa_18_Tesoros_Humanos_Vivos_por_región FeatureServer
+   ProducciónAtlas/Mapa_18_Tesoros_Humanos_Vivos_por_región MapServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_comuna MapServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_región2 FeatureServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_región2 MapServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_región FeatureServer
+   ProducciónAtlas/Mapa_19_elementos_de_PCI_por_región MapServer
+   ProducciónAtlas/Mapa_1_Monumentos_Históricos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_1_Monumentos_Históricos_por_comuna MapServer
+   ProducciónAtlas/Mapa_20_THV_y_Elementos_comuna FeatureServer
+   ProducciónAtlas/Mapa_20_THV_y_Elementos_comuna MapServer
+   ProducciónAtlas/Mapa_20_THV_y_Elementos_region FeatureServer
+   ProducciónAtlas/Mapa_20_THV_y_Elementos_region MapServer
+   ProducciónAtlas/Mapa_21_Programa_rev_cultural_comuna FeatureServer
+   ProducciónAtlas/Mapa_21_Programa_rev_cultural_comuna MapServer
+   ProducciónAtlas/Mapa_21_Programa_rev_cultural_region FeatureServer
+   ProducciónAtlas/Mapa_21_Programa_rev_cultural_region MapServer
+   ProducciónAtlas/Mapa_22_Sello_artesania_indigena_comuna FeatureServer
+   ProducciónAtlas/Mapa_22_Sello_artesania_indigena_comuna MapServer
+   ProducciónAtlas/Mapa_22_Sello_artesania_indigena_region FeatureServer
+   ProducciónAtlas/Mapa_22_Sello_artesania_indigena_region MapServer
+   ProducciónAtlas/Mapa_23_Obras_reconocidas_Ax_comuna FeatureServer
+   ProducciónAtlas/Mapa_23_Obras_reconocidas_Ax_comuna MapServer
+   ProducciónAtlas/Mapa_23_Obras_reconocidas_Ax_region FeatureServer
+   ProducciónAtlas/Mapa_23_Obras_reconocidas_Ax_region MapServer
+   ProducciónAtlas/Mapa_24_Ax_y_Sello_de_artesanía_indígena_comuna FeatureServer
+   ProducciónAtlas/Mapa_24_Ax_y_Sello_de_artesanía_indígena_comuna MapServer
+   ProducciónAtlas/Mapa_24_Ax_y_Sello_de_artesanía_indígena_region FeatureServer
+   ProducciónAtlas/Mapa_24_Ax_y_Sello_de_artesanía_indígena_region MapServer
+   ProducciónAtlas/Mapa_25_Areas_marinas_protegidas FeatureServer
+   ProducciónAtlas/Mapa_25_Areas_marinas_protegidas MapServer
+   ProducciónAtlas/Mapa_26_Bienes_Nacionales_comuna FeatureServer
+   ProducciónAtlas/Mapa_26_Bienes_Nacionales_comuna MapServer
+   ProducciónAtlas/Mapa_26_Bienes_Nacionales_región FeatureServer
+   ProducciónAtlas/Mapa_26_Bienes_Nacionales_región MapServer
+   ProducciónAtlas/Mapa_27_espacios_costeros_marinos_de_los_pueblos_originarios_comuna FeatureServer
+   ProducciónAtlas/Mapa_27_espacios_costeros_marinos_de_los_pueblos_originarios_comuna MapServer
+   ProducciónAtlas/Mapa_27_espacios_costeros_marinos_de_los_pueblos_originarios_region FeatureServer
+   ProducciónAtlas/Mapa_27_espacios_costeros_marinos_de_los_pueblos_originarios_region MapServer
+   ProducciónAtlas/Mapa_28_Humedales_urbanos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_28_Humedales_urbanos_por_comuna MapServer
+   ProducciónAtlas/Mapa_28_Humedales_urbanos_por_región FeatureServer
+   ProducciónAtlas/Mapa_28_Humedales_urbanos_por_región MapServer
+   ProducciónAtlas/Mapa_29_Santuarios_de_la_naturaleza_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_29_Santuarios_de_la_naturaleza_por_comuna MapServer
+   ProducciónAtlas/Mapa_29_Santuarios_de_la_naturaleza_por_región FeatureServer
+   ProducciónAtlas/Mapa_29_Santuarios_de_la_naturaleza_por_región MapServer
+   ProducciónAtlas/Mapa_2_Zonas_tipicas_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_2_Zonas_tipicas_por_comuna MapServer
+   ProducciónAtlas/Mapa_30_Sistema_nacional_de_áreas_silvestres_protegidas_del_estado_comuna FeatureServer
+   ProducciónAtlas/Mapa_30_Sistema_nacional_de_áreas_silvestres_protegidas_del_estado_comuna MapServer
+   ProducciónAtlas/Mapa_30_Sistema_nacional_de_áreas_silvestres_protegidas_del_estado_region FeatureServer
+   ProducciónAtlas/Mapa_30_Sistema_nacional_de_áreas_silvestres_protegidas_del_estado_region MapServer
+   ProducciónAtlas/Mapa_31_Geositios_comuna FeatureServer
+   ProducciónAtlas/Mapa_31_Geositios_comuna MapServer
+   ProducciónAtlas/Mapa_32_Patrimonio_natural_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_32_Patrimonio_natural_por_comuna MapServer
+   ProducciónAtlas/Mapa_32_Patrimonio_natural_por_region FeatureServer
+   ProducciónAtlas/Mapa_32_Patrimonio_natural_por_region MapServer
+   ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_comuna MapServer
+   ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_region FeatureServer
+   ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_region MapServer
+   ProducciónAtlas/Mapa_34_Categoría_de_patrimonio_natural_más_frecuente_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_34_Categoría_de_patrimonio_natural_más_frecuente_por_comuna MapServer
+   ProducciónAtlas/Mapa_34_Categoría_de_patrimonio_natural_más_frecuente_por_region FeatureServer
+   ProducciónAtlas/Mapa_34_Categoría_de_patrimonio_natural_más_frecuente_por_region MapServer
+   ProducciónAtlas/Mapa_35_Rutas_patrimoniales_por_comuna_presencia FeatureServer
+   ProducciónAtlas/Mapa_35_Rutas_patrimoniales_por_comuna_presencia MapServer
+   ProducciónAtlas/Mapa_35_Rutas_patrimoniales_por_región FeatureServer
+   ProducciónAtlas/Mapa_35_Rutas_patrimoniales_por_región MapServer
+   ProducciónAtlas/Mapa_36_Zoit_destinos_y_atractivos_turísticos_comuna FeatureServer
+   ProducciónAtlas/Mapa_36_Zoit_destinos_y_atractivos_turísticos_comuna MapServer
+   ProducciónAtlas/Mapa_36_Zoit_destinos_y_atractivos_turísticos_region FeatureServer
+   ProducciónAtlas/Mapa_36_Zoit_destinos_y_atractivos_turísticos_region MapServer
+   ProducciónAtlas/Mapa_37_PPV_proyectos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_37_PPV_proyectos_por_comuna MapServer
+   ProducciónAtlas/Mapa_38_PPV_montos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_38_PPV_montos_por_comuna MapServer
+   ProducciónAtlas/Mapa_39_Fondo_del_patrimonio_cutural_comuna FeatureServer
+   ProducciónAtlas/Mapa_39_Fondo_del_patrimonio_cutural_comuna MapServer
+   ProducciónAtlas/Mapa_39_Fondo_del_patrimonio_cutural_region FeatureServer
+   ProducciónAtlas/Mapa_39_Fondo_del_patrimonio_cutural_region MapServer
+   ProducciónAtlas/Mapa_3_Sitios_de_memoria_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_3_Sitios_de_memoria_por_comuna MapServer
+   ProducciónAtlas/Mapa_3_SSMM_declarados_MH FeatureServer
+   ProducciónAtlas/Mapa_3_SSMM_declarados_MH MapServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_comuna MapServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región2 FeatureServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región2 MapServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región3 FeatureServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región3 MapServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región FeatureServer
+   ProducciónAtlas/Mapa_40_Montos_seleccionados_por_el_Fondo_Mejoramiento_Integral_de_Museos_por_región MapServer
+   ProducciónAtlas/Mapa_40_regional FeatureServer
+   ProducciónAtlas/Mapa_40_regional MapServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_comuna MapServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_región2 FeatureServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_región2 MapServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_región FeatureServer
+   ProducciónAtlas/Mapa_41_Fondo_Programa_Mejoramiento_integral_de_bibliotecas_publicas_por_región MapServer
+   ProducciónAtlas/Mapa_42_Fondo_Sitios_de_Patrimonio_Mundial FeatureServer
+   ProducciónAtlas/Mapa_42_Fondo_Sitios_de_Patrimonio_Mundial MapServer
+   ProducciónAtlas/Mapa_43_44_totales_comuna FeatureServer
+   ProducciónAtlas/Mapa_43_44_totales_comuna MapServer
+   ProducciónAtlas/Mapa_43_Puntos_sintesis_por_región FeatureServer
+   ProducciónAtlas/Mapa_43_Puntos_sintesis_por_región MapServer
+   ProducciónAtlas/Mapa_44_sintesis_por_región FeatureServer
+   ProducciónAtlas/Mapa_44_sintesis_por_región MapServer
+   ProducciónAtlas/Mapa_45_Diversidad_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_45_Diversidad_por_comuna MapServer
+   ProducciónAtlas/Mapa_45_Diversidad_por_region FeatureServer
+   ProducciónAtlas/Mapa_45_Diversidad_por_region MapServer
+   ProducciónAtlas/Mapa_46_categorias_de_protección_mas_frecuente_región FeatureServer
+   ProducciónAtlas/Mapa_46_categorias_de_protección_mas_frecuente_región MapServer
+   ProducciónAtlas/Mapa_46_sintesis_categoría_mas_frecuente_comuna FeatureServer
+   ProducciónAtlas/Mapa_46_sintesis_categoría_mas_frecuente_comuna MapServer
+   ProducciónAtlas/Mapa_4_Sitios_Patrimonio_Mundial_por_comuna_para_etiquetado FeatureServer
+   ProducciónAtlas/Mapa_4_Sitios_Patrimonio_Mundial_por_comuna_para_etiquetado MapServer
+   ProducciónAtlas/Mapa_4_Sitios_Patrimonio_Mundial_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_4_Sitios_Patrimonio_Mundial_por_comuna MapServer
+   ProducciónAtlas/Mapa_5_Inmuebles_de_conservación_histórica_por_comuna_ FeatureServer
+   ProducciónAtlas/Mapa_5_Inmuebles_de_conservación_histórica_por_comuna_ MapServer
+   ProducciónAtlas/Mapa_5_Inmuebles_de_conservación_histórica_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_5_Inmuebles_de_conservación_histórica_por_comuna MapServer
+   ProducciónAtlas/Mapa_6_Zonas_de_conservación_histórica_por_comuna FeatureServer
+   ProducciónAtlas/Mapa_6_Zonas_de_conservación_histórica_por_comuna MapServer
+   ProducciónAtlas/Mapa_7_Museos_comuna FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_comuna MapServer
+   ProducciónAtlas/Mapa_7_Museos_region_2 FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_region_2 MapServer
+   ProducciónAtlas/Mapa_7_Museos_region_def_2 FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_region_def_2 MapServer
+   ProducciónAtlas/Mapa_7_Museos_region_def_3 FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_region_def_3 MapServer
+   ProducciónAtlas/Mapa_7_Museos_region_def FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_region_def MapServer
+   ProducciónAtlas/Mapa_7_Museos_region FeatureServer
+   ProducciónAtlas/Mapa_7_Museos_region MapServer
+   ProducciónAtlas/Mapa_8_Museos_hab_comuna FeatureServer
+   ProducciónAtlas/Mapa_8_Museos_hab_comuna MapServer
+   ProducciónAtlas/Mapa_9_Archivos_comuna FeatureServer
+   ProducciónAtlas/Mapa_9_Archivos_comuna MapServer
+   ProducciónAtlas/Mapa_9_Archivos_etiqueta FeatureServer
+   ProducciónAtlas/Mapa_9_Archivos_etiqueta MapServer
+   ProducciónAtlas/Mapas_37_38_PPV_por_región FeatureServer
+   ProducciónAtlas/Mapas_37_38_PPV_por_región MapServer
+   ProducciónAtlas/prueba FeatureServer
+   ProducciónAtlas/prueba MapServer
+   ProducciónIntersector/Amenaza_Tsunami_Punto_de_Encuentro FeatureServer
+   ProducciónIntersector/Amenaza_Tsunami_Punto_de_Encuentro MapServer
+   ProducciónIntersector/Amenaza_Tsunami_Vías_de_Evacuación FeatureServer
+   ProducciónIntersector/Amenaza_Tsunami_Vías_de_Evacuación MapServer
+   ProducciónIntersector/Amenaza_Tsunami_Área_de_Evacuación FeatureServer
+   ProducciónIntersector/Amenaza_Tsunami_Área_de_Evacuación MapServer
+   ProducciónIntersector/Areas_Pobladas FeatureServer
+   ProducciónIntersector/Areas_Pobladas MapServer
+   ProducciónIntersector/Asterisco FeatureServer
+   ProducciónIntersector/Asterisco MapServer
+   ProducciónIntersector/bdide_OWD_Ca_Clim_regiones_INE FeatureServer
+   ProducciónIntersector/bdide_OWD_Ca_Clim_regiones_INE MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_BDD_Playas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_BDD_Playas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Clasificación_Playas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Clasificación_Playas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Curva_10_msnm FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Curva_10_msnm MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Curvas_de_vulnerabilidad_CCCostas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Curvas_de_vulnerabilidad_CCCostas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Estudio_Exposición_CCCostas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Estudio_Exposición_CCCostas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Línea_de_Costa_CCCostas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Línea_de_Costa_CCCostas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_1985_2005 FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_1985_2005 MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_2026_2045_1 FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_2026_2045_1 MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_2026_2045 FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Mediana_2026_2045 MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Área_Expuesta_CCCostas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Área_Expuesta_CCCostas MapServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Área_vulnerable_CCCostas FeatureServer
+   ProducciónIntersector/Cambio_climatico_Ca_Clim_Área_vulnerable_CCCostas MapServer
+   ProducciónIntersector/Censo_cifras_Comunas_2017 FeatureServer
+   ProducciónIntersector/Censo_cifras_Comunas_2017 MapServer
+   ProducciónIntersector/Censo_cifras_Comunas_2024 FeatureServer
+   ProducciónIntersector/Censo_cifras_Comunas_2024 MapServer
+   ProducciónIntersector/Ciclovias_junio_2024_20240604050758 FeatureServer
+   ProducciónIntersector/Ciclovias_junio_2024_20240604050758 MapServer
+   ProducciónIntersector/comunidades_indigenas FeatureServer
+   ProducciónIntersector/comunidades_indigenas MapServer
+   ProducciónIntersector/Contaminacion_Aire_Emisiones_fuentes_puntuales_contaminante FeatureServer
+   ProducciónIntersector/Contaminacion_Aire_Emisiones_fuentes_puntuales_contaminante MapServer
+   ProducciónIntersector/Contaminacion_Aire_planes_prevencion_descontaminacion FeatureServer
+   ProducciónIntersector/Contaminacion_Aire_planes_prevencion_descontaminacion MapServer
+   ProducciónIntersector/Contaminacion_Aire_Zonas_Saturadas_Latentes FeatureServer
+   ProducciónIntersector/Contaminacion_Aire_Zonas_Saturadas_Latentes MapServer
+   ProducciónIntersector/Entidad FeatureServer
+   ProducciónIntersector/Entidad MapServer
+   ProducciónIntersector/EstablecimientosSalud FeatureServer
+   ProducciónIntersector/EstablecimientosSalud MapServer
+   ProducciónIntersector/Limite_urbano_PREMVAL_ FeatureServer
+   ProducciónIntersector/Limite_urbano_PREMVAL_ MapServer
+   ProducciónIntersector/Limite_urbano_PRMC_ FeatureServer
+   ProducciónIntersector/Limite_urbano_PRMC_ MapServer
+   ProducciónIntersector/Limite_urbano_PRMS_ FeatureServer
+   ProducciónIntersector/Limite_urbano_PRMS_ MapServer
+   ProducciónIntersector/Limites_Urbanos_PRC_ FeatureServer
+   ProducciónIntersector/Limites_Urbanos_PRC_ MapServer
+   ProducciónIntersector/Limites_urbanos_PRI_ FeatureServer
+   ProducciónIntersector/Limites_urbanos_PRI_ MapServer
+   ProducciónIntersector/Manzana FeatureServer
+   ProducciónIntersector/Manzana MapServer
+   ProducciónIntersector/Manzanas_CPV24 FeatureServer
+   ProducciónIntersector/Manzanas_CPV24 MapServer
+   ProducciónIntersector/masas_lacustres FeatureServer
+   ProducciónIntersector/masas_lacustres MapServer
+   ProducciónIntersector/Red_ferroviaria FeatureServer
+   ProducciónIntersector/Red_ferroviaria MapServer
+   ProducciónIntersector/redvial2019 FeatureServer
+   ProducciónIntersector/redvial2019 MapServer
+   ProducciónIntersector/Unidades_Educativas_abril_2024 FeatureServer
+   ProducciónIntersector/Unidades_Educativas_abril_2024 MapServer
+   ProducciónIntersector/V4_0_Recuadro_CHS FeatureServer
+   ProducciónIntersector/V4_0_Recuadro_CHS MapServer
+   ProducciónIntersector/V4_limite_internacional_50k FeatureServer
+   ProducciónIntersector/V4_limite_internacional_50k MapServer
+   ProducciónPatrimonio/Archivos FeatureServer
+   ProducciónPatrimonio/Archivos MapServer
+   ProducciónPatrimonio/Ax FeatureServer
+   ProducciónPatrimonio/Ax MapServer
+   ProducciónPatrimonio/Bibliotecas FeatureServer
+   ProducciónPatrimonio/Bibliotecas MapServer
+   ProducciónPatrimonio/DPC_2026 FeatureServer
+   ProducciónPatrimonio/DPC_2026 MapServer
+   ProducciónPatrimonio/Elementos_de_Patrimonio_Cultural_Inmaterial FeatureServer
+   ProducciónPatrimonio/Elementos_de_Patrimonio_Cultural_Inmaterial MapServer
+   ProducciónPatrimonio/Iglesias_Escuela_Chilota FeatureServer
+   ProducciónPatrimonio/Iglesias_Escuela_Chilota MapServer
+   ProducciónPatrimonio/Líneas_Sitios_de_Patrimonio_Mundial FeatureServer
+   ProducciónPatrimonio/Líneas_Sitios_de_Patrimonio_Mundial MapServer
+   ProducciónPatrimonio/MH_Sitio_de_Memoria_Poligono FeatureServer
+   ProducciónPatrimonio/MH_Sitio_de_Memoria_Poligono MapServer
+   ProducciónPatrimonio/MH_Sitio_de_Memoria_Punto FeatureServer
+   ProducciónPatrimonio/MH_Sitio_de_Memoria_Punto MapServer
+   ProducciónPatrimonio/Monumento_arqueologico FeatureServer
+   ProducciónPatrimonio/Monumento_arqueologico MapServer
+   ProducciónPatrimonio/Museos FeatureServer
+   ProducciónPatrimonio/Museos MapServer
+   ProducciónPatrimonio/Patrimonios_Inmateriales FeatureServer
+   ProducciónPatrimonio/Patrimonios_Inmateriales MapServer
+   ProducciónPatrimonio/Poligonos_Monumentos_Nacionales FeatureServer
+   ProducciónPatrimonio/Poligonos_Monumentos_Nacionales MapServer
+   ProducciónPatrimonio/Polígonos_Sitios_de_Patrimonio_Mundial FeatureServer
+   ProducciónPatrimonio/Polígonos_Sitios_de_Patrimonio_Mundial MapServer
+   ProducciónPatrimonio/Puntos_Monumentos_Nacionales FeatureServer
+   ProducciónPatrimonio/Puntos_Monumentos_Nacionales MapServer
+   ProducciónPatrimonio/Puntos_Sitios_de_Patrimonio_Mundial FeatureServer
+   ProducciónPatrimonio/Puntos_Sitios_de_Patrimonio_Mundial MapServer
+   ProducciónPatrimonio/Sello_Artesania_Indigena FeatureServer
+   ProducciónPatrimonio/Sello_Artesania_Indigena MapServer
+   ProducciónPatrimonio/Sitios_de_Patrimonio_mundial FeatureServer
+   ProducciónPatrimonio/Sitios_de_Patrimonio_mundial MapServer
+   ProducciónPatrimonio/Tesoros_Humanos_Vivos FeatureServer
+   ProducciónPatrimonio/Tesoros_Humanos_Vivos MapServer
+   ProducciónProgramasSociales/Acciones_Investigacion_Equipamiento FeatureServer
+   ProducciónProgramasSociales/Acciones_Investigacion_Equipamiento MapServer
+   ProducciónProgramasSociales/Actividades_RCIA FeatureServer
+   ProducciónProgramasSociales/Actividades_RCIA MapServer
+   ProducciónProgramasSociales/Beneficiados_Comunal FeatureServer
+   ProducciónProgramasSociales/Beneficiados_Comunal MapServer
+   ProducciónProgramasSociales/Beneficiados_Conformacion_Social_AMPD FeatureServer
+   ProducciónProgramasSociales/Beneficiados_Conformacion_Social_AMPD MapServer
+   ProducciónProgramasSociales/Biblioteca_publica_digital FeatureServer
+   ProducciónProgramasSociales/Biblioteca_publica_digital MapServer
+   ProducciónProgramasSociales/Bibliotecas_Financiadas_MIBP FeatureServer
+   ProducciónProgramasSociales/Bibliotecas_Financiadas_MIBP MapServer
+   ProducciónProgramasSociales/Coleccion_MNHN FeatureServer
+   ProducciónProgramasSociales/Coleccion_MNHN MapServer
+   ProducciónProgramasSociales/Contenidos_Digitales_RDEP FeatureServer
+   ProducciónProgramasSociales/Contenidos_Digitales_RDEP MapServer
+   ProducciónProgramasSociales/Iniciativas_CMN FeatureServer
+   ProducciónProgramasSociales/Iniciativas_CMN MapServer
+   ProducciónProgramasSociales/Instituciones_Montos_Asignados FeatureServer
+   ProducciónProgramasSociales/Instituciones_Montos_Asignados MapServer
+   ProducciónProgramasSociales/MNAP_Reconocidos FeatureServer
+   ProducciónProgramasSociales/MNAP_Reconocidos MapServer
+   ProducciónProgramasSociales/Monto_Benefiados_RCIA_1 FeatureServer
+   ProducciónProgramasSociales/Monto_Benefiados_RCIA_1 MapServer
+   ProducciónProgramasSociales/Monto_Beneficiado_RIBP FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiado_RIBP MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_ACC FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_ACC MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_ADPD FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_ADPD MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_CRIBP FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_CRIBP MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_FFOP FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_FFOP MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_FPC FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_FPC MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MIM FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MIM MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MNBA FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MNBA MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MNHN FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_MNHN MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_PCI FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_PCI MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RCIA FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RCIA MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RDEP FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RDEP MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_Resumen FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_Resumen MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RPDA FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RPDA MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RPO FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_RPO MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_Sitios_Memoria FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_Sitios_Memoria MapServer
+   ProducciónProgramasSociales/Monto_Beneficiados_SPM FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiados_SPM MapServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_AMPD FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_AMPD MapServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_BMAS FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_BMAS MapServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_BPD FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_BPD MapServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_CMN FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_CMN MapServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_MIBP FeatureServer
+   ProducciónProgramasSociales/Monto_Beneficiarios_MIBP MapServer
+   ProducciónProgramasSociales/Monto_Comunal_FFOP FeatureServer
+   ProducciónProgramasSociales/Monto_Comunal_FFOP MapServer
+   ProducciónProgramasSociales/Monto_SPM FeatureServer
+   ProducciónProgramasSociales/Monto_SPM MapServer
+   ProducciónProgramasSociales/Montos_Beneficiados_IC FeatureServer
+   ProducciónProgramasSociales/Montos_Beneficiados_IC MapServer
+   ProducciónProgramasSociales/Montos_Beneficiados_MHN FeatureServer
+   ProducciónProgramasSociales/Montos_Beneficiados_MHN MapServer
+   ProducciónProgramasSociales/Montos_Beneficiados_RMN FeatureServer
+   ProducciónProgramasSociales/Montos_Beneficiados_RMN MapServer
+   ProducciónProgramasSociales/Montos_Beneficiarios_PMI FeatureServer
+   ProducciónProgramasSociales/Montos_Beneficiarios_PMI MapServer
+   ProducciónProgramasSociales/Montos_Instituciones_Colaboradoras FeatureServer
+   ProducciónProgramasSociales/Montos_Instituciones_Colaboradoras MapServer
+   ProducciónProgramasSociales/Montos_Instituciones FeatureServer
+   ProducciónProgramasSociales/Montos_Instituciones MapServer
+   ProducciónProgramasSociales/Montos_Proyectos_FPC FeatureServer
+   ProducciónProgramasSociales/Montos_Proyectos_FPC MapServer
+   ProducciónProgramasSociales/N_Prestamos_Bibliomas FeatureServer
+   ProducciónProgramasSociales/N_Prestamos_Bibliomas MapServer
+   ProducciónProgramasSociales/Organizaciones_BP FeatureServer
+   ProducciónProgramasSociales/Organizaciones_BP MapServer
+   ProducciónProgramasSociales/PIP_REGIONAL FeatureServer
+   ProducciónProgramasSociales/PIP_REGIONAL MapServer
+   ProducciónProgramasSociales/PIP FeatureServer
+   ProducciónProgramasSociales/PIP MapServer
+   ProducciónProgramasSociales/Poblacion_Beneficiada FeatureServer
+   ProducciónProgramasSociales/Poblacion_Beneficiada MapServer
+   ProducciónProgramasSociales/Presupuesto_Asignado_Museos FeatureServer
+   ProducciónProgramasSociales/Presupuesto_Asignado_Museos MapServer
+   ProducciónProgramasSociales/Proyectos_FPC_Nacional FeatureServer
+   ProducciónProgramasSociales/Proyectos_FPC_Nacional MapServer
+   ProducciónProgramasSociales/RPDA_Digital FeatureServer
+   ProducciónProgramasSociales/RPDA_Digital MapServer
+   ProducciónProgramasSociales/RPDA_Papel FeatureServer
+   ProducciónProgramasSociales/RPDA_Papel MapServer
+   ProducciónProgramasSociales/Servicios_Digitales_RDEP FeatureServer
+   ProducciónProgramasSociales/Servicios_Digitales_RDEP MapServer
+   ProducciónProgramasSociales/Sitios_de_Memoria FeatureServer
+   ProducciónProgramasSociales/Sitios_de_Memoria MapServer
+   ProducciónProgramasSociales/Tabla1_Edicion FeatureServer
+   ProducciónProgramasSociales/Tabla1_Edicion MapServer
+   ProducciónProgramasSociales/Tabla2_Expedientes FeatureServer
+   ProducciónProgramasSociales/Tabla2_Expedientes MapServer
+   ProducciónProgramasSociales/Tabla3_Investigacion FeatureServer
+   ProducciónProgramasSociales/Tabla3_Investigacion MapServer
+   ProducciónProgramasSociales/Tabla4_Material FeatureServer
+   ProducciónProgramasSociales/Tabla4_Material MapServer
+   ProducciónProgramasSociales/Tabla5_Revitalizacion FeatureServer
+   ProducciónProgramasSociales/Tabla5_Revitalizacion MapServer
+   ProducciónProgramasSociales/Tabla6_Intervencion_nacional FeatureServer
+   ProducciónProgramasSociales/Tabla6_Intervencion_nacional MapServer
+   ProducciónProgramasSociales/Tabla7_Organizacion FeatureServer
+   ProducciónProgramasSociales/Tabla7_Organizacion MapServer
+   ProducciónProgramasSociales/Tabla8_Equipamiento FeatureServer
+   ProducciónProgramasSociales/Tabla8_Equipamiento MapServer
+   ProducciónProgramasSociales/Tabla9_Recursos_digitales FeatureServer
+   ProducciónProgramasSociales/Tabla9_Recursos_digitales MapServer
+   ProducciónProgramasSociales/Tabla_Resumen2_1 FeatureServer
+   ProducciónProgramasSociales/Tabla_Resumen2_1 MapServer
+   ProducciónProgramasSociales/Tabla_Resumen2 FeatureServer
+   ProducciónProgramasSociales/Tabla_Resumen2 MapServer
+   ProducciónProgramasSociales/Tabla_Resumen3 FeatureServer
+   ProducciónProgramasSociales/Tabla_Resumen3 MapServer
+   ProducciónProgramasSociales/Visitas_MNBA FeatureServer
+   ProducciónProgramasSociales/Visitas_MNBA MapServer
+   ProducciónProgramasSociales/Visitas_MNHN FeatureServer
+   ProducciónProgramasSociales/Visitas_MNHN MapServer
 
-## https://arcgis.mma.gob.cl/server/rest/services/DPS-LBP/Patrimonio_Cultural/MapServer ERROR 503 Server Error: Service Unavailable for url: https://arcgis.mma.gob.cl/server/rest/services/DPS-LBP/Patrimonio_Cultural/MapServer?f=json
+## Geodatabase_corporativa/Archivos FeatureServer | Desarrollo y poblamiento de Base de datos a cargo del Archivo Nacional.Espacialización de los datos y tratamiento y desa
+  0 Archivos | RM: 3
 
-## https://ide.patrimoniocultural.gob.cl/server/rest/services ERROR 404 Client Error: Not Found for url: https://ide.patrimoniocultural.gob.cl/server/rest/services?f=json
+## Geodatabase_corporativa/Bibliotecas FeatureServer | Desarrollo y poblamiento de Base de datos a cargo del Sistema Nacional de Bibliotecas PúblicasEspacialización de los dat
+  0 Bibliotecas | RM: 102
 
-## https://ide.patrimoniocultural.gob.cl/arcgis/rest/services ERROR 404 Client Error: Not Found for url: https://ide.patrimoniocultural.gob.cl/arcgis/rest/services?f=json
+## Geodatabase_corporativa/Elementos_de_Patrimonio_Cultural_Inmaterial FeatureServer | Subdirección Nacional de Patrimonio Cultural Inmaterial, Sección de Gestión de la Información y Territorio.Servicio Naci
+  0 Elementos_de_Patrimonio_Cultural_Inmaterial | RM: 80
 
-## https://services1.arcgis.com/PRbPsCbRWXrN5OXD/ArcGIS/rest/services/Monumentos_Chile/FeatureServer | crédito: 
-  capa 1 zonas tipicas o pintorescas:Puntos_Monumen_ExportFeature2
-  capa 2 santuario de la naturaleza:Puntos_Monumen_ExportFeature1
-  capa 3 monumentos:Puntos_Monumen_ExportFeature
-  capa 4 Puntos_Monumentos_Nacionales
+## Geodatabase_corporativa/Líneas_Sitios_de_Patrimonio_Mundial FeatureServer | Centro Nacional de Sitios del Patrimonio Mundial (CNSPM) Subdirección de Fomento y Gestión Patrimonial – Servicio Nacion
+  0 Líneas_Sitios_de_Patrimonio_Mundial | RM: 0
 
-## https://services3.arcgis.com/cTnMkBRk4HWkUCRo/ArcGIS/rest/services | crédito: 
-  servicio 0_deslindescbr FeatureServer
-  servicio 0_deslindestopo FeatureServer
-  servicio 0_edificacionexistente FeatureServer
-  servicio 0_ejecalzada FeatureServer
-  servicio 0_lineadeexpropiacion FeatureServer
-  servicio 0_topocerco FeatureServer
-  servicio 02__PRC_Antofagasta FeatureServer
-  servicio 02_PRI_Antofagasta FeatureServer
-  servicio 03_PRC_Atacama FeatureServer
-  servicio 03_PRI_Atacama FeatureServer
-  servicio 04_PRC_Coquimbo FeatureServer
-  servicio 05_PRC_Valparaiso FeatureServer
-  servicio 05_PRI_Valparaiso FeatureServer
-  servicio 06_faltantes FeatureServer
-  servicio 06_PRC_OHiggins222 FeatureServer
-  servicio 07_PRI_Maule FeatureServer
-  servicio 08_PRI_Biobio FeatureServer
-  servicio 09_PRC_La_Araucania FeatureServer
-  servicio 09_PRI_Araucania FeatureServer
-  servicio 10_PRC_Los_Lagos FeatureServer
-  servicio 11_23_uf_m2_line_1 FeatureServer
-  servicio 11_a_23_ufxm2 FeatureServer
-  servicio 11_PRC_Aysen FeatureServer
-  servicio 12_06_2024 FeatureServer
-  servicio 12_PRC_Magallanes FeatureServer
-  servicio 13_PRMS_2 FeatureServer
-  servicio 14_PRC_Los_Ríos FeatureServer
-  servicio 150_METROS FeatureServer
-  servicio 19__PRI_OHiggins_ FeatureServer
-  servicio 19_PRI_Araucania FeatureServer
-  servicio 1dbarrios FeatureServer
-  servicio 202_proyectos FeatureServer
-  servicio 2021_2__collao_nonguen_Predicción_de_Muestras_de_mercado_Terrenos_2021 FeatureServer
-  servicio 2023_08_lluvias FeatureServer
-  servicio 202510_IGVUST_UV_cuartil_CHTE1 FeatureServer
-  servicio 21MAYO2 FeatureServer
-  servicio 22_puntos_criticos FeatureServer
-  servicio 23_06_2026_V2 FeatureServer
-  servicio 23_45_uf_m2_line FeatureServer
-  servicio 23_a_45_ufxm2 FeatureServer
-  servicio 241_V8 FeatureServer
-  servicio 3_7_uf_m2_line FeatureServer
-  servicio 3_a_7_ufxm2 FeatureServer
-  servicio 3P_ FeatureServer
-  servicio 4_Glosa_12_AV_1000M FeatureServer
-  servicio 5_Glosa_12_Equipamiento FeatureServer
-  servicio 7_Glosa_12_Movilidad FeatureServer
-  servicio 7Puntos_critico_2025_06_16_alluvia_07_ FeatureServer
-  servicio 9_Glosa_12_Servicios FeatureServer
-  servicio A241 FeatureServer
-  servicio Acceso_Norte_DG_T3_T4_MOP_3_0 FeatureServer
-  servicio Acceso_Norte_DG_T3_T4_MOP_UTM FeatureServer
-  servicio Acera FeatureServer
-  servicio acera_2 FeatureServer
-  servicio acera_3 FeatureServer
-  servicio acera_vehicular1 FeatureServer
-  servicio ACT_VISOR2_WFL1 FeatureServer
-  servicio ACTIVIDAD_C3_1_MINVU_AMENAZAS_P4 FeatureServer
-  servicio Actualizacion_campamentos_Biobio_2022 FeatureServer
-  servicio Actualizacion_Catastro_ALL_Biobio_2020 FeatureServer
-  servicio Actualizacion_Ciclovias_Biobio_Abril_2022_v2 FeatureServer
-  servicio Actualizacion_Ciclovias_enero_2021_1 FeatureServer
-  servicio Adquision_terreno_Minvu_GORE FeatureServer
-  servicio AF_27_01_2026 FeatureServer
-  servicio AF_30_06_23 FeatureServer
-  servicio AFECTACION_PRELIMINAR FeatureServer
-  servicio AFECTACION_PRELIMINAR_V1 FeatureServer
-  servicio Agua_RM FeatureServer
-  servicio AGUAS_LLUVIAS FeatureServer
-  servicio Albergues_01 FeatureServer
-  servicio ALONSO_RIVERA FeatureServer
-  servicio ALTO_MOLLE FeatureServer
-  servicio AluvionAtacama2020 FeatureServer
-  servicio AM FeatureServer
-  servicio Amaenazas_Comunas_AUC FeatureServer
-  servicio Amenaza_Tsunami FeatureServer
-  servicio AMENAZA_VOLCANICA FeatureServer
-  servicio Analisis_comuna FeatureServer
-  servicio AP FeatureServer
-  servicio APP_ANTOFAGASTA_WM FeatureServer
-  servicio apr1 FeatureServer
-  servicio AR_TSUNAMI_ELQUI FeatureServer
-  servicio ARBOL_COMUN FeatureServer
-  servicio ARBOL_GRANDE FeatureServer
-  servicio Area_Afectacion_viviendas FeatureServer
-  servicio Area_de_afectacion_incendio_nuble FeatureServer
-  servicio Area_de_Encuesta FeatureServer
-  servicio area_evacuacion_Tsunami FeatureServer
-  servicio Area_incendiada_FIRMS_210223 FeatureServer
-  servicio area_manifestaciones FeatureServer
-  servicio Area_Urbana_Consolidada_Biobio FeatureServer
-  servicio Areas_ABC FeatureServer
-  servicio Areas_Afectadas_2020 FeatureServer
-  servicio Areas_Afectadas_Sernageomin FeatureServer
-  servicio Areas_de_Restriccion_Zonas_de_Prohibicion FeatureServer
-  servicio Areas_de_Riesgo FeatureServer
-  servicio Areas_Operacional_Aguaspatagonias_Region_de_Aysén FeatureServer
-  servicio Areas_organizaciones_Penco FeatureServer
-  servicio ÁREAS_POBLADAS FeatureServer
-  servicio Áreas_Rurales_PRI_y_PRM FeatureServer
-  servicio Areas_urbanas_Coquimbo FeatureServer
-  servicio Areas_verdes_UTM FeatureServer
-  servicio ARIF_DS49_2024 FeatureServer
-  servicio ARIF_Sta_juana_16_01_24 FeatureServer
-  servicio ARM_ELQUI FeatureServer
-  servicio arriendo_FL FeatureServer
-  servicio Asentamientos_Precarios_2024_rm FeatureServer
-  servicio Asignado_2022 FeatureServer
-  servicio Asprec_2022 FeatureServer
-  servicio Atacama_SistemaFrontal FeatureServer
-  servicio auxiliar FeatureServer
-  servicio AV_para_visor FeatureServer
-  servicio Av_y_EP FeatureServer
-  servicio Avaluo_m2_uf FeatureServer
-  servicio Avaluo_RM FeatureServer
-  servicio Avance_Incendio_Valparaíso_Feb24 FeatureServer
-  servicio Avance_PHE_2025 FeatureServer
-  servicio AVANCES_FIBES_310723 FeatureServer
-  servicio AVR_Sta_Juana FeatureServer
-  servicio aysen FeatureServer
-  servicio BAHIA_DE_BUS FeatureServer
-  servicio Banco_de_Suelos_WFL1 FeatureServer
-  servicio BANCO18_PT FeatureServer
-  servicio Barrios FeatureServer
-  servicio Barrios_1 FeatureServer
-  servicio Barrios_2 FeatureServer
-  servicio Barrios_3 FeatureServer
-  servicio Barrios_MINVU_2012_2020_BIOBIO_separado FeatureServer
-  servicio Barrios_MINVU_2020_Biobio FeatureServer
-  servicio Barrios_MINVU_Biobio_2012_2020 FeatureServer
-  servicio Barrios_MINVU_Biobio_2019 FeatureServer
-  servicio Barrios_Minvu_v2 FeatureServer
-  servicio Barrios_QMB FeatureServer
-  servicio BarriosOHiggins FeatureServer
-  servicio Base_Catastro_2021 FeatureServer
-  servicio Base_Dashboard_Pobv1_WFL1 FeatureServer
-  servicio BASEDATOS FeatureServer
-  servicio BASEDATOS_1 FeatureServer
-  servicio Bases_Predios FeatureServer
-  servicio BD_ACTIVA_WM FeatureServer
-  servicio BD_Comodatos_2024 FeatureServer
-  servicio BD_Comodatos_2024_Pto FeatureServer
-  servicio BD_DGU_WM FeatureServer
-  servicio BD_DGU_WM_MODEL FeatureServer
-  servicio BD_VISORDGU FeatureServer
-  servicio Biobio_gdb_ds49_2021_vista FeatureServer
-  servicio Biotren FeatureServer
-  servicio Bomberos_COQUIMBO FeatureServer
-  servicio BOTADERO FeatureServer
-  servicio BUSCANDO_FUTURO_III FeatureServer
-  servicio BÚSQUEDA_OFERTAS_DE_TERRENOS_GLOSA_11 FeatureServer
-  servicio Búsqueda_Terrenos_Comités_Glosa_12 FeatureServer
-  servicio cabrero_exp_junio_2018_reunionexp FeatureServer
-  servicio Calzada FeatureServer
-  servicio Cam_2026 FeatureServer
-  servicio Camaras FeatureServer
-  servicio CÁMARAS_PENCO FeatureServer
-  servicio Camino_1 FeatureServer
-  servicio Caminos_biobios FeatureServer
-  servicio Caminos_indus_BB FeatureServer
-  servicio camp FeatureServer
-  servicio CAMP_ FeatureServer
-  servicio camp_2022 FeatureServer
-  servicio campamento FeatureServer
-  servicio Campamento_El_Yali FeatureServer
-  servicio Campamento_El_Yali2 FeatureServer
-  servicio campamentos FeatureServer
-  servicio campamentos_2022 FeatureServer
-  servicio campamentos_2025 FeatureServer
-  servicio Campamentos_Actualizados_Hogar FeatureServer
-  servicio Campamentos_afectados_2023 FeatureServer
-  servicio Campamentos_afectados_2023_23 FeatureServer
-  servicio Campamentos_afectados_2023_24 FeatureServer
-  servicio Campamentos_afectados_2023_24_ FeatureServer
-  servicio CAMPAMENTOS_AFECTADOS_INCENDIO FeatureServer
-  servicio Campamentos_Afectados_Temporal_2026 FeatureServer
-  servicio Campamentos_AR_2024 FeatureServer
-  servicio Campamentos_Biobio FeatureServer
-  servicio Campamentos_Catastro_2021 FeatureServer
-  servicio Campamentos_extension_SA FeatureServer
-  servicio Campamentos_extranjeros_av FeatureServer
-  servicio Campamentos_extranjeros_av2 FeatureServer
-  servicio CAMPAMENTOS_INVERSION FeatureServer
-  servicio Campamentos_riesgo FeatureServer
-  servicio Campamentos_UTM FeatureServer
-  servicio CAMPAMENTOS2026 FeatureServer
-  servicio Campamentos2026_estado FeatureServer
-  servicio canales FeatureServer
-  servicio canalsm FeatureServer
-  servicio CANCHA FeatureServer
-  servicio CANTERA_variables_WM FeatureServer
-  servicio Cantidad_StoryMap FeatureServer
-  servicio Capa Loteos Irregulares Ley 16741 FeatureServer
-  servicio Capa_comodatos_serviu5 FeatureServer
-  servicio CAPA_INFORMACIÓN_BASE_Cuerpos_Agua_CAPA_INFORMACIÓN_BASE_Cuerpos_Agua_1 FeatureServer
-  servicio CAPA_INFORMACIÓN_BASE_Red_Hidrica_1 FeatureServer
-  servicio CAPA_INFORMACIÓN_BASE_Sistema_Vial FeatureServer
-  servicio CAPA_INFORMACIÓN_MINVU_Planes_Especiales_de_Intervención_Regional_1 FeatureServer
-  servicio capa_vias_serviu FeatureServer
-  servicio Capacidad_de_Uso FeatureServer
-  servicio capas_dgu FeatureServer
-  servicio Capas_Faltantes_PGIOT_Biobio_2020 FeatureServer
-  servicio CAPAS_INFORMACIÓN_BASE_Unidades_Vecinales FeatureServer
-  servicio CAPAS_INFORMACION_COMPLEMENTARIAS FeatureServer
-  servicio Capas_visor_v2 FeatureServer
-  servicio Carabineros_COQUIMBO FeatureServer
-  servicio CARAMUCHO_OK FeatureServer
-  servicio CATASTRO FeatureServer
-  servicio Catastro_2024 FeatureServer
-  servicio Catastro_6_3_17 FeatureServer
-  servicio Catastro_areas_verdes FeatureServer
-  servicio Catastro_Campamentos22082019 FeatureServer
-  servicio CATASTRO_LasLajas FeatureServer
-  servicio CATASTRO_LasLajas3 FeatureServer
-  servicio CATASTRO_VS FeatureServer
-  servicio CCSS FeatureServer
-  servicio CCSS_ FeatureServer
-  servicio CCU_COMPLETO FeatureServer
-  servicio CDN_1 FeatureServer
-  servicio Censo_Manzanas_puntos FeatureServer
-  servicio Censo_R12 FeatureServer
-  servicio Censo_RM FeatureServer
-  servicio Centro_Salud_UTM FeatureServer
-  servicio Centroides_Censo_2024 FeatureServer
-  servicio Cerros_Isla_ FeatureServer
-  servicio Cesped FeatureServer
-  servicio Choapa_rural FeatureServer
-  servicio CICLOV FeatureServer
-  servicio ciclovia FeatureServer
-  servicio CICLOVIAS_ FeatureServer
-  servicio Ciclovias_Existente_y_Plan_Maestro_Servidor_v2_1 FeatureServer
-  servicio CICLOVIAS_RM_SECTRA_MTT FeatureServer
-  servicio CiclovíasAF FeatureServer
-  servicio Cités_Pavimentos29 FeatureServer
-  servicio Ciudad FeatureServer
-  servicio Ciudad_del_niño FeatureServer
-  servicio Ciudad_del_niño_2 FeatureServer
-  servicio CIUDAD_JUSTA FeatureServer
-  servicio Ciudades_justas FeatureServer
-  servicio Clasificación_loteos_SERVIU FeatureServer
-  servicio CNC_2026_2 FeatureServer
-  servicio CNC_2026_resN377 FeatureServer
-  servicio CNT0217 FeatureServer
-  servicio cobertura_urbana FeatureServer
-  servicio Colectores FeatureServer
-  servicio COLECTORES_PENCO FeatureServer
-  servicio COLEGIOS_COQUIMBO FeatureServer
-  servicio colimos_Predicción_de_Muestras_de_mercado_Terrenos FeatureServer
-  servicio coliumo_de_Muestras_de_mercado_Terrenos FeatureServer
-  servicio COMERCIO FeatureServer
-  servicio Comercio_Escala_Media_y_Mayor FeatureServer
-  servicio comite_08_06 FeatureServer
-  servicio Comite_Chan_Chan FeatureServer
-  servicio Comite_de_la_luz_ FeatureServer
-  servicio Comite_Ruka_Lafken_Mapu_Pro FeatureServer
-  servicio Comite_San_Sebastian FeatureServer
-  servicio Comodatos_SV_en_zona_afectada FeatureServer
-  servicio COMUNA FeatureServer
-  servicio Comuna_calles FeatureServer
-  servicio COMUNAS_2023 FeatureServer
-  servicio Comunas_centroide FeatureServer
-  servicio Comunas_chile FeatureServer
-  servicio Comunas_Region_Valparaiso FeatureServer
-  servicio Comunas_viv_Ind FeatureServer
-  servicio COMUNAS_ZT FeatureServer
-  servicio comunas1 FeatureServer
-  servicio comunas2 FeatureServer
-  servicio ComunasIPT FeatureServer
-  servicio comunasIPT_shp FeatureServer
-  servicio CONCEPCION_RU FeatureServer
-  servicio Concesion_AP_EL FeatureServer
-  servicio CONCESION_SSBB FeatureServer
-  servicio CONECTIVIDAD FeatureServer
-  servicio Conectividad_AV_y_EP FeatureServer
-  servicio Conectividad_centros FeatureServer
-  servicio Conservacion_ALL_2022_Biobio FeatureServer
-  servicio Conservacion_ALL_Penco_2018 FeatureServer
-  servicio CONSERVACION_VIAL FeatureServer
-  servicio CONSOLIDADO FeatureServer
-  servicio Consolidado_asignaciones_15_04_2026 FeatureServer
-  servicio Consolidado_Final FeatureServer
-  servicio Consolidado_Regiones FeatureServer
-  servicio CONSOLIDADO_URBANO FeatureServer
-  servicio CONSOLIDADO_V2 FeatureServer
-  servicio Copropiedades FeatureServer
-  servicio Copropiedades_certificadas_shp FeatureServer
-  servicio Coquimbo_SistemaFrontal FeatureServer
-  servicio Corredores_de_Transporte_Publico_Biobio_4_1 FeatureServer
-  servicio Corredores_TP FeatureServer
-  servicio Cota_vertice FeatureServer
-  servicio CPB1 FeatureServer
-  servicio Cruce_Barrios_y_Pavimentos_Participativos_llamado_29 FeatureServer
-  servicio Cruce_de_Barrios_y_Pavimentos_Participativos_llamado_29_V2 FeatureServer
-  servicio CS FeatureServer
-  servicio CUARTEL_BOMBEROS FeatureServer
-  servicio CUARTEL_POLICIAL FeatureServer
-  servicio Curvas_Nivel_SA FeatureServer
-  servicio DATO1 FeatureServer
-  servicio DATO2 FeatureServer
-  servicio DATO3 FeatureServer
-  servicio DATO4 FeatureServer
-  servicio DATO5 FeatureServer
-  servicio DATO6 FeatureServer
-  servicio DATO7 FeatureServer
-  servicio DATO8 FeatureServer
-  servicio DATO9 FeatureServer
-  servicio Datos_Compamentos FeatureServer
-  servicio Datos_comunales_ FeatureServer
-  servicio Datos_comunales1 FeatureServer
-  servicio DATOS_POR_COMUNAS FeatureServer
-  servicio DATOS_POR_ZC_FINAL FeatureServer
-  servicio datos_Proyectos FeatureServer
-  servicio datos_resultados_inc FeatureServer
-  servicio datos_resultados_incendio FeatureServer
-  servicio Declaracion_de_Agotamiento FeatureServer
-  servicio Decretos_de_Escasez_Hidrica FeatureServer
-  servicio Deficit_Cuantitativo_2002_2017_2024 FeatureServer
-  servicio deficit_habitacional_2017 FeatureServer
-  servicio Deficit_habitacional_R02 FeatureServer
-  servicio Déficit_habitacional_R03 FeatureServer
-  servicio Déficit_habitacional_R05 FeatureServer
-  servicio Déficit_habitacional_R06 FeatureServer
-  servicio Déficit_habitacional_R07 FeatureServer
-  servicio Déficit_habitacional_R08 FeatureServer
-  servicio Déficit_habitacional_R09 FeatureServer
-  servicio Déficit_habitacional_R10 FeatureServer
-  servicio Déficit_habitacional_R11 FeatureServer
-  servicio Déficit_habitacional_R12 FeatureServer
-  servicio Déficit_habitacional_R13 FeatureServer
-  servicio Déficit_habitacional_R14 FeatureServer
-  servicio Déficit_habitacional_R16 FeatureServer
-  servicio Déficit_R01 FeatureServer
-  servicio Déficit_R04 FeatureServer
-  servicio Déficit_R15 FeatureServer
-  servicio Delimitacion_Humedal_UTM FeatureServer
-  servicio Demanda_Habitacional_MINVU_Conecta FeatureServer
-  servicio DEMO_EP FeatureServer
-  servicio Densidad_StoryMap FeatureServer
-  servicio Densificacion_DS1_Base FeatureServer
-  servicio Descargas FeatureServer
-  servicio descubridores2D2B FeatureServer
-  servicio DGU_ZIP FeatureServer
-  servicio Dialogos_MINVU FeatureServer
-  servicio direcciones FeatureServer
-  servicio DISEÑO_OBRAS_DOH FeatureServer
-  servicio Diseño_parajismo_CTP_Colon_Perales_Alessandri FeatureServer
-  servicio Diseños_en_ejecución_Agosto_2019 FeatureServer
-  servicio Diseños_Urbanos_Terminados FeatureServer
-  servicio Disolver_Fusionar_SHOA_prc_riesgo FeatureServer
-  servicio Disolver_PROPUESTA_AREA_GLOSA_12 FeatureServer
-  servicio Downloads FeatureServer
-  servicio DPA FeatureServer
-  servicio DPA_2023 FeatureServer
-  servicio DPA_Biobio FeatureServer
-  servicio DPA_Biobio_1 FeatureServer
-  servicio DPA_CENSO2018 FeatureServer
-  servicio DPA_COMUNAL FeatureServer
-  servicio DPA1 FeatureServer
-  servicio DS10_ FeatureServer
-  servicio DS10_atendidas_al_2020 FeatureServer
-  servicio DS10_FACTOR_Localidad FeatureServer
-  servicio ds10_visor24 FeatureServer
-  servicio DS116 FeatureServer
-  servicio DS19_2022 FeatureServer
-  servicio DS19_2022_2024 FeatureServer
-  servicio DS19_2022_2024_ FeatureServer
-  servicio DS19_2025 FeatureServer
-  servicio ds19_49_2020 FeatureServer
-  servicio DS19_may FeatureServer
-  servicio DS19_PEH_2023_UTM FeatureServer
-  servicio DS19_PHE_2025_POINT FeatureServer
-  servicio DS19_PHE_2025_POINT1 FeatureServer
-  servicio ds19_WM FeatureServer
-  servicio DS19a FeatureServer
-  servicio DS49_2021 FeatureServer
-  servicio ds49_2021_ FeatureServer
-  servicio DS49_2023 FeatureServer
-  servicio DS49_2025 FeatureServer
-  servicio DS49_2025_ FeatureServer
-  servicio DS49_DS19_PHE FeatureServer
-  servicio DS49_DS19_PHE_(2) FeatureServer
-  servicio DS49_general FeatureServer
-  servicio DS49_LosLagos FeatureServer
-  servicio DS49_PEH_2023_UTM FeatureServer
-  servicio DS49_PHE_2025_POINT FeatureServer
-  servicio DTC_cap_3 FeatureServer
-  servicio DUP_vigentes_3_0 FeatureServer
-  servicio DUP_vigentes_sector_buffer2 FeatureServer
-  servicio Duplas_en_terreno_Biobio FeatureServer
-  servicio DUPLAS1 FeatureServer
-  servicio edificacion_1 FeatureServer
-  servicio EDIFICIO1 FeatureServer
-  servicio EDIFICIO2 FeatureServer
-  servicio EDIFICIO3 FeatureServer
-  servicio Edificios_institucionales FeatureServer
-  servicio EE FeatureServer
-  servicio EEPP_ FeatureServer
-  servicio ejemplo_visor FeatureServer
-  servicio EJERCICIO FeatureServer
-  servicio EJVISOR_MW FeatureServer
-  servicio EJVISOR2 FeatureServer
-  servicio EJVISOR2_0418MW FeatureServer
-  servicio EJVISOR2_1118 FeatureServer
-  servicio Elqui_rural FeatureServer
-  servicio emergencia_junio FeatureServer
-  servicio emergencia_junio_24__ FeatureServer
-  servicio emergencias FeatureServer
-  servicio Emergencias_sernageomin FeatureServer
-  servicio Energia_Red_SEC_Valparaiso FeatureServer
-  servicio Energia_San_Antonio FeatureServer
-  servicio entidad_rural__censo_2017 FeatureServer
-  servicio Entidades_Censo_2017 FeatureServer
-  servicio Entidades_RM FeatureServer
-  servicio EPC_MANVU_2019_Copia FeatureServer
-  servicio EQ_para_visor FeatureServer
-  servicio Equipamiento_Región_Mtropolitana_10_01 FeatureServer
-  servicio EQUIPAMIENTOS FeatureServer
-  servicio Equipamientos__vista FeatureServer
-  servicio Equipamientos_prod_vista_ FeatureServer
-  servicio ERU_1 FeatureServer
-  servicio ESCALERAS_V1 FeatureServer
-  servicio ESPACIO_PUBLICO_V1 FeatureServer
-  servicio EspacioPublicos2025 FeatureServer
-  servicio Est_Salud FeatureServer
-  servicio ESTABLECIMIENTO_EDUCACIONAL FeatureServer
-  servicio Establecimientos_educacion_basica_UTM FeatureServer
-  servicio Establecimientos_educacion_inicial_UTM FeatureServer
-  servicio Estaciones_Biotren FeatureServer
-  servicio ESTADIO FeatureServer
-  servicio Estrategico_SECTRA_STU_2022_Plan_Maestro FeatureServer
-  servicio Etiquetas_comuna FeatureServer
-  servicio Ev_Autoconstrucción FeatureServer
-  servicio Evaluacion FeatureServer
-  servicio Evaluación_de_puntos_de_riesgo_en_Interfaz_de_Pta_Arenas FeatureServer
-  servicio Evaluacion_MINVU_8F_14Hr_Biobio FeatureServer
-  servicio Evaluación_Puntos_Riesgo_Interfaz__Pto_Natales__copia FeatureServer
-  servicio Evaluacion1 FeatureServer
-  servicio Eventos_afectacion_2021_2024 FeatureServer
-  servicio Eventos_afectacion_2021_2024_ FeatureServer
-  servicio Eventos_RMS_2024 FeatureServer
-  servicio exparrauterre2019 FeatureServer
-  servicio Expropiación_DOH_general FeatureServer
-  servicio F02_2024_07_02 FeatureServer
-  servicio F02_2024_07_03 FeatureServer
-  servicio f2_0731 FeatureServer
-  servicio F2_11_10_2023 FeatureServer
-  servicio f2_13 FeatureServer
-  servicio F2_170323_estado_vivienda FeatureServer
-  servicio F2_22F_12hr FeatureServer
-  servicio F2_22F_12hr_v2 FeatureServer
-  servicio F2_24_05_2026 FeatureServer
-  servicio F2_270223_11am FeatureServer
-  servicio F2_ABRIL_2023 FeatureServer
-  servicio F2_Actualizado FeatureServer
-  servicio F2_Estado_Vivienda_Emergencia_15M FeatureServer
-  servicio F2_HABILES_04_2023 FeatureServer
-  servicio F2_Habiles_28F FeatureServer
-  servicio F2_HABILES1 FeatureServer
-  servicio F2_IQUIQUE FeatureServer
-  servicio F2_pp_01_20260317 FeatureServer
-  servicio F2_pp_01_20260320 FeatureServer
-  servicio F2_res_13.04.2026 FeatureServer
-  servicio Factibilidad_Habitacional_IPT FeatureServer
-  servicio Faja_Expropiación FeatureServer
-  servicio falla_de_ramon FeatureServer
-  servicio fallas FeatureServer
-  servicio FERIA_LIBRE FeatureServer
-  servicio Ferreteria FeatureServer
-  servicio ferreterias2022 FeatureServer
-  servicio FIBE_0409 FeatureServer
-  servicio FIBE_0601 FeatureServer
-  servicio FIBE_08_09_12 FeatureServer
-  servicio FIBE_08_09_14 FeatureServer
-  servicio FIBE_0803_ FeatureServer
-  servicio FIBE_0806 FeatureServer
-  servicio FIBE_10_03 FeatureServer
-  servicio FIBE_2024_06_19_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_21_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_24_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_25_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_26_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_27_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_06_28_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_07_01_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_07_02_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_07_02_Destruida FeatureServer
-  servicio FIBE_2024_07_03_Afectada_Destruida FeatureServer
-  servicio FIBE_2024_07_03_Destruida FeatureServer
-  servicio fibe_20240618 FeatureServer
-  servicio FIBE_30_06_23 FeatureServer
-  servicio FIBE_F02_2024_07_03 FeatureServer
-  servicio FIBE_F02_2024_07_05 FeatureServer
-  servicio FIBE_F02_2024_07_05_ FeatureServer
-  servicio FIBE_F02_2024_07_17_ FeatureServer
-  servicio FIBE_F02_2024_07_19_ FeatureServer
-  servicio FIBE_F02_2024_07_23 FeatureServer
-  servicio FIBE_f2_08_01 FeatureServer
-  servicio FIBE_f2_08_01t FeatureServer
-  servicio FIBE_f2_08_01tELNOM FeatureServer
-  servicio FIBE_F2_08_17 FeatureServer
-  servicio FIBE_F2_08_28 FeatureServer
-  servicio FIBE_F2_08_28_resumen FeatureServer
-  servicio fibe_F2_0802 FeatureServer
-  servicio fibe_F2_0802T FeatureServer
-  servicio fibe_F2_0802TR FeatureServer
-  servicio fibe_F2_0807 FeatureServer
-  servicio FIBE_F2_0810 FeatureServer
-  servicio FIBE_F2_09_29 FeatureServer
-  servicio FIBE_F2_19_7 FeatureServer
-  servicio fibe_F2_20_7 FeatureServer
-  servicio FIBE_f2_25_7 FeatureServer
-  servicio FIBE_f2_26_7 FeatureServer
-  servicio fibe_F2_7_18_ FeatureServer
-  servicio Fibe_f2_731 FeatureServer
-  servicio FIBE_GEO_08_09_ FeatureServer
-  servicio FIBE_GEO_08_13_ FeatureServer
-  servicio FIBE_GEO_08_16_ FeatureServer
-  servicio FIBE_GEO_08_19_ FeatureServer
-  servicio FIBE_GEO_08_20_ FeatureServer
-  servicio FIBE_GEO_08_21_ FeatureServer
-  servicio FIBE_GEO_08_27_ FeatureServer
-  servicio FIBE_GEO_08_28_ FeatureServer
-  servicio FIBE_GEO_08_29_ FeatureServer
-  servicio FIBE_GEO_08_29_2 FeatureServer
-  servicio FIBE_GEO_08_30 FeatureServer
-  servicio FIBE_GEO_09_04 FeatureServer
-  servicio FIBE_GEO_09_05 FeatureServer
-  servicio FIBE_GEO_09_27 FeatureServer
-  servicio FIBE_GEO_10_07 FeatureServer
-  servicio FIBE_GEO_10_22 FeatureServer
-  servicio FIBE0630 FeatureServer
-  servicio FIBE0703 FeatureServer
-  servicio FIBE0703PM FeatureServer
-  servicio FIBE0704 FeatureServer
-  servicio FIBE0704_ FeatureServer
-  servicio FIBE0705_ FeatureServer
-  servicio FIBE0706_ FeatureServer
-  servicio FIBE0706_f2 FeatureServer
-  servicio FIBE0707 FeatureServer
-  servicio FIBE0710 FeatureServer
-  servicio FIBE0712 FeatureServer
-  servicio FIBE0712_f2 FeatureServer
-  servicio FIBE0713_f2 FeatureServer
-  servicio FIBEF20808AM FeatureServer
-  servicio FIBES_AL_07_07_23 FeatureServer
-  servicio Ficha_FIBE_9F_16hr_Incendios_biobio FeatureServer
-  servicio Ficha_FIBE_Melipilla FeatureServer
-  servicio Ficha_MIVNU_10F_16Hr FeatureServer
-  servicio Ficha20707 FeatureServer
-  servicio Ficha20710 FeatureServer
-  servicio Ficha2177 FeatureServer
-  servicio Fichas_Fibe_04feb FeatureServer
-  servicio Fichas_Fibe_05feb FeatureServer
-  servicio Fichas_Fibe_06feb FeatureServer
-  servicio Fichas_Fibe_11feb FeatureServer
-  servicio Fichas_FIBE_8F_11Hr_Biobio FeatureServer
-  servicio Fichas2_survey_23feb FeatureServer
-  servicio FL_coeficientes_nacional FeatureServer
-  servicio Flujo_superficial FeatureServer
-  servicio FS_mapas_multicriterio FeatureServer
-  servicio Fusionar_2toctoc_Captura_de_Comparables_Valores_de_Suelo FeatureServer
-  servicio gbd_fibe_25_7 FeatureServer
-  servicio GEOCOD_BARRIOS_WM FeatureServer
-  servicio Georeferencial_estaciones_decimal_vprregido_air FeatureServer
-  servicio Georref_pronunciamientos_2024_2025 FeatureServer
-  servicio GLOSA_12_CAPTURA_COMITES_1 FeatureServer
-  servicio GLOSA_12_DPH FeatureServer
-  servicio GLOSAS_12_OK_FINAL_SEGIN_RES FeatureServer
-  servicio GORE FeatureServer
-  servicio GRD_RMS FeatureServer
-  servicio GRDR_capas_visor1 FeatureServer
-  servicio HABILES_INCENDIOS_BIOBIO FeatureServer
-  servicio Habilitacion FeatureServer
-  servicio Hacinamiento_2017 FeatureServer
-  servicio HIDROGRAFIA FeatureServer
-  servicio Hidrografia_v2 FeatureServer
-  servicio HOSPITAL FeatureServer
-  servicio Huella FeatureServer
-  servicio Humedales_Biobio FeatureServer
-  servicio I241 FeatureServer
-  servicio IForestal_Feb24 FeatureServer
-  servicio IGLESIA FeatureServer
-  servicio inc170223 FeatureServer
-  servicio Incendio_Melipilla_Peaje_Puangue FeatureServer
-  servicio Incendio_Melipilla_popeta FeatureServer
-  servicio Incendio_Peñaflor FeatureServer
-  servicio incendio_pirque_02102023 FeatureServer
-  servicio Incendios_2012_2023 FeatureServer
-  servicio Incendios_Forestal_Onemi FeatureServer
-  servicio incendios_Forestales_2023_02_15 FeatureServer
-  servicio Incendios2026 FeatureServer
-  servicio IncendioSP FeatureServer
-  servicio Indicador_de_Consumo_de_Suelo1 FeatureServer
-  servicio Indicador_Efectividad_Vial FeatureServer
-  servicio Indicador_Movilidad_Webmap FeatureServer
-  servicio Influencia_Manifestaciones FeatureServer
-  servicio INFO FeatureServer
-  servicio Información_Base_2021 FeatureServer
-  servicio Información_Complementaria_2021 FeatureServer
-  servicio Información_Complementaria2021 FeatureServer
-  servicio Información_General_Maule FeatureServer
-  servicio Información_Minvu FeatureServer
-  servicio Información_MINVU_ FeatureServer
-  servicio Información_Minvu_2021 FeatureServer
-  servicio Informacionbase FeatureServer
-  servicio informacioncomplementaria FeatureServer
-  servicio informacionminvu FeatureServer
-  servicio infracritica FeatureServer
-  servicio INFRAESTRUCTURA_V2 FeatureServer
-  servicio InmueblesPatrimonialesMinvu FeatureServer
-  servicio Interpolacion_muestras_Suelo FeatureServer
-  servicio Intersección_No_Cumple FeatureServer
-  servicio inundación_contingente FeatureServer
-  servicio Inversiones_julio_2019_AGOL_10_0111 FeatureServer
-  servicio Inversiones_octubre_2018 FeatureServer
-  servicio Inversiones_Octubre_2020_AGOL_1 FeatureServer
-  servicio Inversiones_PP_2025_ FeatureServer
-  servicio Inversiones_PP_2025_agosto FeatureServer
-  servicio IPT_Magallanes_descarga2021 FeatureServer
-  servicio IPT_RIESGO FeatureServer
-  servicio ISM_CSP_WM FeatureServer
-  servicio isotermas FeatureServer
-  servicio ITI´S_2021 FeatureServer
-  servicio JARDIN FeatureServer
-  servicio Jardines_INFANTILES FeatureServer
-  servicio JUEGOS FeatureServer
-  servicio JUEVES1 FeatureServer
-  servicio LA_HIGUERA_T40 FeatureServer
-  servicio Las_Lajas_Julio FeatureServer
-  servicio LAS_Lajas2 FeatureServer
-  servicio LAYER_DS49_2025a FeatureServer
-  servicio LIM_COMUNALES FeatureServer
-  servicio Limari_rural FeatureServer
-  servicio LIMITE_COMUNAL FeatureServer
-  servicio Limite_comunal_UTM FeatureServer
-  servicio Limite_Urbano_Censal24 FeatureServer
-  servicio Límite_Urbano_RM FeatureServer
-  servicio Límite_urbano_San_Antonio_UTM FeatureServer
-  servicio Limites_COQUIMBO FeatureServer
-  servicio limites_predio FeatureServer
-  servicio LIMPIEZA_ELEMENTOS_DE_AGUAS_LLUVIAS FeatureServer
-  servicio Linea_segura FeatureServer
-  servicio LINEAS_PENCO FeatureServer
-  servicio LINEAS_PMMU FeatureServer
-  servicio LISTADO_para_SERVIU FeatureServer
-  servicio Llamado_especial_2024 FeatureServer
-  servicio Llamado_integral_La_Pintana_Lo_Hermida FeatureServer
-  servicio Llamado_poiligos_cap1_WFL1 FeatureServer
-  servicio LLamado_poligono_WFL1 FeatureServer
-  servicio lluvias FeatureServer
-  servicio Localidades_tarapaca FeatureServer
-  servicio Localización_de_Serviu_y_Seremi_Regional FeatureServer
-  servicio LOS_LAGOS_BIR FeatureServer
-  servicio lotes FeatureServer
-  servicio LOTES_A_EXPROPIAR FeatureServer
-  servicio Lotes_Expropiar_2018_CTP_Colon_Perales FeatureServer
-  servicio lotescoliumo21019 FeatureServer
-  servicio lotesuncolonvalm2 FeatureServer
-  servicio LOTESUNIDOSCABREROJUNIO2018 FeatureServer
-  servicio lotevinculadoscolon FeatureServer
-  servicio LU_IPT_CHILE FeatureServer
-  servicio LUC_AUC_BIOBIO FeatureServer
-  servicio LUC_censo24_objetods27 FeatureServer
-  servicio LUC_EE_25 FeatureServer
-  servicio LUMINARIA FeatureServer
-  servicio luopti FeatureServer
-  servicio MACROCAMPAMENTO_ARENALES FeatureServer
-  servicio maestro_llamados FeatureServer
-  servicio main_F2_actualizado_17_07_2026 FeatureServer
-  servicio maipu FeatureServer
-  servicio Manzanas_riesgos FeatureServer
-  servicio Map_ALTO_MOLLE FeatureServer
-  servicio Marcadores_Lo_Barnechea FeatureServer
-  servicio mardonal FeatureServer
-  servicio MECANICA_SUELO FeatureServer
-  servicio Mejoramiento_de_Vivienda_Barrios_entorno_DS27 FeatureServer
-  servicio Melipilla_despliegue_zVisor FeatureServer
-  servicio Mercado_Central_Concepcion FeatureServer
-  servicio Meta_7_2025_171125 FeatureServer
-  servicio Meta_7_2025_171125_v2 FeatureServer
-  servicio MH FeatureServer
-  servicio Microradicaciones FeatureServer
-  servicio MINISTERIO FeatureServer
-  servicio MINVU_en_área_de_susceptibilidad FeatureServer
-  servicio MONUMENTO FeatureServer
-  servicio MP FeatureServer
-  servicio Muestra_mercado_terrenos_2022 FeatureServer
-  servicio Muestra_mercado_terrenos_2022_vista FeatureServer
-  servicio Muestras_de_mercado_Terrenos_1 FeatureServer
-  servicio Muestras_de_mercado_Terrenos_2021 FeatureServer
-  servicio Muni_THNO FeatureServer
-  servicio MUROS_ FeatureServer
-  servicio Muros_de_contención_v1 FeatureServer
-  servicio Muros_de_contención_v2 FeatureServer
-  servicio muros_recontruccion_Biobio FeatureServer
-  servicio N_personas_por_superficiev2 FeatureServer
-  servicio Nombre_Mu FeatureServer
-  servicio NOMBRETRAMOS FeatureServer
-  servicio norma FeatureServer
-  servicio Normativa_PGIOT FeatureServer
-  servicio Nucleos_Allegados_Hacinados_sin_Independencia_Económica FeatureServer
-  servicio Nuevo_tramo_ruta_66_UTM FeatureServer
-  servicio OBRAS_ARRASTRE_wm FeatureServer
-  servicio Obras_Mitigación_2021 FeatureServer
-  servicio OBRAS_NUEVAS_wm FeatureServer
-  servicio OTRAS_AMENAZAS_RMS FeatureServer
-  servicio Otros_canales FeatureServer
-  servicio P_BCNorte_UTM FeatureServer
-  servicio P_CAMP FeatureServer
-  servicio P_CAV FeatureServer
-  servicio P_CCSS FeatureServer
-  servicio P_EEPP FeatureServer
-  servicio P_PQMB FeatureServer
-  servicio Pagados_DS49 FeatureServer
-  servicio PALMERA FeatureServer
-  servicio PARADERO FeatureServer
-  servicio Parcela_de_agrado FeatureServer
-  servicio Parcela_de_agrado_ FeatureServer
-  servicio PARQ_ FeatureServer
-  servicio Parques_MINVU_Biobio FeatureServer
-  servicio Parques_REGION FeatureServer
-  servicio Parques_Urbanos_2020 FeatureServer
-  servicio Parques_Urbanos_Biobio_v2 FeatureServer
-  servicio Parques_Urbanos_Mod2H_v3_1 FeatureServer
-  servicio Parvulario FeatureServer
-  servicio Pauta_de_Verficación_Vivienda_Araucania_consulta_3 FeatureServer
-  servicio pavimento FeatureServer
-  servicio pavimento2 FeatureServer
-  servicio pavimentos_participativo FeatureServer
-  servicio Pavimentos_Participativos_2020_Biobio FeatureServer
-  servicio Pavipart_27 FeatureServer
-  servicio PAVIPART_31_UTM FeatureServer
-  servicio PAVIPART_32_UTM FeatureServer
-  servicio PAVIPART_Llamado_1_a_33_region_de_Valparaiso FeatureServer
-  servicio PAVIPART23 FeatureServer
-  servicio Pavipart26 FeatureServer
-  servicio PCRIT FeatureServer
-  servicio PDA FeatureServer
-  servicio PDA_ANDACOLLO FeatureServer
-  servicio pegir_2022 FeatureServer
-  servicio PELIGROSIDAD_LOCALIDADES_TSU FeatureServer
-  servicio Peñalolen_QM8501 FeatureServer
-  servicio Peñalolen_QM8501_buf FeatureServer
-  servicio Pendiente_vector_merge FeatureServer
-  servicio Pendiente_vector_merge_3_0 FeatureServer
-  servicio PERDIDA_TOTAL FeatureServer
-  servicio PGIOT FeatureServer
-  servicio PGIOT_2020_correccion FeatureServer
-  servicio PGIOT_2020_infocomp2 FeatureServer
-  servicio PGIOT_2021_c FeatureServer
-  servicio PGIOT_Informacion_Complementaria FeatureServer
-  servicio PGIOT_NUBLE FeatureServer
-  servicio PGIOT_ÑUBLE_2022 FeatureServer
-  servicio Piloto_analisis FeatureServer
-  servicio PISTAS_CAMPAMENTOS_2024 FeatureServer
-  servicio PLAN_INVIERNO FeatureServer
-  servicio Plan_invierno_Seremi_RM FeatureServer
-  servicio Plan_Invierno2026 FeatureServer
-  servicio planificador FeatureServer
-  servicio PLANO_CONSERVADOR_TIRUA FeatureServer
-  servicio PLANO_CONSERVADOR_TIRUA_2318_M FeatureServer
-  servicio PLAZA FeatureServer
-  servicio Población FeatureServer
-  servicio Población_Urbana FeatureServer
-  servicio POBLACIONES FeatureServer
-  servicio Poblaciones_urbanas FeatureServer
-  servicio POBLADOSRURALES FeatureServer
-  servicio Pobreza FeatureServer
-  servicio Policentros FeatureServer
-  servicio POLIGONOS FeatureServer
-  servicio poligonos_lotagreen FeatureServer
-  servicio Poligonos_Penco FeatureServer
-  servicio POLILINEA FeatureServer
-  servicio POLILINEAS FeatureServer
-  servicio Ponderado_vf FeatureServer
-  servicio porcentaje_calles_mujer FeatureServer
-  servicio post_venta_25_08_01 FeatureServer
-  servicio POSTA FeatureServer
-  servicio POSTE FeatureServer
-  servicio postventa FeatureServer
-  servicio postventa_2025_total FeatureServer
-  servicio Postventa_2026_0717_ FeatureServer
-  servicio postventa2 FeatureServer
-  servicio PPP_1_al_8 FeatureServer
-  servicio PPP_comuna FeatureServer
-  servicio PPP_region FeatureServer
-  servicio PPPF_2014_2015_2016_GC FeatureServer
-  servicio PQMB FeatureServer
-  servicio PQMB_ FeatureServer
-  servicio PQMB_2006_2021 FeatureServer
-  servicio PQMB_2021 FeatureServer
-  servicio PQMB_Biobio FeatureServer
-  servicio PR1 FeatureServer
-  servicio PR10 FeatureServer
-  servicio PR11 FeatureServer
-  servicio PR12 FeatureServer
-  servicio PR2 FeatureServer
-  servicio PR3 FeatureServer
-  servicio PR4 FeatureServer
-  servicio PR5 FeatureServer
-  servicio PR6 FeatureServer
-  servicio PR7 FeatureServer
-  servicio PR8 FeatureServer
-  servicio PR9 FeatureServer
-  servicio PRC_2022 FeatureServer
-  servicio PRC_Ancud FeatureServer
-  servicio PRC_Calbuco FeatureServer
-  servicio PRC_Calbuco_Caicaen FeatureServer
-  servicio PRC_Calbuco_Pargua FeatureServer
-  servicio PRC_Calbuco_San_Rafael FeatureServer
-  servicio PRC_Castro FeatureServer
-  servicio PRC_Chonchi FeatureServer
-  servicio prc_ec_cerrillos_2025 FeatureServer
-  servicio PRC_Estacion_Central_Cerro_Navia FeatureServer
-  servicio PRC_Fresia FeatureServer
-  servicio PRC_Frutillar FeatureServer
-  servicio PRC_Llanquihue FeatureServer
-  servicio PRC_NUBLE FeatureServer
-  servicio PRC_Ñuñoa FeatureServer
-  servicio PRC_Osorno FeatureServer
-  servicio PRC_Palena FeatureServer
-  servicio PRC_Puerto_Montt FeatureServer
-  servicio PRC_Puerto_Octay FeatureServer
-  servicio PRC_Puerto_Varas FeatureServer
-  servicio PRC_Purranque FeatureServer
-  servicio PRC_Puyehue FeatureServer
-  servicio PRC_Puyehue_Bahia_El_Encanto FeatureServer
-  servicio PRC_Queilen FeatureServer
-  servicio PRC_Quellon FeatureServer
-  servicio PRC_Quinchao FeatureServer
-  servicio PRC_REGION_COQUIMBO FeatureServer
-  servicio prc_riesgo_nacional_visor_P FeatureServer
-  servicio PRC_Rio_Negro FeatureServer
-  servicio PRC_San_Antonio FeatureServer
-  servicio PRC_San_Pablo FeatureServer
-  servicio PRCñuñoa FeatureServer
-  servicio prcs__2025 FeatureServer
-  servicio Predicción_3_reclama FeatureServer
-  servicio Predicción_351_14 FeatureServer
-  servicio predicción_concepcion_2022 FeatureServer
-  servicio Predicción_de_Muestra_arauco_terrenos_2022 FeatureServer
-  servicio Predicción_de_Muestras_mercado_central_concepcion FeatureServer
-  servicio Predicción_de_Valores_de_Suelo___Valores_de_Suelo FeatureServer
-  servicio Predicción_Región_Muestra_mercado_terrenos_2022_ FeatureServer
-  servicio Predicción_res_2314 FeatureServer
-  servicio Predicción_Valor_de_Suelo_Arauco_2022_ofertas_web FeatureServer
-  servicio Predicción_Valor_Suelo_Arauco_2022 FeatureServer
-  servicio Predicción_valores_collao_2 FeatureServer
-  servicio Predicción_Valores_Ctp_collao_2020 FeatureServer
-  servicio Predicción_vegas_de_columo FeatureServer
-  servicio Predios_0402 FeatureServer
-  servicio Predios_AltoMolle FeatureServer
-  servicio prediossm FeatureServer
-  servicio Prefactibilidad_SECTRA_2025_Area_Estudio_Preliminar FeatureServer
-  servicio Prefactibilidad_SECTRA_2025_Ideas_Preliminares_3_0 FeatureServer
-  servicio PREMVAL2 FeatureServer
-  servicio Presentacion_Socavones_Seremi FeatureServer
-  servicio PRI FeatureServer
-  servicio PRIs_capas_vigentes FeatureServer
-  servicio PRIs_capas_vigentes_y_novigentes FeatureServer
-  servicio prms_agol FeatureServer
-  servicio PRMS_AGOL_2024 FeatureServer
-  servicio Programa_Espacio_Publico_Minuta_UTM FeatureServer
-  servicio Programa_Parques_Urbanos_UTM FeatureServer
-  servicio PROGRAMA_PAVIMENTOS_PARTICIPATIVOS FeatureServer
-  servicio Propiedades_Latorre_Los_Angeles FeatureServer
-  servicio Propuesta_Poligono_Barrios_Biobio FeatureServer
-  servicio PROVINCIAS FeatureServer
-  servicio Provincias_Region_Valparaiso FeatureServer
-  servicio Proyect_Rec FeatureServer
-  servicio Proyecto FeatureServer
-  servicio proyecto_lotagreen FeatureServer
-  servicio Proyectos FeatureServer
-  servicio Proyectos_2020_2024 FeatureServer
-  servicio Proyectos_2020_2024_v2 FeatureServer
-  servicio Proyectos_2020_2024_v4 FeatureServer
-  servicio PROYECTOS_CRIT_SRM_WM FeatureServer
-  servicio Proyectos_de_Aguas_Lluvias FeatureServer
-  servicio PROYECTOS_DE_MEJORAMIENTO_V1 FeatureServer
-  servicio Proyectos_Diseños_MINVU_ver2019_MOD FeatureServer
-  servicio Proyectos_DS19 FeatureServer
-  servicio proyectos_DS19_2017 FeatureServer
-  servicio Proyectos_DS19_3 FeatureServer
-  servicio Proyectos_DS49 FeatureServer
-  servicio Proyectos_DS49_2020 FeatureServer
-  servicio Proyectos_DS49_DS174 FeatureServer
-  servicio Proyectos_DS49_julio21 FeatureServer
-  servicio Proyectos_Ejecución_DS49_DS19_2021 FeatureServer
-  servicio Proyectos_Ejecución_Infraestructura_Sanitaria_2021 FeatureServer
-  servicio Proyectos_Ejecución_PPP_Llamado30_2021 FeatureServer
-  servicio Proyectos_Ejecución_PUI_2021 FeatureServer
-  servicio Proyectos_Ejecución_Vialidad_Intermedia_2021 FeatureServer
-  servicio Proyectos_Ejecución_y_Diseños_MINVU_2019 FeatureServer
-  servicio Proyectos_Ejecutados FeatureServer
-  servicio Proyectos_Ejecutados_MINVU_10_1_v2 FeatureServer
-  servicio Proyectos_Ejecutados_MINVU_2019 FeatureServer
-  servicio Proyectos_en_Desarrollo FeatureServer
-  servicio Proyectos_en_desarrollo_point FeatureServer
-  servicio PROYECTOS_GARANTIA FeatureServer
-  servicio Proyectos_OU FeatureServer
-  servicio PROYECTOS_POLIGONOS_v2 FeatureServer
-  servicio Proyectos_Reconstrucción_2021 FeatureServer
-  servicio Proyectos_Terminados FeatureServer
-  servicio Proyectos_Urbanos_Diseño_Terminados_Marzo2021_1 FeatureServer
-  servicio Proyectos_Urbanos_Diseños_En_Desarrollo_Marzo2021 FeatureServer
-  servicio Proyectos_Urbanos_Ejecucion_Biobio_Dic2022 FeatureServer
-  servicio Proyectos_Urbanos_Ejecucion_En_Desarrollo_Marzo2021_1 FeatureServer
-  servicio Proyectos_Urbanos_Ejecucion_En_Desarrollo_S1_2022_V2 FeatureServer
-  servicio Proyectos_Urbanos_Ejecucion_Terminados_S1_2022_v3 FeatureServer
-  servicio Proyectos_Urbanos_Ejeuccion_Terminados_Marzo2021_1 FeatureServer
-  servicio Proyectos_Urbanos_MINVU_Diseño_Primer_Semestre_2020 FeatureServer
-  servicio Proyectos_Urbanos_MINVU_Ejecucion_Primer_Semestre_2020_v2 FeatureServer
-  servicio Proyectos_Urbanos_MINVU_En_Ejecución_y_Terminados_v1 FeatureServer
-  servicio Proyectos_Urbanos_Terminados_BIOBIO_DIC2022 FeatureServer
-  servicio PROYECTOS_VIALES_V1 FeatureServer
-  servicio ProyectosDS19 FeatureServer
-  servicio Proyeto_Garantía_2021 FeatureServer
-  servicio PRU_21_de_mayo_UTM FeatureServer
-  servicio prueba_0_linea FeatureServer
-  servicio prueba_00 FeatureServer
-  servicio Prueba_00_poligono FeatureServer
-  servicio Prueba_de_download FeatureServer
-  servicio Prueba_de_MIDESO FeatureServer
-  servicio Prueba_Mapa FeatureServer
-  servicio PTAS_HuertosFamiliaers FeatureServer
-  servicio Pts_Conflicto_ALL_CHG_ENE22 FeatureServer
-  servicio PU_para_visor FeatureServer
-  servicio Puentes_Inds FeatureServer
-  servicio Puentes_MOP FeatureServer
-  servicio Puentes_Toponimios FeatureServer
-  servicio Puerto_Exterior_UTM FeatureServer
-  servicio PUH_2019 FeatureServer
-  servicio PUH_2026_para_visor FeatureServer
-  servicio PUH_Bellavista FeatureServer
-  servicio PUH_Bellavista_3_0 FeatureServer
-  servicio PUH_Bellavista_UTM_3_0 FeatureServer
-  servicio Puntos_critico FeatureServer
-  servicio Puntos_critico_2025_06_12_alluvia FeatureServer
-  servicio Puntos_critico_2025_06_12_alluvia_c FeatureServer
-  servicio Puntos_critico_2025_06_12_alluvia_d FeatureServer
-  servicio Puntos_critico_2025_06_12_alluvia_de FeatureServer
-  servicio Puntos_critico_2025_06_16_alluvia_02_ FeatureServer
-  servicio Puntos_critico_2025_06_16_alluvia_08_ FeatureServer
-  servicio Puntos_critico_2025_06_16_alluvia_09 FeatureServer
-  servicio Puntos_critico_2025_06_16_alluvia_10 FeatureServer
-  servicio Puntos_critico_2025_07_31_alluvia_10 FeatureServer
-  servicio Puntos_critico_2025_08_01_alluvia FeatureServer
-  servicio Puntos_critico_2025_08_21_alluvia FeatureServer
-  servicio Puntos_critico_2025_08_22_alluvia FeatureServer
-  servicio Puntos_critico_2025_lluvia FeatureServer
-  servicio Puntos_critico_613_08 FeatureServer
-  servicio Puntos_critico_614_08 FeatureServer
-  servicio Puntos_criticos_ FeatureServer
-  servicio Puntos_Criticos_2 FeatureServer
-  servicio Puntos_Criticos_Aguas_Lluvias_2022 FeatureServer
-  servicio Puntos_Criticos_Julio_2021 FeatureServer
-  servicio Puntos_Críticos_P_CONCEPCION FeatureServer
-  servicio Puntos_criticos_serviu FeatureServer
-  servicio Puntos_criticos1 FeatureServer
-  servicio Puntos_Criticos2 FeatureServer
-  servicio Puntos_ejecutados FeatureServer
-  servicio Puntos_encuentro FeatureServer
-  servicio puntos_georref1 FeatureServer
-  servicio PUNTOS_PENCO FeatureServer
-  servicio PUNTOS_PENCO_V1 FeatureServer
-  servicio PUNTOS_PMMU FeatureServer
-  servicio PUNTOS1 FeatureServer
-  servicio QMB_San_Antonio_vigentes_UTM FeatureServer
-  servicio R10 FeatureServer
-  servicio R10_COMUNA_C17 FeatureServer
-  servicio R10_LIM_DPA_CENSAL_C17 FeatureServer
-  servicio R10_LIMITE_URBANO_CENSAL_C17 FeatureServer
-  servicio R10_MANZANA_ALDEA_C17 FeatureServer
-  servicio R10_MANZANA_IND_C17 FeatureServer
-  servicio R10_MANZANA_SIN_INF_C17 FeatureServer
-  servicio R10_ZONA_C17 FeatureServer
-  servicio R11 FeatureServer
-  servicio R12 FeatureServer
-  servicio R13 FeatureServer
-  servicio R14 FeatureServer
-  servicio R2 FeatureServer
-  servicio R4 FeatureServer
-  servicio R5 FeatureServer
-  servicio R6 FeatureServer
-  servicio R7 FeatureServer
-  servicio Ranking_de_oportunidades FeatureServer
-  servicio REACT_2021_ver2 FeatureServer
-  servicio REACT_2021_WM FeatureServer
-  servicio RECICLAJE FeatureServer
-  servicio Recinto_portuario_SA_UTM FeatureServer
-  servicio Recoleta_Veliz FeatureServer
-  servicio Recopilacion_Ciclovias_Biobio FeatureServer
-  servicio RecuentoIPT FeatureServer
-  servicio RECUPERACION FeatureServer
-  servicio red FeatureServer
-  servicio Red_hidrica_coquimbo FeatureServer
-  servicio RED_HIDROGRÁFICA FeatureServer
-  servicio RED_SEC_ALL_BIOBIO FeatureServer
-  servicio Red_transporte FeatureServer
-  servicio Red_Vial_Coquimbo FeatureServer
-  servicio Red_Vial_Los_Lagos FeatureServer
-  servicio Red_vial_rural FeatureServer
-  servicio REDHIDRICA FeatureServer
-  servicio REFUGIO_PARADA1 FeatureServer
-  servicio Regeneracion_Urbana_2020 FeatureServer
-  servicio REGION_totales FeatureServer
-  servicio REGION_totales_2 FeatureServer
-  servicio REGIONES FeatureServer
-  servicio REGIONES_2023 FeatureServer
-  servicio Regiones_2023_Cesped_ FeatureServer
-  servicio REGIONES_CCU FeatureServer
-  servicio Regiones_IV_VI_VII FeatureServer
-  servicio Registro_Historico FeatureServer
-  servicio Registros_Tecnicos_BB_wm FeatureServer
-  servicio Remoción_en_masa FeatureServer
-  servicio Reporte_FIBE_faltantes_11f_8hr FeatureServer
-  servicio Reporte_FIBE_Faltantes_12F_8hrs FeatureServer
-  servicio Reporte_FIBE_faltantes_13F_18hr FeatureServer
-  servicio Reporte_FIBES_Faltantes_15F_18hr FeatureServer
-  servicio Reporte_Ficha_MINVU_9F_7Hrs FeatureServer
-  servicio Reporte_Incendios_Biobio_2023 FeatureServer
-  servicio Reporte_MINVU_12F_8Hr FeatureServer
-  servicio Reporte_MINVU_16F_10hr FeatureServer
-  servicio Respuesta_Sismica_vector_3_0 FeatureServer
-  servicio Resumen FeatureServer
-  servicio Ribera_Norte_mapa_base FeatureServer
-  servicio Riesgo_Incendios FeatureServer
-  servicio Riesgo_Incendios_AMV FeatureServer
-  servicio riesgo_inundacion_IPTs_completo FeatureServer
-  servicio Riesgo_Inundacion_Tsunami FeatureServer
-  servicio Riesgo_Remocion_ FeatureServer
-  servicio Riesgo_sernageomin_RMS FeatureServer
-  servicio Riesgo_Volcanico_ONEMI FeatureServer
-  servicio RIESGOS_2026 FeatureServer
-  servicio Riesgos_amenazas_naturales FeatureServer
-  servicio Riesgos_IPT FeatureServer
-  servicio Riesgos_Maule FeatureServer
-  servicio RM_eva_vivi23 FeatureServer
-  servicio RSH_Feb___2025 FeatureServer
-  servicio rsh_t40 FeatureServer
-  servicio ruta78_Mop FeatureServer
-  servicio Rutas_organizaciones_Penco FeatureServer
-  servicio Rutas_peatonales_San_Antonio_UTM FeatureServer
-  servicio RV__Zonas_Interés_Publico_y_Polígonos_de_Regeneración_Urbana FeatureServer
-  servicio S123_ALTOMOLLE_SHP FeatureServer
-  servicio S123_AM FeatureServer
-  servicio Salud_COQUIMBO FeatureServer
-  servicio SAN_ANTONIO FeatureServer
-  servicio SAN_PABLO_Y_NUEVO_PORVENIR FeatureServer
-  servicio SANTA_FE_14_ALLEGADOS FeatureServer
-  servicio SANTA_FE_35 FeatureServer
-  servicio SANTA_FE_65 FeatureServer
-  servicio Santiago FeatureServer
-  servicio SECC_Chaiten_Villa_Santa_Lucia FeatureServer
-  servicio SECC_San_Juan_Costa_BahiaMansa FeatureServer
-  servicio SECC_San_Juan_Costa_Puaucho FeatureServer
-  servicio SECCIONALES FeatureServer
-  servicio Sector_centro_renovacion_PRC FeatureServer
-  servicio sectore FeatureServer
-  servicio sectores_afectados2 FeatureServer
-  servicio Sectores_Vulnerables FeatureServer
-  servicio Secundarios_Sta_Juana FeatureServer
-  servicio Sede_las_Hormigas FeatureServer
-  servicio Seguimiento_Reconstrucción_Lluvias_2021 FeatureServer
-  servicio SEMAFORO FeatureServer
-  servicio service_08b598775a6c40769bef1af3518fd653 FeatureServer
-  servicio service_168c00267ee84393ad43defa883fcb1e FeatureServer
-  servicio service_1d2ce6c775e847e3aa81fbad48418875 FeatureServer
-  servicio service_1e6222a486dd44b9b9cb63c889df3e51 FeatureServer
-  servicio service_234290869187455eba93f294f1d86e7d FeatureServer
-  servicio service_23e9612aae2046fba4f5ac8ebdc93bad FeatureServer
-  servicio service_271943228ec142ffad872d1a6c58bb96 FeatureServer
-  servicio service_2c9bc23566494222b504ac6ac81b0c19 FeatureServer
-  servicio service_3bbfab45741f4cb4a90a9079d0e8c935_form FeatureServer
-  servicio service_3d7406dd6d644d899ca2aba91c446379 FeatureServer
-  servicio service_5d83bf571c414f7ab6899a325eeaab15 FeatureServer
-  servicio service_67814ec79aef4e8e9b1f8731ec6ac179 FeatureServer
-  servicio service_78f91f7d2c5b428fa828a5a478a87a25 FeatureServer
-  servicio service_92905001b9cf4be3bf6d194da9ba60f0 FeatureServer
-  servicio service_9e6a56bdfc974b7a891097d245ae0fa8 FeatureServer
-  servicio service_9ffeb594cf5b49e1b2f1eeec2a631f80 FeatureServer
-  servicio service_ab858a71355b49b293896be186df2fbc FeatureServer
-  servicio service_bdf89c69223e4826a77634987507391e FeatureServer
-  servicio service_c48d95de4a074573a1128e3a37d37f2e FeatureServer
-  servicio service_caf12310e3014756b333ff8585dfdbe5 FeatureServer
-  servicio service_f76551558230450ab286deabe2917b63 FeatureServer
-  servicio service_fc47f4209e5b40dda151fa1741f230be FeatureServer
-  servicio SHAPE_EDITABLE FeatureServer
-  servicio Shape_peligro_Las_Lajas_03_2025 FeatureServer
-  servicio SHAPES_CENSO_2017 FeatureServer
-  servicio SIBIS_ESTUDIO FeatureServer
-  servicio Sibis_Puntos FeatureServer
-  servicio SIBIS_SIN_USO FeatureServer
-  servicio Sibis_sjmaipo FeatureServer
-  servicio SIG_COLLAO_poligonoexp FeatureServer
-  servicio SIG_REPORTE_ESTADO_CNT_REGION_DE_ÑUBLE FeatureServer
-  servicio SIS_Territorios_Operacionales_Sta_Juana FeatureServer
-  servicio Sitios_Campamentos_2021 FeatureServer
-  servicio sitios_penco_ FeatureServer
-  servicio Sitios_Prioritarios_Rm FeatureServer
-  servicio SITUACION_PUNTOS FeatureServer
-  servicio Solicitud_municipio_ALL_PCOyTM FeatureServer
-  servicio Subcategoria FeatureServer
-  servicio Subsidios_por_Comuna FeatureServer
-  servicio Subsidios_por_Comuna_2016_2020 FeatureServer
-  servicio Subzonas FeatureServer
-  servicio Sucesos_Históricos_en_SJM FeatureServer
-  servicio Sumideros FeatureServer
-  servicio Sumideros_Penco FeatureServer
-  servicio Superficie_StoryMap FeatureServer
-  servicio survey123_02b9dd4bec684e34b9f6138641c8848e_fieldworker FeatureServer
-  servicio survey123_063b60df6f80459682e98d789e915839_fieldworker FeatureServer
-  servicio survey123_09660d359b474a0d93c8fc7197446349_form FeatureServer
-  servicio survey123_0e8bdbaee86946f182b73a7ffbac14ed_form FeatureServer
-  servicio survey123_15c891c86bbd47b4b5617091b3dec6df_fieldworker FeatureServer
-  servicio survey123_18f77eea409a41f4b5a7ca00faad61b2_fieldworker FeatureServer
-  servicio survey123_18f77eea409a41f4b5a7ca00faad61b2_stakeholder FeatureServer
-  servicio survey123_1a200e73536c4bb7af8d750d11194b22_form FeatureServer
-  servicio survey123_1a200e73536c4bb7af8d750d11194b22_results FeatureServer
-  servicio survey123_21f9cfe86079430c9d7d8c905605747b_fieldworker FeatureServer
-  servicio survey123_21f9cfe86079430c9d7d8c905605747b_stakeholder FeatureServer
-  servicio survey123_2f59bd74f3714f6397530722326bbd89_fieldworker FeatureServer
-  servicio survey123_36020981e6504cfd91b3cc51c1c57870_form FeatureServer
-  servicio survey123_4362af0b62414c7892980c5dc2bf74f2_form FeatureServer
-  servicio survey123_4362af0b62414c7892980c5dc2bf74f2_results FeatureServer
-  servicio survey123_4c3a821558d2413e83fccc0e28195d98_form FeatureServer
-  servicio survey123_4c3a821558d2413e83fccc0e28195d98_results FeatureServer
-  servicio survey123_6030e6a3d6a44b418021d7e2a1bd9bbe FeatureServer
-  servicio survey123_6030e6a3d6a44b418021d7e2a1bd9bbe_form FeatureServer
-  servicio survey123_652283961b3a4796b19ffab69124e0a9_form FeatureServer
-  servicio survey123_6b8f76b49bc44a5cb47a6035930d8b2b_fieldworker FeatureServer
-  servicio survey123_6f6dc227569c4d988be58f80c5e7d899_form FeatureServer
-  servicio survey123_7507bda5d9bd44c38eae911f748fc233_form FeatureServer
-  servicio survey123_7509b999471a47efac2b0a91a9e7ec32_form FeatureServer
-  servicio survey123_7a5def0294c84e679953f0d31ef42550_results FeatureServer
-  servicio survey123_7b593712e4f44fca8e0187ee3a39e21a_form FeatureServer
-  servicio survey123_7d13514341204b4a807ba6b4cb865717_fieldworker FeatureServer
-  servicio survey123_7f71bd1965fa489385d34049e9f2cffd_form FeatureServer
-  servicio survey123_85ee225965e5460ea02357833d8eb656_form FeatureServer
-  servicio survey123_89e7aa58cc424db7b80b9699bd3b5398_form FeatureServer
-  servicio survey123_90210cb7d6f14530a9d96a2e772a4f8d FeatureServer
-  servicio survey123_90210cb7d6f14530a9d96a2e772a4f8d_form FeatureServer
-  servicio survey123_930936e8ddaa40d8ac81a780b6417542_results FeatureServer
-  servicio survey123_9894767786054c8db7f4d68d0b8277b3_form FeatureServer
-  servicio survey123_9d94b6bd6d804fa3820106820f94b545_form FeatureServer
-  servicio survey123_9d94b6bd6d804fa3820106820f94b545_results FeatureServer
-  servicio survey123_a603933db64d4e0f8dd5b3439d33cf83_stakeholder FeatureServer
-  servicio survey123_aa614b82a22749f8b98c17cde6926b0b_fieldworker FeatureServer
-  servicio survey123_aa614b82a22749f8b98c17cde6926b0b_stakeholder FeatureServer
-  servicio survey123_b13b2474915249f593b23bf8a0a376a6_stakeholder FeatureServer
-  servicio survey123_c52aaa3a950e495e83c1a25ca3087541_form FeatureServer
-  servicio survey123_c8e781c17e5b43c8a177241bc77129ba_form FeatureServer
-  servicio survey123_c8e781c17e5b43c8a177241bc77129ba_results FeatureServer
-  servicio survey123_d2951900e7b54e7f9e95ca0b36224df0_form FeatureServer
-  servicio survey123_d2951900e7b54e7f9e95ca0b36224df0_results FeatureServer
-  servicio survey123_de71b65a32f04d769cc86aea62a23460_form FeatureServer
-  servicio survey123_def6cc5e8e6b4a98b58c5ba741440ffe_fieldworker FeatureServer
-  servicio survey123_e07e6f446bc54fd090c1ad4d0fa6af47_fieldworker FeatureServer
-  servicio survey123_e1aee43659874341854bbdee51c3e401_results FeatureServer
-  servicio survey123_f4216c48a2a44b33aa447fb69b1b879f_fieldworker FeatureServer
-  servicio survey123_f667498ca27f44de9f74e64736893af4_form FeatureServer
-  servicio survey123_f9e0f7e3cd1849849c5f60b963ac05e9_fieldworker FeatureServer
-  servicio survey123_fb24abe12681403c9a9edf603c94bc18_form FeatureServer
-  servicio survey123_fe6326d31dfa45ec8f730cd59b8f05eb_fieldworker FeatureServer
-  servicio Susceptibilidad_agol FeatureServer
-  servicio TALCAHUANO_RU FeatureServer
-  servicio TARAPACA FeatureServer
-  servicio tasac FeatureServer
-  servicio TErr_2023 FeatureServer
-  servicio Terrenos FeatureServer
-  servicio terrenos_2025_ds19_ds49 FeatureServer
-  servicio Terrenos_activos FeatureServer
-  servicio TERRENOS_BOSQUES_ARAUCO FeatureServer
-  servicio Terrenos_DGI FeatureServer
-  servicio Terrenos_Ficha FeatureServer
-  servicio Terrenos_Ficha1 FeatureServer
-  servicio Terrenos_sin_uso FeatureServer
-  servicio Terrenos_sin_uso_point FeatureServer
-  servicio Territorio_operacional_AGUA FeatureServer
-  servicio TerritorioOperaciona2025 FeatureServer
-  servicio terrtransfe1 FeatureServer
-  servicio Terserviu FeatureServer
-  servicio TO_San_Antonio_UTM FeatureServer
-  servicio Tomas_Catastradas_2021 FeatureServer
-  servicio Tomas_de_Terreno_Externo FeatureServer
-  servicio TOP_SISS FeatureServer
-  servicio Tornado_30_31_Conce FeatureServer
-  servicio trabajando_10_011 FeatureServer
-  servicio transicion_urbano_rural FeatureServer
-  servicio Transmision_e_electrica FeatureServer
-  servicio TRAZADOACTUAL FeatureServer
-  servicio TS_ALTOMIRADOR FeatureServer
-  servicio TS_ROL90341 FeatureServer
-  servicio Tsunami FeatureServer
-  servicio TUICION_mop__dtpm FeatureServer
-  servicio TUICION_mop__no_dtpm FeatureServer
-  servicio TUICION_serviu___dtpm FeatureServer
-  servicio TUICION_serviu___no_dtpm FeatureServer
-  servicio tur FeatureServer
-  servicio Ubicacion_Servicios FeatureServer
-  servicio Unidades_Geologicas_3_0 FeatureServer
-  servicio Unidades_Geomorfologicas_3_0 FeatureServer
-  servicio Union_Final FeatureServer
-  servicio UNIVERSIDAD FeatureServer
-  servicio Uso_Residencial FeatureServer
-  servicio UV_Colina FeatureServer
-  servicio UV_POBLACION FeatureServer
-  servicio uv_riesgos FeatureServer
-  servicio ValorUF_m2 FeatureServer
-  servicio Valparaiso_SistFrontal2026 FeatureServer
-  servicio Vegetación_densa_2023 FeatureServer
-  servicio Velocidad_de_onda_vector_3_0 FeatureServer
-  servicio Velocidad_de_onda_vector_ok FeatureServer
-  servicio VEREDA FeatureServer
-  servicio VI_2_para_visor FeatureServer
-  servicio Via_ferrea FeatureServer
-  servicio Vialidad_2020 FeatureServer
-  servicio vialidad_julio18 FeatureServer
-  servicio vialidad_NV_y_vigente_lista FeatureServer
-  servicio Vialidad_Urbana FeatureServer
-  servicio vialidad_vigente_lista FeatureServer
-  servicio Vias_evacuacion FeatureServer
-  servicio Vias_Exclusivas FeatureServer
-  servicio Vias_Sta_Juana FeatureServer
-  servicio vias_tuicion_serviu FeatureServer
-  servicio villas FeatureServer
-  servicio Villas_pob_Agol FeatureServer
-  servicio Villas_pob_Agol_05_2022 FeatureServer
-  servicio vinculados_30317 FeatureServer
-  servicio Virsor_Sistema_Frontal_26_y_27_Junio FeatureServer
-  servicio Virsor_Tornados_THNO_CNP_LAN FeatureServer
-  servicio Visor FeatureServer
-  servicio VISOR_DE_GESTION_URBANA_WFL1 FeatureServer
-  servicio Visor_Emergencia FeatureServer
-  servicio Visor_Emergencia_2021_31_01 FeatureServer
-  servicio VISOR_EXTERNO FeatureServer
-  servicio Visor_Meta_Seleccionable_SEREMI2021_3a_entrega FeatureServer
-  servicio Visor_Olacalor FeatureServer
-  servicio Visor_PGIOT_Región_de_Tarapacá FeatureServer
-  servicio Visor_Pro_Informacion_base_y_minvu FeatureServer
-  servicio Visor_Pro_Informacion_MINVU_y_Base FeatureServer
-  servicio Visor_programas_habitacionales_DPH FeatureServer
-  servicio Visor_Público FeatureServer
-  servicio Visor_regional6 FeatureServer
-  servicio Visor_riesgo FeatureServer
-  servicio Visor_SIBIS FeatureServer
-  servicio Visor_Socavones_2022 FeatureServer
-  servicio VISOR718 FeatureServer
-  servicio viv_afectadas_2026_07_17 FeatureServer
-  servicio Viv_Industri_26_08_24 FeatureServer
-  servicio Vivienda FeatureServer
-  servicio Vivienda_2019 FeatureServer
-  servicio Vivienda_industrializadas_RI FeatureServer
-  servicio Viviendas_no_ampliables FeatureServer
-  servicio vw_total_obras_areales FeatureServer
-  servicio vw_total_obras_lineales FeatureServer
-  servicio vw_total_obras_puntuales FeatureServer
-  servicio Web_layer_poliginos_Barrios FeatureServer
-  servicio WM_LORETO FeatureServer
-  servicio WMP_RIESGO_2026_WFL1 FeatureServer
-  servicio workforce_4f58182d6f0940ac815ecba655476922 FeatureServer
-  servicio ZCCVS_agol2 FeatureServer
-  servicio ZEU FeatureServer
-  servicio ZIP FeatureServer
-  servicio ZM1 FeatureServer
-  servicio Zona_de_amortiguacion_(75m) FeatureServer
-  servicio Zona_no_edificable_(25m) FeatureServer
-  servicio Zonas FeatureServer
-  servicio Zonas_censales_cesped FeatureServer
-  servicio Zonas_de_Alto_Riesgo FeatureServer
-  servicio Zonas_incendio_2026 FeatureServer
-  servicio zonas_rezagadas FeatureServer
-  servicio Zonas_v2 FeatureServer
-  servicio ZONIFICACION_ELQUI FeatureServer
-  servicio ZONIFICACION_LIMARI FeatureServer
-  servicio Zonificacion_SERVIU FeatureServer
-  servicio ZP2 FeatureServer
-  servicio ZR_INUNDACION_ELQUI FeatureServer
-  servicio ZR_INUNDACION_LIMARI FeatureServer
-  servicio ZR_LIMARI FeatureServer
-  servicio ZR_RV_LIMARI FeatureServer
-  servicio ZT_MN FeatureServer
-  servicio ZT_RevA FeatureServer
-  servicio ZUC_DDUI_RM FeatureServer
-  servicio DESPLIEGUE_V1 FeatureServer
-  servicio DATOS_V3 FeatureServer
-  servicio ESPACIO_PUBLICO_V3 FeatureServer
-  servicio DOU_31_AAVV_EEPP FeatureServer
-  servicio Llamado_Poligonos_Capitulo_I_2026 FeatureServer
-  servicio Llamado_Poligonos_2026 FeatureServer
-  servicio survey123_41d431964bf642a8a86aa03dc6df7da3 FeatureServer
-  servicio survey123_41d431964bf642a8a86aa03dc6df7da3_form FeatureServer
-  servicio survey123_64c2d536e00646db95f40ca7ce3d49db_form FeatureServer
-  servicio Visor_comité_2 FeatureServer
-  servicio Visor_comité_21 FeatureServer
-  servicio oficina_provincial FeatureServer
-  servicio oficina_provincial2 FeatureServer
-  servicio Parcelas_Loteos FeatureServer
-  servicio Campamentos2026_11092026 FeatureServer
-  servicio PGIOT_-_LIMITES_COMUNALES_RM FeatureServer
-  servicio PGIOT_-_CAMPAMENTOS_2026_-_PUNTOS FeatureServer
-  servicio CNC_2026_RM_pto_PGIOT_CORR FeatureServer
-  servicio survey123_ac34cb02fe9d4bfd97e5794443be0d53 FeatureServer
-  servicio PGIOT_RIESGOS_RM_ FeatureServer
-  servicio PGIOT_-_CAMPAMENTOS_2026 FeatureServer
-  servicio Catastro_de_Aguas_Lluvias_O_higgins_WFL1 FeatureServer
-  servicio PGIOT_-_PROYECTOS_DS49 FeatureServer
-  servicio Map FeatureServer
-  servicio PRB_RM_2006_2026 FeatureServer
-  servicio HIDRO_RM FeatureServer
-  servicio RIESGOS_RM2 FeatureServer
-  servicio HIDRO_RM2 FeatureServer
-  servicio DS49_CNT_PIVU FeatureServer
-  servicio Area_Afectacion_Aluvion_Las_Condes FeatureServer
-  servicio Inversiones_sectoriales_Urbanas FeatureServer
-  servicio Poly_lascondes FeatureServer
-  servicio BancoDeSuelos FeatureServer
-  servicio Area_seguridad2 FeatureServer
-  servicio sector_cuidado_Lampa FeatureServer
-  servicio survey123_ac34cb02fe9d4bfd97e5794443be0d53_results FeatureServer
-  servicio División_Político_Administrativa_Comunas FeatureServer
-  servicio Baches_carpetas FeatureServer
-  servicio Baches_carpetas_27oct FeatureServer
-  servicio Inversiones_sectoriales_Urbanas_v3 FeatureServer
-  servicio Lo_Espejo FeatureServer
-  servicio survey123_ac34cb02fe9d4bfd97e5794443be0d53_form FeatureServer
-  servicio DS140_ARTURO_PRAT FeatureServer
-  servicio DS27_Nacimiento FeatureServer
-  servicio PUH_2026 FeatureServer
-  servicio PPL_2026 FeatureServer
-  servicio RCH_2026 FeatureServer
-  servicio Obras_Urbanas_DOU FeatureServer
-  servicio Emergencia_11_19_2026 FeatureServer
-  servicio Obras_PQMB FeatureServer
-  servicio survey123_b3416583a90f4e8fab91fb4af74a8741 FeatureServer
-  servicio survey123_5d51e6292344455a8166e66c25d83ca1_form FeatureServer
-  servicio IF_VALPO FeatureServer
-  servicio RIESGOS_VALPARAISO FeatureServer
-  servicio survey123_32a8f60075e64fac8b38c33de820660a_results FeatureServer
-  servicio Emergencia_12_04_2026 FeatureServer
-  servicio Emergencia_12_04_2026_B FeatureServer
-  servicio Emergencia_12_07_2026 FeatureServer
-  servicio Emergencia_12_10_2026 FeatureServer
-  servicio Emergencia_12_14_2026 FeatureServer
-  servicio DS19_Visor FeatureServer
-  servicio LIM_URB FeatureServer
-  servicio Emergencia_12_16_2026 FeatureServer
-  servicio Emergencia_12_16_2026am FeatureServer
-  servicio Eriazo_Cero_261110 FeatureServer
-  servicio F2_18_06_2026 FeatureServer
-  servicio Emergencia_12_18_2026 FeatureServer
+## Geodatabase_corporativa/Museos FeatureServer | Desarrollo y poblamiento de Base de datos a cargo de la Subdirección Nacional de Museos.Espacialización de los datos y t
+  0 Museos | RM: 148
 
-## búsqueda IDE+Patrimonio+Chile
-   distinción turismo sustentable, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/distincion_turismo_sustentable_IVregion/FeatureServer
-   Registro Paleo Biogeográfico APP | mgonzalez_cmn | Web Mapping Application | <p style='text-align:justify'><span style='font-family:&quot;Arial&quot;,&quot;sans-serif& | https://geoportalcmn.maps.arcgis.com/apps/StorytellingSwipe/index.html?appid=e9a7547c645a4e02a77da801b0a04fc6
-   Sitios RAMSAR, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/RAMSAR_IVregion/FeatureServer
-   Circuitos turísticos, Región de Valparaíso, sector norte.  | TerrenoIII | Feature Service | <DIV STYLE="text-align:Left;"><DIV><P><SPAN>dato abierto</SPAN></P></DIV></DIV> | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Circuitos_turísticos_borde_costero_norte/FeatureServer
-   Turismo sustentable, Región de Valparaíso, sector norte.  | TerrenoIII | Feature Service | <DIV STYLE="text-align:Left;"><DIV><P><SPAN>dato abierto</SPAN></P></DIV></DIV> | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Turismo_sustentable/FeatureServer
-   Zona típica, Región de Valparaíso, sector norte.  | TerrenoIII | Feature Service | <DIV STYLE="text-align:Left;"><DIV><P><SPAN>Dato abierto</SPAN></P></DIV></DIV> | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Zona_típica/FeatureServer
-   comunidades agricolas, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/comunidades_agricolas_IVregion/FeatureServer
-   zonas típicas, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/zona_típica_IVregion/FeatureServer
-   reservas nacionales, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/reserva_nacional_IVregion/FeatureServer
-   reservas marinas, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/reservas_marinas_IVregion/FeatureServer
-   áreas turísticas prioritarias, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/areas_turisticas_prioritarias_IVregion/FeatureServer
-   circuitos turísticos, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/circuitos_turisticos_IVregion/FeatureServer
-   reserva de la biosfera, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/reserva_biosfera_IVregion/FeatureServer
-   Monumento histórico, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Monumento_historico_IVregion/FeatureServer
-   Santuario de la naturaleza, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/santuario_de_la_naturaleza_IVregion/FeatureServer
-   Área  protegida privada, región de Coquimbo, Chile. | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/área_protegida_privada_IVregion/FeatureServer
-   destinos turísticos, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/destinos_turisticos_IVregion/FeatureServer
-   visor_informacion_general | TerrenoIII | Feature Service | dato libre | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/visor_informacion_general/FeatureServer
-   Agua potable rural, región de Coquimbo, Chile | TerrenoIII | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/APR_IVregion/FeatureServer
-   visor_medioambiente | TerrenoIII | Feature Service | dato abierto | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/visor_medioambiente/FeatureServer
-   Cartografía Itinerante: Identificación del "Canto a lo divino" | Ivogalvezz2019 | Web Mapping Application | sin licencia declarada | https://www.arcgis.com/apps/StoryMapBasic/index.html?appid=0896dfbff459498fa20acec63f68113c
-   FL_Poligonos_Monumentos_Nacionales | MINVU | Feature Service | sin licencia declarada | https://idepat.patrimoniocultural.gob.cl/server/rest/services/Geodatabase_corporativa/Poligonos_Monumentos_Nacionales/FeatureServer
-   Monumentos Nacionales ubicados en la cuenca del río Maipo, Región Metropolitana. | DirectorEjecutivo | Feature Service | <span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;A | https://services7.arcgis.com/UeyripQFTg6pfUe5/arcgis/rest/services/MonumentosNacionalesCuencaMaipo/FeatureServer
-   Monumentos Nacionales en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Monumentos_nacionales_comunas_costeras_atacama/FeatureServer
-   Bibliotecas en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Bibliotecas_comunas_costeras_atacama/FeatureServer
-   Museos en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Museos_comunas_costeras_atacama/FeatureServer
-   Circuitos turísticos en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Circuitos_turísticos_comunas_costeras_atacama/FeatureServer
-   Proyectos con fondos de protección ambiental en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Proyectos_fondos_protección_ambiental_comunas_costeras_atacama/FeatureServer
-   Visor GRD - Patrimonio cultural | Gerardo_Riquelme_G | Web Experience | sin licencia declarada | https://experience.arcgis.com/experience/546dd7c0e4bd4f5685b4ae0181333c9c
+## Geodatabase_corporativa/Poligonos_Monumentos_Nacionales FeatureServer | Consejo de Monumentos Nacionales (CMN), Ministerio de las Culturas, las Artes y el Patrimonio.
+  0 Poligonos_Monumentos_Nacionales | RM: 272
 
-## búsqueda Gobierno+Regional+Metropolitano+Santiago+turismo
+## Geodatabase_corporativa/Polígonos_Sitios_de_Patrimonio_Mundial FeatureServer | Centro Nacional de Sitios del Patrimonio Mundial (CNSPM) Subdirección de Fomento y Gestión Patrimonial – Servicio Nacion
+  0 Polígonos_Sitios_de_Patrimonio_Mundial | RM: 4
 
-## búsqueda Gobierno+Regional+Metropolitano+patrimonio
+## Geodatabase_corporativa/Puntos_Monumentos_Nacionales FeatureServer | Consejo de Monumentos Nacionales (CMN), Ministerio de las Culturas, las Artes y el Patrimonio.
+  0 Puntos_Monumentos_Nacionales | RM: 492
 
-## búsqueda SERNATUR+atractivos+turisticos
-   Atractivos turísticos subantárticos 2022 | pamela.maldonado_ciep | Feature Service | <div style='text-align:justify;'>El Geoportal Ciencia Austral de Chile pone a disposición  | https://services.arcgis.com/7vNqJn7Zs9un1QPP/arcgis/rest/services/atractivos_turisticos_subantarticos_2022/FeatureServer
-   Red_de_Turismo_SERNATUR_Chile | Ingeo_USACH | Feature Service | sin licencia declarada | https://services1.arcgis.com/PRbPsCbRWXrN5OXD/arcgis/rest/services/Red_de_Turismo_SERNATUR_Chile/FeatureServer
-   Destinos turísticos subantárticos 2023 | pamela.maldonado_ciep | Feature Service | <div style='text-align:justify;'>El Geoportal Ciencia Austral de Chile pone a disposición  | https://services.arcgis.com/7vNqJn7Zs9un1QPP/arcgis/rest/services/destinos_turisticos_subantarticos_2023/FeatureServer
-   Turismo_____1 | Ingeo_USACH | Feature Service | sin licencia declarada | https://services1.arcgis.com/PRbPsCbRWXrN5OXD/arcgis/rest/services/Turismo_____1/FeatureServer
-   Destinos turísticos, cuenca del río Maipo, Región Metropolitana y Región de Valparaíso | DirectorEjecutivo | Feature Service | <DIV STYLE="text-align:Left;"><DIV><DIV><P><SPAN>Dato abierto</SPAN></P></DIV></DIV></DIV> | https://services7.arcgis.com/UeyripQFTg6pfUe5/arcgis/rest/services/DestinosturisticoscuencaMaipo/FeatureServer
+## Geodatabase_corporativa/Puntos_Sitios_de_Patrimonio_Mundial FeatureServer | Centro Nacional de Sitios del Patrimonio Mundial (CNSPM) Subdirección de Fomento y Gestión Patrimonial – Servicio Nacion
+  0 Puntos_Sitios_de_Patrimonio_Mundial | RM: 2
 
-## búsqueda rutas+patrimoniales+Bienes+Nacionales
-   hitos rutas patrimoniales subantárticas 2022 | pamela.maldonado_ciep | Feature Service | <div style='text-align:justify;'>El Geoportal Ciencia Austral de Chile pone a disposición  | https://services.arcgis.com/7vNqJn7Zs9un1QPP/arcgis/rest/services/hitos_rutas_patrimoniales_subantarticas_2022/FeatureServer
-   Circuitos rutas patrimoniales subantárticas 2024 | pamela.maldonado_ciep | Feature Service | <div style='text-align:justify;'>El Geoportal Ciencia Austral de Chile pone a disposición  | https://services.arcgis.com/7vNqJn7Zs9un1QPP/arcgis/rest/services/circuitos_rutas_patrimoniales_subantarticas_2024/FeatureServer
-   Rutas patrimoniales en las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Rutas_patrimoniales_comunas_costeras_atacama/FeatureServer
-   Hitos en las rutas patrimoniales de las comunas costeras de Atacama | GeoHub_Atacama | Feature Service | sin licencia declarada | https://services2.arcgis.com/cRH3tEMPESJz6DMX/arcgis/rest/services/Hitos_rutas_patrimoniales_comunas_costeras_atacama/FeatureServer
-   Zonas_PEM_gdb | rafaella.montap_uai_ces | Feature Service | sin licencia declarada | https://services6.arcgis.com/iKtaPT6xMH6yI4yX/arcgis/rest/services/Zonas_PEM_gdb/FeatureServer
-   311_Estadísticas_2020-11 | 311dgarcia | Feature Service | sin licencia declarada | https://services3.arcgis.com/2TJZDWFTrIiKpPqu/arcgis/rest/services/VlTVr/FeatureServer
-   Estadísticas_2021_02 | 311dgarcia | Feature Service | sin licencia declarada | https://services3.arcgis.com/2TJZDWFTrIiKpPqu/arcgis/rest/services/udaGt/FeatureServer
-   311_Estadísticas_2021_09  | 311dgarcia | Feature Service | sin licencia declarada | https://services3.arcgis.com/2TJZDWFTrIiKpPqu/arcgis/rest/services/c2hWO/FeatureServer
+## Hosted/Museos_enlaces_geo FeatureServer | 
+  0 Museos_enlaces_geo | RM: 110
+  1 base_con_enlaces__XYTableToPointenlaces | RM: 110
+  2 faltantes | RM: 3
+  3 registros_faltantes_XYTableToPoint2 | RM: 3
+  4 Museos | RM: 110
 
-## búsqueda museos+Chile+Patrimonio+Cultural
-   Registro de Museos de Chile | Gerardo_Riquelme_G | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Registro_de_Museos_de_Chile/FeatureServer
-   Museos puntos críticos lluvia 2026 | camila.concha_cncr | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Museos_puntos_críticos_lluvia_2026/FeatureServer
-   museos_FUERA_tsunami | camila.concha_cncr | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/museos_FUERA_tsunami/FeatureServer
-   Museos_interfaz2026v2 | camila.concha_cncr | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Museos_interfaz2026v2/FeatureServer
-   Museos danae | danae.munoz.ugarte_udla | Feature Service | sin licencia declarada | https://services6.arcgis.com/pAwYMiMuuKmsliUU/arcgis/rest/services/Museos_danae/FeatureServer
-   Museos_ZEM_2025_ALIAS | camila.concha_cncr | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Museos_ZEM_2025_ALIAS/FeatureServer
-   Museo Artequin | mgonzalez_cmn | Feature Service | <span style='font-size: 12pt; line-height: 115%; font-family: Arial, sans-serif; color: rg | https://services2.arcgis.com/mQ0T5ijzGExuCc9o/arcgis/rest/services/VUELOS_3D_WSL1/FeatureServer
-   Museo Artequin | mgonzalez_cmn | Scene Service | <span style='font-size: 12pt; line-height: 115%; font-family: Arial, sans-serif; color: rg | https://services2.arcgis.com/mQ0T5ijzGExuCc9o/arcgis/rest/services/VUELOS_3D_WSL1/SceneServer
-   Museos Arau | Kimgen_UCT | Feature Service | sin licencia declarada | https://services7.arcgis.com/REyHDX7diNDrZlqv/arcgis/rest/services/Museos_Arau/FeatureServer
-   Recursos_Museos_2025 | camila.concha_cncr | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Recursos_Museos_2025/FeatureServer
-   Museos en área de cobertura CBS | Gerardo_Riquelme_G | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Museos_en_área_de_cobertura_CBS/FeatureServer
-   Sitios de interés turístico  | jesus.sepulveda_DEL | Feature Service | sin licencia declarada | https://services5.arcgis.com/HBydSh3UXvRchl5X/arcgis/rest/services/Sitios_de_interés_turístico_/FeatureServer
-   Fondo IV Centenario de Santiago 1935-1939 | maldek | StoryMap | sin licencia declarada | https://storymaps.arcgis.com/stories/e2ecb74507be4d568ebd7307a4706b2c
-   Patrimonio Cultural Material | Municipalidad_Concon | Feature Service | sin licencia declarada | https://services6.arcgis.com/8V8ggbtSoYx3ZGC3/arcgis/rest/services/Patrimonio_Cultural_Material/FeatureServer
-   Museos | uiet_subdere | Feature Service | sin licencia declarada | https://services9.arcgis.com/fvlMTgpXD6N7Z77k/arcgis/rest/services/Museos/FeatureServer
-   Museos en zonas de inundación por tsunami | Gerardo_Riquelme_G | Feature Service | sin licencia declarada | https://services3.arcgis.com/LZeN4a0xFjJBRKsJ/arcgis/rest/services/Museos_en_zonas_de_inundación_por_tsunami/FeatureServer
-   Coberturas SERPAT VI Región | Patrimonioohiggins | Feature Service | sin licencia declarada | https://services6.arcgis.com/3xr8ovEyWZKSOsPp/arcgis/rest/services/Coberturas_SERPAT_VI_Región/FeatureServer
-   5_Glosa_12_Equipamiento | SERVIU8_ADMIN | Feature Service | sin licencia declarada | https://services3.arcgis.com/cTnMkBRk4HWkUCRo/arcgis/rest/services/5_Glosa_12_Equipamiento/FeatureServer
+## Hosted/Museos_geo_dos FeatureServer | 
+  0 Museos_enlaces_geo_dos | RM: 110
+  1 Sheet1_XYTableToPoint | RM: 110
+  2 Museos_enlaces_geo | RM: 110
+  3 base_con_enlaces__XYTableToPointenlaces | RM: 110
+  4 faltantes | RM: 3
+  5 registros_faltantes_XYTableToPoint2 | RM: 3
+  6 Museos | RM: 110
+
+## Hosted/Noche_museos FeatureServer | 
+  0 Museos | RM: 110
+
+## Hosted/Plan_de_infaestructura_Patrimonial_gdb FeatureServer | 
+  0 PIP_GASTO_2024 | RM: 14
+
+## ProducciónAtlas/Mapa_11_bibliotecas_comuna FeatureServer | 
+  0 Mapa_11_bibliotecas_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_11_bibliotecas_region FeatureServer | 
+  0 Mapa_11_bibliotecas_region | RM: 1
+
+## ProducciónAtlas/Mapa_12_bibliotecas_hab_comuna FeatureServer | 
+  0 Mapa_12_bibliotecas_hab_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_12_Museos_region FeatureServer | 
+  0 Mapa_12_Museos_region | RM: 0
+
+## ProducciónAtlas/Mapa_13_Espacios_culturales_comuna FeatureServer | 
+  0 Mapa_13_Espacios_culturales_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_comuna FeatureServer | 
+  0 Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región_def FeatureServer | 
+  0 Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región_def | RM: 1
+
+## ProducciónAtlas/Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región FeatureServer | 
+  0 Mapa_14_Inventario_Nacional_de_Patrimonio_Inmueble_por_región | RM: 0
+
+## ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_comuna FeatureServer | 
+  0 Mapa_15_Patrimonio_cultural_protegido_por_comuna | RM: 105
+
+## ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_2 FeatureServer | 
+  0 Mapa_15_Patrimonio_cultural_protegido_por_region_2 | RM: 1
+
+## ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region_3 FeatureServer | 
+  0 Mapa_15_Patrimonio_cultural_protegido_por_region_3 | RM: 1
+
+## ProducciónAtlas/Mapa_15_Patrimonio_cultural_protegido_por_region FeatureServer | 
+  0 Mapa_15_Patrimonio_cultural_protegido_por_region | RM: 0
+
+## ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_comuna FeatureServer | 
+  0 Mapa_16_Diversidad_patrimonio_construido_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_2 FeatureServer | 
+  0 Mapa_16_Diversidad_patrimonio_construido_región_2 | RM: 1
+
+## ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_3 FeatureServer | 
+  0 Mapa_16_Diversidad_patrimonio_construido_región_3 | RM: 1
+
+## ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región_4 FeatureServer | 
+  0 Mapa_16_Diversidad_patrimonio_construido_región_4 | RM: 1
+
+## ProducciónAtlas/Mapa_16_Diversidad_patrimonio_construido_región FeatureServer | 
+  0 Mapa_16_Diversidad_patrimonio_construido_región | RM: 0
+
+## ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_comuna FeatureServer | 
+  0 Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region_2 FeatureServer | 
+  0 Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region_2 | RM: 1
+
+## ProducciónAtlas/Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region FeatureServer | 
+  0 Mapa_17_Categoría_de_patrimonio_construido_más_frecuente_region | RM: 0
+
+## ProducciónAtlas/Mapa_1_Monumentos_Históricos_por_comuna FeatureServer | 
+  0 Mapa_1_Monumentos_Históricos_por_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_21_Programa_rev_cultural_comuna FeatureServer | 
+  0 Mapa_21_Programa_rev_cultural_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_21_Programa_rev_cultural_region FeatureServer | 
+  0 Mapa_21_Programa_rev_cultural_region | RM: 0
+
+## ProducciónAtlas/Mapa_32_Patrimonio_natural_por_comuna FeatureServer | 
+  0 Mapa_32_Patrimonio_natural_por_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_32_Patrimonio_natural_por_region FeatureServer | 
+  0 Mapa_32_Patrimonio_natural_por_region | RM: 0
+
+## ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_comuna FeatureServer | 
+  0 Mapa_33_Diversidad_del_patrimonio_natural_por_comuna | RM: 94
+
+## ProducciónAtlas/Mapa_33_Diversidad_del_patrimonio_natural_por_region FeatureServer | 
+  0 Mapa_33_Diversidad_del_patrimonio_natural_por_region | RM: 0
+
+## datos.gob.cl: turismo metropolitana
+   Listado de empleos relacionados al turismo en la Región Metropolitana | Subsecretaría de Turismo | Creative Commons Non-Commercial (Any) | csv | 7469
+   Listado de empleos relacionados al turismo en la Región Metropolitana | Subsecretaría de Turismo | Creative Commons Non-Commercial (Any) | csv | 8842
+
+## datos.gob.cl: patrimonio metropolitana
+   ​​  Directorio Registro de Museos de Chile (RMC)   ​ | Servicio Nacional del Patrimonio Cultural | Creative Commons Attribution | xlsx | dataset-rmc-2026
+
+## datos.gob.cl: museos
+   ​​  Directorio Registro de Museos de Chile (RMC)   ​ | Servicio Nacional del Patrimonio Cultural | Creative Commons Attribution | xlsx | dataset-rmc-2026
+   Datos de Ubicación de las oficinas del DDI (Geo-referenciación) | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 2423
+   Datos de Ubicación de las oficinas del DDI (Geo-referenciación) | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 5466
+   Nómina de Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv | 7444
+   Estadística Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xlsx | 7435
+   Estadística Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xlsx | 7635
+   Nómina de Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xlsx | 7672
+   Nómina de Monumentos Nacionales en Google Earth | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 11212
+   Nómina de Monumentos Nacionales en Google Earth | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 11214
+   Recaudación total ingresos privados DDI años 2011-2012 | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xls | 2517
+   Recaudación total ingresos privados DDI años 2011-2012 | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xls | 5444
+   Número de Consultas Respondidas por DDI años 2011-2012 | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xls | 2512
+
+## datos.gob.cl: atractivos turisticos
+   Zonas y Centros de Interés Turístico | Servicio Nacional de Turismo | Creative Commons Non-Commercial (Any) |  | 27839
+   Zonas y Centros de Interés Turístico | Servicio Nacional de Turismo | Creative Commons Non-Commercial (Any) |  | 27838
+
+## datos.gob.cl: rutas patrimoniales
+   Rutas Patrimoniales | Subsecretaría de Bienes Nacionales | Creative Commons Non-Commercial (Any) | html | 426
+   Rutas Patrimoniales | Subsecretaría de Bienes Nacionales | Creative Commons Non-Commercial (Any) | html | 257
+   Categoría Geoespacial: Sociedad | Infraestructura de Datos Geoespaciales de Chile | Creative Commons Attribution | csv html | categoria-geoespacial-sociedad
+
+## datos.gob.cl: ferias libres
+   Patentes Comerciales II Semestre 2023 | Municipalidad de San Felipe | Creative Commons Attribution | xls | patentes-comerciales-ii-semestre-2023
+   PATENTES SEGUNDO SEMESTRE 2019 | Municipalidad de Coquimbo | Open Data Commons Public Domain Dedication and License (PDDL) | csv xlsx | patentes-segundo-semestre-2019
+   Precios al Consumidor | Oficina de Estudios y Políticas Agrarias | Creative Commons Attribution | csv | precios-consumidor1
+   Precios al Consumidor | Oficina de Estudios y Políticas Agrarias | Creative Commons Attribution | csv | precios-consumidor2
+
+## datos.gob.cl: Gobierno Regional Metropolitano cultura
+   Listado de Proyectos Seleccionados Glosa Cultura FNDR 2012 | Gobierno Regional de la Región de Atacama | Creative Commons Non-Commercial (Any) | csv xml | 2851
+   Listado de Proyectos Seleccionados Glosa Cultura FNDR 2012 | Gobierno Regional de la Región de Atacama | Creative Commons Non-Commercial (Any) | csv xml | 3653
+   GABINETES REGIONALES DE LA INTENDENCIA REGIONAL DE TARAPACA | Intendencia de Tarapacá | Creative Commons Non-Commercial (Any) | csv | 10037
+   Nómina de Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv | 7444
+   Nómina de Monumentos Nacionales | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | csv xlsx | 7672
+   Nómina de Monumentos Nacionales en Google Earth | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 11212
+   Nómina de Monumentos Nacionales en Google Earth | Dirección de Información y Bibliotecas SISIB | Creative Commons Non-Commercial (Any) | kmz | 11214
+   Programa Anual de Inversiones del Ministerio de Obras Públicas año 2015 | Dirección de Planeamiento | Creative Commons Non-Commercial (Any) | xlsx | 31476
+   Licitaciones | Gobierno Regional de la Región Metropolitana de Santiago | Creative Commons Non-Commercial (Any) | xls | 9866
+   Licitaciones | Gobierno Regional de la Región Metropolitana de Santiago | Creative Commons Non-Commercial (Any) | xls | 10740
+   PRDU de Antofagasta | Subsecretaría de Vivienda y Urbanismo | Creative Commons Non-Commercial (Any) |  | 27965
+   PRDU de Antofagasta | Subsecretaría de Vivienda y Urbanismo | Creative Commons Non-Commercial (Any) |  | 28666
