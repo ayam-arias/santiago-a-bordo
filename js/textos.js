@@ -1,5 +1,17 @@
 /* Santiago a Bordo · GeoIAN · frases: "español":["English","Português (Brasil)"]. # = número, * = texto variable. */
 window.SAB_TEXTOS = {
+"Monumentos Nacionales": ["National Monuments", "Monumentos Nacionais"],
+"Visitados: # de #. Acércate en el juego para sumar; los sitios de memoria no cuentan como puntaje.": ["Visited: # of #. Get close in the game to add them; memorial sites are not scored.", "Visitados: # de #. Chegue perto no jogo para somar; os locais de memória não contam pontos."],
+"Comuna": ["District", "Comuna"],
+"Todas las comunas": ["All districts", "Todas as comunas"],
+"Ver en el juego": ["View in the game", "Ver no jogo"],
+"Abrir en Google Maps": ["Open in Google Maps", "Abrir no Google Maps"],
+"Monumento Histórico": ["Historic Monument", "Monumento Histórico"],
+"Zona Típica o Pintoresca": ["Heritage Zone", "Zona Típica ou Pitoresca"],
+"Santuario de la Naturaleza": ["Nature Sanctuary", "Santuário da Natureza"],
+"Monumento Nacional: *": ["National Monument: *", "Monumento Nacional: *"],
+"Sitio de memoria: *": ["Memorial site: *", "Local de memória: *"],
+"Fuente: Consejo de Monumentos Nacionales, vía Líneas de Base Públicas del MMA (CC0), datos al #-#-#. El punto representa el área protegida: confirma accesos y horarios antes de ir.": ["Source: National Monuments Council, via MMA public baseline data (CC0), data as of #-#-#. The point stands for the protected area: check access and opening hours before going.", "Fonte: Conselho de Monumentos Nacionais, via Linhas de Base Públicas do MMA (CC0), dados de #-#-#. O ponto representa a área protegida: confirme acessos e horários antes de ir."],
 "Llevar rutas al celular": ["Take the routes on your phone", "Leve as rotas no celular"],
 "Abre cada tramo en Google Maps, o descarga el archivo KML para Google Earth o Google My Maps.": ["Open each leg in Google Maps, or download the KML file for Google Earth or Google My Maps.", "Abra cada trecho no Google Maps ou baixe o arquivo KML para o Google Earth ou o Google My Maps."],
 "A pie · # paradas": ["On foot · # stops", "A pé · # paradas"],

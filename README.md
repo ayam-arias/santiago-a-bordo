@@ -18,6 +18,7 @@ Gemelo digital jugable de la Región Metropolitana de Santiago. Sirve para recor
 | Noche de los museos | Cuatro circuitos nocturnos por museos marcados con haces de luz; cada visita entrega un sello dorado |
 | Modo cine | Nueve tomas de cámara, sin interfaz, de la cordillera al centro |
 | Comunidad | Misiones de sellos, memoria de tu comuna, ranking y opiniones |
+| Monumentos Nacionales | Capa oficial del Consejo de Monumentos Nacionales: lista por comuna, aviso al pasar, Google Maps y KML. Los sitios de memoria no suman puntaje |
 | Llevar rutas al celular | Las rutas del bus y de los museos en Google Maps (por tramos) o en KML para Google Earth y My Maps |
 
 **Pasaporte patrimonial.** Reúne 187 lugares, 110 de ellos museos o casas museo publicados en OpenStreetMap. Los sellos son dibujos propios, inspirados en los pasaportes patrimoniales; no son timbres oficiales. Antes de una visita real, confirme horarios y estado de cada museo.
@@ -65,6 +66,7 @@ Los choques con conos, basureros, vallas, cajas y autos del tránsito usan Jolt 
 | Relieve | Terrain Tiles en AWS (SRTM y otros) | sin fecha única |
 | Imagen de cerros y cordillera | Contiene datos modificados de Copernicus Sentinel (2026), Sentinel-2 a 10 m en la ciudad | octubre y noviembre de 2026; escenas en `data/imagen.json` |
 | Vegetación por zona | ESA WorldCover 2021 (CC BY 4.0) | 2021 |
+| Monumentos Nacionales | Consejo de Monumentos Nacionales, vía Líneas de Base Públicas del MMA (CC0) | datos al 25-07-2024 |
 | Museos | OpenStreetMap | ver `data/fuentes.json` |
 | Textos de hitos | Wikipedia en español, inglés y portugués (CC BY-SA 4.0) | fecha en cada ficha |
 
@@ -85,7 +87,7 @@ Parte del código y de los textos se desarrolló con asistencia de Claude (Anthr
 
 ## Cómo citar
 
-Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.5.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
+Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.6.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
 
 ## Referencias
 
