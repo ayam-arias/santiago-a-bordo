@@ -3,7 +3,7 @@ name: Traer Monumentos Nacionales
 on:
   workflow_dispatch:
   push:
-    paths: ["scripts/monumentos.py", ".github/workflows/monumentos.yml"]
+    paths: ["scripts/monumentos.py", "scripts/sondeo_oficial.py", ".github/workflows/monumentos.yml"]
 
 permissions:
   contents: write
@@ -16,6 +16,7 @@ jobs:
       - run: pip install -q requests pyshp pyproj shapely
       - run: |
           python scripts/monumentos.py > data/registro_monumentos.txt 2>&1 || true
+          python scripts/sondeo_oficial.py > data/registro_sondeo.txt 2>&1 || true
           cat data/registro_monumentos.txt
           git config user.name "geoian-bot"
           git config user.email "actions@users.noreply.github.com"
