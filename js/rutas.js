@@ -29,18 +29,20 @@ export function tramos(r) {
   return out;
 }
 
+export const xy = (lon, lat) => [(lon - LON0) * G * R * K, (Math.log(Math.tan(Math.PI / 4 + lat * G / 2)) - Y0) * R * K];
+
 const x = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
-export function kml(L) {
+export function kml(L, cred = 'Datos: © colaboradores de OpenStreetMap (ODbL). Recorridos educativos, no oficiales: confirme accesos y horarios.') {
   const punto = (h, i) => `<Placemark><name>${i + 1}. ${x(h.n)}</name>${h.t ? `<description>${x(h.t)}</description>` : ''}<Point><coordinates>${lonlat(h).join(',')},0</coordinates></Point></Placemark>`;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>${x(L.length === 1 ? L[0].n : 'Rutas de Santiago a Bordo')}</name>
-<description>Santiago a Bordo, by GeoIAN. Datos: © colaboradores de OpenStreetMap (ODbL). Recorridos educativos, no oficiales: confirme accesos y horarios.</description>
+<description>Santiago a Bordo, by GeoIAN. ${x(cred)}</description>
 ${L.map(r => `<Folder><name>${x(r.n)}</name>${(r.modo === 'driving' && r.p[0] === r.p.at(-1) ? r.p.slice(0, -1) : r.p).map(punto).join('\n')}</Folder>`).join('\n')}
 </Document></kml>`;
 }
 
-export function descarga(nombre, L) {
-  const a = document.createElement('a'), u = URL.createObjectURL(new Blob([kml(L)], { type: 'application/vnd.google-earth.kml+xml' }));
+export function descarga(nombre, L, cred) {
+  const a = document.createElement('a'), u = URL.createObjectURL(new Blob([kml(L, cred)], { type: 'application/vnd.google-earth.kml+xml' }));
   a.href = u; a.download = nombre.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.kml';
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
 }

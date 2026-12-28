@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Si usa este material, cítelo con estos datos."
 type: software
 title: "Santiago a Bordo: gemelo digital jugable de la Región Metropolitana"
-version: "0.5.0"
-date-released: "2026-12-27"
+version: "0.6.0"
+date-released: "2026-12-28"
 abstract: "Juego y visor 3D de la Región Metropolitana de Santiago con datos abiertos: conducción, bus turístico, vuelo, caminata, pasaporte de museos, misiones y ranking, en español, inglés y portugués, y análisis de las 52 comunas."
 authors:
   - given-names: "Ian"
