@@ -1,0 +1,23 @@
+name: Traer Monumentos Nacionales
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/monumentos.py", ".github/workflows/monumentos.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  monumentos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pyshp pyproj shapely
+      - run: |
+          python scripts/monumentos.py > data/registro_monumentos.txt 2>&1 || true
+          cat data/registro_monumentos.txt
+          git config user.name "geoian-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data && git diff --cached --quiet || git commit -q -m "datos: Monumentos Nacionales (CMN)"
+          git push -q
