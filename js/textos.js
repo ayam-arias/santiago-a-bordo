@@ -1,5 +1,15 @@
 /* Santiago a Bordo · GeoIAN · frases: "español":["English","Português (Brasil)"]. # = número, * = texto variable. */
 window.SAB_TEXTOS = {
+"Patrimonio oficial": ["Official heritage", "Patrimônio oficial"],
+"Capa": ["Layer", "Camada"],
+"Museos": ["Museums", "Museus"],
+"Bibliotecas": ["Libraries", "Bibliotecas"],
+"Archivos": ["Archives", "Arquivos"],
+"Patrimonio inmaterial": ["Intangible heritage", "Patrimônio imaterial"],
+"Tradiciones vivas registradas en cada comuna. No tienen un punto único en el mapa.": ["Living traditions registered in each district. They have no single point on the map.", "Tradições vivas registradas em cada comuna. Não têm um ponto único no mapa."],
+"No hay registros en esta comuna.": ["No records in this district.", "Não há registros nesta comuna."],
+"Sitio web": ["Website", "Site"],
+"Fuente: IDE Patrimonio, Servicio Nacional del Patrimonio Cultural, consultado el #-#-#. Confirma accesos y horarios antes de ir.": ["Source: IDE Patrimonio, National Cultural Heritage Service, accessed #-#-#. Check access and opening hours before going.", "Fonte: IDE Patrimonio, Serviço Nacional do Patrimônio Cultural, consultado em #-#-#. Confirme acessos e horários antes de ir."],
 "Monumentos Nacionales": ["National Monuments", "Monumentos Nacionais"],
 "Visitados: # de #. Acércate en el juego para sumar; los sitios de memoria no cuentan como puntaje.": ["Visited: # of #. Get close in the game to add them; memorial sites are not scored.", "Visitados: # de #. Chegue perto no jogo para somar; os locais de memória não contam pontos."],
 "Comuna": ["District", "Comuna"],
