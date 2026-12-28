@@ -1,0 +1,11 @@
+Museos 148 | campos: ['OBJECTID_1', 'objectid', 'cut_com', 'region', 'provincia', 'comuna', 'aid_rmc', 'fecha_mod', 'nombre', 'tipo_inst', 'depend', 'subdepend', 'direccion', 'lat', 'long', 'arq', 'arte', 'ciencias', 'etno', 'historia', 'hist_nat', 'paleo', 'otra', 'cobro_ent', 'act_ext', 'visit_guia', 'audioguias', 'cursos', 'mat_didact', 'biblioteca', 'real_virt', 'mh', 'zt', 'mon_arq', 'sn', 'ich', 'zch', 'spm', 'pat_no_pro', 'no_patrim', 'web', 'web_nac', 'web_rmc', 'email', 'telefono', 'actualiza', 'imagen', 'GlobalID']
+  en la RM: 103 [{'lon': -70.647898, 'lat': -33.439546, 'c': 'Santiago', 'p': {'comuna': 'Santiago', 'nombre': 'Museo de Peluquería', 'tipo_inst': 'Museo', 'direccion': 'Huérfanos 786, oficina 115', 'web': 'https://www.museodelapeluqueria.cl', 'web_nac': 'https://www.registromuseoschile.cl/663/w3-channel.html', 'web_rmc': 'https://www.registromuseoschile.cl/663/w3-article-85061.html'}}, {'lon': -70.505038, 'lat': -33.402072, 'c': 'Las Condes', 'p': {'comuna': 'Las Condes', 'nombre': 'Museo de Artes Universidad de los Andes', 'tipo_inst': 'Museo', 'direccion': 'Monseñor Álvaro del Portillo 12455', 'web': 'https://www.uandes.cl/extension/museo-de-artes/', 'web_nac': 'https://www.registromuseoschile.cl/663/w3-channel.html', 'web_rmc': 'https://www.registromuseoschile.cl/663/w3-article-53426.html'}}]
+Elementos_de_Patrimonio_Cultural_Inmaterial 80 | campos: ['OBJECTID', 'cut_com', 'region', 'provincia', 'comuna', 'localidad', 'folio', 'nom_elemen', 'est_proces', 'zona', 'det_zona', 'documento', 'fecha_rex', 'sigpa', 'imagen', 'GlobalID', 'Shape__Area', 'Shape__Length']
+Traceback (most recent call last):
+  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/patrimonio_oficial.py", line 34, in <module>
+    lon, lat = f['geometry']['coordinates'][:2]; c = comuna(lon, lat)
+                                                     ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/santiago-a-bordo/santiago-a-bordo/scripts/patrimonio_oficial.py", line 21, in comuna
+    x = math.radians(lon - LON0) * R * K; y = (math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)) - Y0) * R * K
+                     ~~~~^~~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'float'
