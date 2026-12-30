@@ -1,6 +1,6 @@
 # Santiago a Bordo · by GeoIAN
 
-Gemelo digital jugable de la Región Metropolitana de Santiago. Sirve para recorrer el patrimonio, enseñar geomática y explorar cómo se distribuyen el transporte y los servicios en las 52 comunas.
+Cultura y patrimonio de la Región Metropolitana de Santiago en un gemelo digital jugable. Sirve para recorrer el patrimonio, enseñar geomática y explorar cómo se distribuyen el transporte y los servicios en las 52 comunas.
 
 **Abrir:** https://ayam-arias.github.io/santiago-a-bordo/
 
@@ -10,6 +10,7 @@ Gemelo digital jugable de la Región Metropolitana de Santiago. Sirve para recor
 
 | Modo | Para qué sirve |
 |---|---|
+| Recorridos patrimoniales | Seis recorridos que avanzan solos, con relato: casco histórico, barrios, museos y memoria, templos, cerros y parques, y pueblos. Desde el aire o por la calle. Enlace directo: `?recorrido=casco&vista=pie` |
 | Conducir | Calles reales con sentido de tránsito, GPS, tránsito simulado, pasajeros y cuatro vehículos |
 | Bus turístico | Tres recorridos en un bus de dos pisos, con audioguía y paradas |
 | Sobrevolar | Hitos, barrios históricos, cerros y cordillera |
@@ -50,7 +51,11 @@ El juego aplica doce técnicas, cada una con su interruptor en Ajustes: ruido pr
 | Media | Notebook con gráficos integrados | Bruma, resplandor y color; el agua refleja solo el cielo |
 | Celular | Teléfonos | Materiales, sombras, niebla simple y color; sin resplandor ni física de choques |
 
+En los recorridos se suma una ambientación nocturna (adoquín mojado, faroles, niebla baja, cámara al hombro con encuadre equivalente a 35 mm y etalonaje de color), con su botón "Noche con faroles". Es representativa: no describe el pavimento ni el alumbrado reales.
+
 El juego elige el nivel según el equipo y lo baja si no llega a 30 cuadros por segundo. Las texturas se generan por código. La luz a través de las hojas, las cáusticas y la bruma son aproximaciones visuales, no simulaciones físicas ni datos de calidad del aire.
+
+El personaje a pie tiene cuerpo redondeado y articulado (caderas, rodillas, hombros y codos); es una figura representativa hecha por código.
 
 Los vehículos tienen carrocería curva y sombra de contacto, y las intersecciones urbanas muestran pasos de cebra representativos (no son un registro de los cruces reales).
 
@@ -89,7 +94,7 @@ Parte del código y de los textos se desarrolló con asistencia de Claude (Anthr
 
 ## Cómo citar
 
-Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.6.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
+Arias-Carrasco, I. (2026). *Santiago a Bordo: gemelo digital jugable de la Región Metropolitana* (Versión 0.7.0) [Software]. GitHub. https://github.com/ayam-arias/santiago-a-bordo
 
 ## Referencias
 

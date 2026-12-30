@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Santiago a Bordo · by GeoIAN</title>
-<meta name="description" content="Gemelo digital jugable de la Región Metropolitana: conduce, toma el bus turístico, sobrevuela los hitos y analiza las 52 comunas con datos abiertos.">
+<meta name="description" content="Cultura y patrimonio de la Región Metropolitana en 3D: recorridos virtuales automáticos, museos, monumentos y barrios históricos con datos abiertos.">
 <meta name="theme-color" content="#0F1726">
 <link rel="icon" href="assets/geoian-favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Santiago a Bordo · by GeoIAN"><meta property="og:description" content="Conduce, recorre y analiza la Región Metropolitana en 3D con datos abiertos."><meta property="og:type" content="website"><meta property="og:url" content="https://ayam-arias.github.io/santiago-a-bordo/"><meta property="og:image" content="https://ayam-arias.github.io/santiago-a-bordo/assets/captura.jpg">
+<meta property="og:title" content="Santiago a Bordo · by GeoIAN"><meta property="og:description" content="Recorridos virtuales por la cultura y el patrimonio de Santiago, en 3D y con datos abiertos."><meta property="og:type" content="website"><meta property="og:url" content="https://ayam-arias.github.io/santiago-a-bordo/"><meta property="og:image" content="https://ayam-arias.github.io/santiago-a-bordo/assets/captura.jpg">
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body class="m-portada">
@@ -18,17 +18,18 @@
   <div class="pt">
     <div class="cab"><img src="assets/geoian-logo-dark.svg" alt="GeoIAN" width="118" height="33"><div class="idiomas" data-lang></div></div>
     <h1>Santiago<br>a Bordo</h1>
-    <p class="baj">La Región Metropolitana completa, en 3D y con datos abiertos. Elige cómo subirte.</p>
+    <p class="baj">Cultura y patrimonio de la Región Metropolitana, en 3D y con datos abiertos.</p>
     <div class="recorridos" id="menu">
-      <button data-modo="conducir"><b>Conducir</b><span>Al volante por calles reales, con GPS y pasajeros</span></button>
+      <button data-modo="guiado" class="dest"><b>Recorridos patrimoniales</b><span>Casco histórico, barrios, museos y templos: se recorren solos</span></button>
+      <button data-modo="noche"><b>Noche de los museos</b><span>Cuatro circuitos y sellos dorados antes de medianoche</span></button>
+      <button data-modo="caminar"><b>Caminar</b><span>El casco histórico a paso de peatón</span></button>
       <button data-modo="tour"><b>Bus turístico</b><span>Dos pisos, audioguía y diez paradas</span></button>
       <button data-modo="volar"><b>Sobrevolar</b><span>Hitos, barrios históricos y cerros desde el aire</span></button>
-      <button data-modo="caminar"><b>Caminar</b><span>El casco histórico a paso de peatón</span></button>
-      <button data-modo="mando"><b>Santiago desde arriba</b><span>Las 52 comunas: transporte, servicios y cobertura</span></button>
-      <button data-modo="noche"><b>Noche de los museos</b><span>Cuatro circuitos y sellos dorados antes de medianoche</span></button>
       <button data-modo="cine"><b>Modo cine</b><span>Siéntate a mirar: nueve tomas de la región</span></button>
+      <button data-modo="conducir"><b>Conducir</b><span>Al volante por calles reales, con GPS y pasajeros</span></button>
+      <button data-modo="mando"><b>Santiago desde arriba</b><span>Las 52 comunas: transporte, servicios y cobertura</span></button>
     </div>
-    <div class="fila com"><button class="bt s" id="bRut" disabled>Llevar rutas al celular</button><button class="bt s" id="bMon" disabled>Patrimonio oficial</button><button class="bt s" id="bCom" disabled>Misiones y ranking</button><button class="bt s" id="bOpi" disabled>Opiniones</button></div>
+    <div class="fila com"><button class="bt s" id="bMon" disabled>Patrimonio oficial</button><button class="bt s" id="bRut" disabled>Llevar rutas al celular</button><button class="bt s" id="bCom" disabled>Misiones y ranking</button><button class="bt s" id="bOpi" disabled>Opiniones</button></div>
     <details id="cuentaD"><summary>Guardar mi partida con apodo y PIN</summary><div id="cuenta"></div></details>
     <div id="carga"><i></i><span>Cargando relieve y comunas…</span></div>
   </div>

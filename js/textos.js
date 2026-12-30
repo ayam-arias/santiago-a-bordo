@@ -1733,5 +1733,32 @@ window.SAB_TEXTOS = {
 ", CC BY-SA #, consultado el ###.": [
 ", CC BY-SA #, accessed on ###.",
 ", CC BY-SA #, acesso em ###."
-]
+],
+"Recorridos patrimoniales": ["Heritage tours", "Roteiros do patrimônio"],
+"Casco histórico, barrios, museos y templos: se recorren solos": ["Old town, neighbourhoods, museums and churches: they play on their own", "Centro histórico, bairros, museus e templos: passam sozinhos"],
+"Cultura y patrimonio de la Región Metropolitana, en 3D y con datos abiertos.": ["Culture and heritage of the Santiago Metropolitan Region, in 3D with open data.", "Cultura e patrimônio da Região Metropolitana, em 3D e com dados abertos."],
+"Se recorren solos, con relato. Puedes pausar, saltar paradas o cambiar la vista.": ["They play on their own, with narration. You can pause, skip stops or change the view.", "Passam sozinhos, com narração. Você pode pausar, pular paradas ou mudar a vista."],
+"De la Plaza de Armas a La Moneda": ["From Plaza de Armas to La Moneda", "Da Plaza de Armas a La Moneda"],
+"Barrios patrimoniales": ["Heritage neighbourhoods", "Bairros patrimoniais"],
+"París-Londres, Lastarria, Brasil, Yungay y Concha y Toro": ["París-Londres, Lastarria, Brasil, Yungay and Concha y Toro", "París-Londres, Lastarria, Brasil, Yungay e Concha y Toro"],
+"Museos y memoria": ["Museums and memory", "Museus e memória"],
+"Arte, historia, ciencia y derechos humanos": ["Art, history, science and human rights", "Arte, história, ciência e direitos humanos"],
+"De la Catedral al Templo Bahá’í": ["From the Cathedral to the Bahá’í Temple", "Da Catedral ao Templo Bahá’í"],
+"Cerros y parques": ["Hills and parks", "Morros e parques"],
+"Del Santa Lucía a la cordillera": ["From Santa Lucía hill to the Andes", "Do Santa Lucía à cordilheira"],
+"Pueblos de la región": ["Towns of the region", "Povoados da região"],
+"Tradición y oficios fuera del centro": ["Traditions and crafts outside the centre", "Tradição e ofícios fora do centro"],
+"* · # paradas": ["* · # stops", "* · # paradas"],
+"Ver desde el aire": ["Watch from the air", "Ver do alto"],
+"Ir por la calle": ["Walk the streets", "Ir pela rua"],
+"Ver todos seguidos": ["Play them all", "Ver todos em sequência"],
+"Recorridos propios de este juego, no oficiales. El adoquín mojado, los faroles y la niebla son ambientación: no describen el pavimento ni el alumbrado reales.": ["Tours created for this game, not official. Wet cobblestones, lanterns and fog are scenery: they do not describe the real paving or lighting.", "Roteiros próprios deste jogo, não oficiais. Os paralelepípedos molhados, os lampiões e a neblina são ambientação: não descrevem o pavimento nem a iluminação reais."],
+"Vista: calle": ["View: street", "Vista: rua"],
+"Vista: aire": ["View: air", "Vista: alto"],
+"Noche con faroles": ["Lantern night", "Noite com lampiões"],
+"Ficha": ["Details", "Ficha"],
+"Parada anterior": ["Previous stop", "Parada anterior"],
+"Parada siguiente": ["Next stop", "Próxima parada"],
+"Las calles aún se están cargando. Partimos desde el aire.": ["Streets are still loading. Starting from the air.", "As ruas ainda estão carregando. Começamos do alto."],
+"Recorrido terminado. Ahora exploras a tu ritmo.": ["Tour finished. Now explore at your own pace.", "Roteiro concluído. Agora explore no seu ritmo."]
 };

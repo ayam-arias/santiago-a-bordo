@@ -70,8 +70,35 @@ export function micro(col = 0xd5202c) {
 export function busTuristico() {
   const g = new THREE.Group(), R0 = 0xc8202a, v = 0x18222b, c = [[cj(2.5, 2.1, 11, 0, .45), R0], [cj(2.54, .85, 9.8, 0, 1.4, .3), v], [cj(2.1, 1.3, .1, 0, 1.05, -5.52), v], [cj(2.5, .1, 11, 0, 2.55), 0x6a6e72], [cj(.08, .95, 11, -1.22, 2.6), R0], [cj(.08, .95, 11, 1.22, 2.6), R0], [cj(2.5, .95, .08, 0, 2.6, 5.46), R0], [cj(2.5, .55, .08, 0, 2.6, -5.46), R0], [cj(2.4, .8, .05, 0, 3.1, -5.4), 0x9fc4d4], [cj(2.52, .38, 11.02, 0, .32), 0x33363a], [cj(2.57, .16, 11.03, 0, 2.42), 0xf2ead2], [cj(2.4, .1, 3.2, 0, 4.7, 3.7), R0]]; for (const x of [-1.15, 1.15]) for (const z of [2.2, 5.2]) c.push([cj(.09, 2.15, .09, x, 2.6, z), 0xf2ead2]); for (let i = 0; i < 9; i++) for (const x of [-.72, .72]) { const z = -4.3 + i * 1.08; c.push([cj(.9, .42, .42, x, 2.65, z), 0x27588a], [cj(.9, .6, .1, x, 2.95, z + .24), 0x2f6aa6]); if ((i * 7 + (x > 0 ? 3 : 0)) % 4) c.push([cj(.36, .48, .24, x - .1, 3.06, z), [0xe8b04a, 0x6ab0a0, 0xd8d0c0, 0xc66a4a, 0x7a8ac0][(i + (x > 0 ? 2 : 0)) % 5]], [new THREE.SphereGeometry(.13, 8, 6).translate(x - .1, 3.7, z), 0xc99a78]); } g.add(V(...c)); ruedas(g, [-1.1, 1.1], [-3.4, 3], .5, .3); luces(g, .95, 5.55, 5.55, .8); g.add(sombraSuelo(3.6, 12.6)); g.userData.dim = [1.3, 5.6]; g.userData.nom = 'bus turístico'; return g;
 }
+// Personaje a pie: cuerpo redondeado y articulado (caderas, rodillas, hombros y codos). Representativo.
 export function persona(c1 = 0x21A9D8, c2 = 0x1B2A4A) {
-  const g = new THREE.Group(); g.add(V([cj(.42, .62, .24, 0, .82), c1], [new THREE.SphereGeometry(.13, 12, 10).translate(0, 1.6, 0), 0xc99a78], [new THREE.SphereGeometry(.14, 12, 8, 0, 6.28, 0, 1.5).translate(0, 1.62, .01), 0x3a2a20], [cj(.3, .4, .14, 0, .95, .19), 0xE8772A])); const P = []; for (const s of [-1, 1]) { const e = new THREE.Group(); e.add(V([cj(.15, .84, .17, 0, -.84), c2], [cj(.16, .08, .28, 0, -.86, -.05), 0xf0f0f0])); e.position.set(s * .11, .86, 0); const b = new THREE.Group(); b.add(V([cj(.11, .56, .13, 0, -.56), c1])); b.position.set(s * .27, 1.42, 0); g.add(e, b); P.push(e, b); } g.userData.pasos = P; g.userData.dim = [.3, .3]; g.userData.nom = 'a pie'; return g;
+  const PIEL = 0xc99a78, PELO = 0x3a2a20, NAR = 0xE8772A, SUE = 0xe8e6e0, NEG = 0x20242b;
+  const esf = (r, x, y, z, ex = 1, ey = 1, ez = 1) => new THREE.SphereGeometry(r, 20, 16).scale(ex, ey, ez).translate(x, y, z);
+  const cap = (r, l, x, y, z, ex = 1, ez = 1) => new THREE.CapsuleGeometry(r, l, 6, 16).scale(ex, 1, ez).translate(x, y, z);
+  const tubo = (r1, r2, l) => new THREE.CylinderGeometry(r1, r2, l, 16).translate(0, -l / 2, 0);            // cuelga desde la articulación
+  const g = new THREE.Group(), cuerpo = new THREE.Group(); g.add(cuerpo);
+  const torso = new THREE.LatheGeometry([[0, .86], [.15, .87], [.16, .95], [.15, 1.06], [.175, 1.2], [.2, 1.32], [.19, 1.4], [.13, 1.46], [.06, 1.49], [0, 1.5]].map(p => new THREE.Vector2(p[0], p[1])), 24).scale(1.05, 1, .66);
+  cuerpo.add(V([torso, c1], [esf(.15, 0, .9, 0, 1.04, .62, .72), c2], [new THREE.CylinderGeometry(.158, .158, .045, 24).scale(1.05, 1, .68).translate(0, .935, 0), NEG],
+    [new THREE.CylinderGeometry(.05, .057, .1, 14).translate(0, 1.51, 0), PIEL], [new THREE.TorusGeometry(.066, .022, 8, 20).rotateX(Math.PI / 2).translate(0, 1.475, 0), c1],
+    [esf(.115, 0, 1.63, 0, .93, 1.1, 1), PIEL], [esf(.123, 0, 1.665, .018, .98, .98, 1.02), PELO], [esf(.085, 0, 1.6, .045, 1.15, .95, .9), PELO],
+    [esf(.022, -.107, 1.625, 0, .6, 1.2, 1), PIEL], [esf(.022, .107, 1.625, 0, .6, 1.2, 1), PIEL], [esf(.021, 0, 1.612, -.113, .85, 1.15, .9), PIEL],
+    [esf(.012, -.036, 1.64, -.106), NEG], [esf(.012, .036, 1.64, -.106), NEG], [cap(.006, .032, 0, 0, 0).rotateZ(Math.PI / 2).translate(0, 1.572, -.104), 0x8a4a3c],
+    [cap(.09, .22, 0, 1.19, .17, 1.45, .8), NAR], [cap(.05, .08, 0, 1.11, .235, 1.7, .6), 0xc95f1c], [cap(.045, .14, 0, 0, 0).rotateZ(Math.PI / 2).translate(0, 1.37, .17), 0xc95f1c],
+    [new THREE.TorusGeometry(.125, .015, 8, 20, Math.PI).rotateY(Math.PI / 2).scale(1, 1.13, .98).translate(-.11, 1.31, .012), NEG], [new THREE.TorusGeometry(.125, .015, 8, 20, Math.PI).rotateY(Math.PI / 2).scale(1, 1.13, .98).translate(.11, 1.31, .012), NEG]));
+  const P = [], J = [];
+  for (const s of [-1, 1]) {
+    const pierna = new THREE.Group(), rod = new THREE.Group(); pierna.position.set(s * .088, .89, 0); rod.position.y = -.42;
+    pierna.add(V([tubo(.084, .062, .42), c2], [esf(.083, 0, -.005, 0), c2]), rod);
+    rod.add(V([tubo(.062, .047, .39), c2], [esf(.062, 0, 0, 0), c2], [esf(.055, 0, -.405, 0, 1, .9, 1), NEG], [cap(.056, .12, 0, 0, 0).rotateX(Math.PI / 2).scale(1, .82, 1).translate(0, -.42, -.042), SUE], [cap(.052, .14, 0, 0, 0).rotateX(Math.PI / 2).scale(1.14, .34, 1).translate(0, -.455, -.042), NEG]));
+    const brazo = new THREE.Group(), codo = new THREE.Group(); brazo.position.set(s * .217, 1.37, 0); codo.position.set(s * .012, -.29, 0); brazo.rotation.z = s * .07;
+    brazo.add(V([esf(.063, -s * .008, -.012, 0, 1, 1.05, .95), c1], [tubo(.06, .048, .29), c1]), codo);
+    codo.add(V([esf(.048, 0, 0, 0), c1], [tubo(.047, .036, .24), c1], [new THREE.CylinderGeometry(.04, .04, .035, 14).translate(0, -.235, 0), c2], [esf(.043, 0, -.295, 0, .7, 1.25, .95), PIEL]));
+    cuerpo.add(pierna, brazo); P.push(pierna, brazo); J.push(rod, codo);
+  }
+  g.add(sombraSuelo(.85, .85)); g.userData.pasos = P; g.userData.dim = [.3, .3]; g.userData.nom = 'a pie';
+  // rodillas, codos y leve rebote según la fase del paso
+  g.userData.art = (fase = 0, v = 0) => { const k = Math.min(1, Math.abs(v) / 3), c = Math.cos(fase); J[0].rotation.x = -.06 - Math.max(0, c) * .95 * k; J[2].rotation.x = -.06 - Math.max(0, -c) * .95 * k; J[1].rotation.x = .18 + Math.max(0, P[1].rotation.x) * .75; J[3].rotation.x = .18 + Math.max(0, P[3].rotation.x) * .75; cuerpo.position.y = Math.abs(c) * .035 * k; cuerpo.rotation.y = P[0].rotation.x * .09; };
+  return g;
 }
 export function geoTrafico() {
   return { auto: une([[curvo(CASCO, 1.72), 0xffffff], [curvo(CABINA, 1.5, .09), 0x26323c], [cj(1.34, .07, 1.45, 0, 1.53, .72), 0xffffff], ...[-.78, .78].flatMap(x => [-1.2, 1.2].map(z => [new THREE.CylinderGeometry(.31, .31, .2, 10).rotateZ(Math.PI / 2).translate(x, .31, z), 0x18181a])), [cj(1.4, .12, .05, 0, .66, 1.98), 0xb02020], [cj(1.4, .12, .05, 0, .6, -1.98), 0xfff6d8]]),
